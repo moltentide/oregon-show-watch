@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17252b">
+<title>Oregon Show Watch</title>
+<style>
+:root{--ink:#17252b;--muted:#66777b;--paper:#f4f5f1;--card:#fff;--line:#dce2dd;--accent:#d45b3f;--green:#2c7659}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--ink);color:#fff;padding:25px max(20px,calc((100vw - 1050px)/2)) 22px}
+header h1{margin:0;font-size:clamp(1.45rem,4vw,2.2rem);letter-spacing:.06em}header p{margin:6px 0 0;color:#c2d0d0;font-size:.85rem;letter-spacing:.12em}
+main{max-width:1050px;margin:0 auto;padding:22px 18px 50px}
+.toolbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+input,select,button{font:inherit;border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);min-width:0}
+button{cursor:pointer}button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tabs{display:flex;gap:7px;overflow:auto;padding:2px 0 14px}.tabs button{white-space:nowrap}
+.meta{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:.82rem;margin:4px 0 15px}
+.events{display:grid;gap:10px}.event{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:15px;display:grid;grid-template-columns:76px 1fr;gap:13px}
+.date{background:#eef1ec;border-radius:9px;padding:8px 4px;text-align:center;align-self:start}.date strong{display:block;font-size:1.45rem;line-height:1.1}.date span{font-size:.72rem;color:var(--muted);text-transform:uppercase}
+.event h2{font-size:1.05rem;margin:0 0 3px}.event p{margin:3px 0;color:var(--muted);font-size:.88rem}.event a{color:var(--accent);font-weight:650;text-decoration:none;font-size:.88rem}
+.tag{display:inline-block;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;background:#f8e9e4;color:#8c3e2d;border-radius:20px;padding:3px 7px;margin:0 5px 5px 0}
+.empty,.notice{background:#fff;border:1px dashed #c8d2cc;border-radius:12px;padding:22px;color:var(--muted);text-align:center}
+footer{color:var(--muted);font-size:.78rem;margin-top:24px;line-height:1.5}
+@media(min-width:700px){.toolbar{grid-template-columns:2fr 1fr 1fr}.events{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<header><h1>OREGON SHOW WATCH</h1><p>EUGENE · PORTLAND · BEND</p></header>
+<main>
+<div class="toolbar">
+<input id="search" placeholder="Search artists, venues, events…" aria-label="Search">
+<select id="venueFilter" aria-label="Filter by venue"><option value="">All 24 venues</option></select>
+<select id="sortFilter" aria-label="Sort events"><option value="date">Soonest first</option><option value="city">Group by city</option></select>
+</div>
+<div class="tabs" id="cityTabs">
+<button class="active" data-city="">All cities</button><button data-city="Eugene">Eugene</button><button data-city="Portland">Portland</button><button data-city="Bend">Bend</button>
+</div>
+<div class="meta"><span id="count">Loading events…</span><span id="updated"></span></div>
+<div id="sourceNotice" class="notice" hidden></div>
+<section id="events" class="events" aria-live="polite"></section>
+<footer>
+This bulletin collects publicly listed events from third-party calendars. Dates, times, cancellations and ticket availability can change; confirm with the venue before making plans. Listings link back to their original source. No notifications, accounts or tracking are built in.
+</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let allEvents=[], selectedCity="";
+const venues = [
+["Eugene","WOW Hall"],["Eugene","McDonald Theatre"],["Eugene","Blairally Vintage Arcade"],["Eugene","Cuthbert Amphitheater"],["Eugene","Hult Center"],["Eugene","The Jazz Station"],["Eugene","Whirled Pies"],["Eugene","The Shedd Institute"],
+["Portland","Hawthorne Theatre"],["Portland","Mississippi Studios"],["Portland","Wonder Ballroom"],["Portland","Crystal Ballroom"],["Portland","Roseland Theater"],["Portland","Revolution Hall"],["Portland","Holocene"],["Portland","Polaris Hall"],["Portland","The Get Down"],["Portland","Aladdin Theater"],
+["Bend","Midtown Ballroom / Domino Room"],["Bend","Volcanic Theatre Pub"],["Bend","Hayden Homes Amphitheater"],["Bend","Tower Theatre"],["Bend","Silver Moon Brewing"],["Bend","Open Space Event Studios"]
+];
+venues.forEach(([city,name])=>{let o=document.createElement("option");o.value=name;o.textContent=name+" · "+city;$("#venueFilter").append(o)});
+document.querySelectorAll("[data-city]").forEach(b=>b.addEventListener("click",()=>{selectedCity=b.dataset.city;document.querySelectorAll("[data-city]").forEach(x=>x.classList.toggle("active",x===b));render()}));
+["search","venueFilter","sortFilter"].forEach(id=>$("#"+id).addEventListener("input",render));
+function fmtDate(s){let d=new Date(s);return {day:d.toLocaleDateString("en-US",{day:"2-digit"}),month:d.toLocaleDateString("en-US",{month:"short"}),full:d.toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})}}
+function render(){
+ let q=$("#search").value.toLowerCase(),v=$("#venueFilter").value,sort=$("#sortFilter").value;
+ let rows=allEvents.filter(e=>(!selectedCity||e.city===selectedCity)&&(!v||e.venue===v)&&(!q||[e.title,e.venue,e.city,e.category].join(" ").toLowerCase().includes(q)));
+ rows.sort((a,b)=>sort==="city"?(a.city.localeCompare(b.city)||new Date(a.startsAt)-new Date(b.startsAt)):new Date(a.startsAt)-new Date(b.startsAt));
+ $("#count").textContent=rows.length+" upcoming listing"+(rows.length===1?"":"s");
+ $("#events").innerHTML=rows.length?rows.map(e=>{let d=fmtDate(e.startsAt);return `<article class="event"><div class="date"><strong>${d.day}</strong><span>${d.month}</span></div><div><span class="tag">${e.city}</span>${e.category?`<span class="tag">${e.category}</span>`:""}<h2>${esc(e.title)}</h2><p>${esc(e.venue)} · ${esc(d.full)}</p>${e.status&&e.status!=="scheduled"?`<p>${esc(e.status)}</p>`:""}<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">Event details / tickets ↗</a></div></article>`}).join(""):`<div class="empty">No matching events are in the collected feed yet. Try another city or venue, or check the source links below.</div>`;
+}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function safeUrl(s=""){try{let u=new URL(s);return ["https:","http:"].includes(u.protocol)?u.href:"#"}catch{return "#"}}
+async function load(){
+ try{let r=await fetch("./data/events.json?"+Date.now());if(!r.ok)throw Error("No event data yet");let d=await r.json();allEvents=d.events||[];$("#updated").textContent=d.updatedAt?"Updated "+new Date(d.updatedAt).toLocaleString():"";
+ let issues=(d.sources||[]).filter(s=>!s.ok);if(issues.length){$("#sourceNotice").hidden=false;$("#sourceNotice").textContent="Some event sources could not be refreshed: "+issues.map(s=>s.name).join(", ")+". Coverage may be incomplete."}
+ render();
+ }catch(e){$("#count").textContent="Event feed not connected yet";$("#events").innerHTML='<div class="empty">The site is ready, but the daily event collector has not been deployed or run yet. Follow the setup steps in the included README.</div>'}
+}
+load();
+</script></body></html>
