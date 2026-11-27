@@ -61,7 +61,7 @@ def collect_portland():
         print("PORTLAND KEYS:", list(data.keys()) if isinstance(data, dict) else "List")
         print("PORTLAND SAMPLE:", json.dumps(data)[:4000])
 
-        rows=data if isinstance(data, list) else data.get("events", [])
+        rows=data if isinstance(data, list) else data.get("items", [])
         for x in rows:
             vn=(x.get("venue") or {})
             vname=vn.get("name") if isinstance(vn,dict) else vn
