@@ -1,1 +1,143 @@
-[]
+{
+  "updatedAt": "2026-11-27T23:36:30.289144+00:00",
+  "events": [
+    {
+      "title": "The Roundabouts Post-Thanksgiving Show",
+      "startsAt": "2026-11-28T03:30:00+00:00",
+      "city": "Bend",
+      "venue": "Silver Moon Brewing",
+      "url": "https://bendticket.com/e/the-roundabouts-post-thanksgiving-show",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Fermentopia",
+      "startsAt": "2026-11-28T19:00:00+00:00",
+      "city": "Bend",
+      "venue": "Open Space Event Studios",
+      "url": "https://www.openspace.studio/event-details/fermentopia",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "The Nutcracker: A Child's Tale",
+      "startsAt": "2026-11-28T21:30:00+00:00",
+      "city": "Bend",
+      "venue": "Tower Theatre",
+      "url": "https://www.towertheatre.org/event/nutcracker-a-childs-tale-11-28-26-at-130-pm",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Jake Shimabukuro: Holidays in Hawaii",
+      "startsAt": "2026-12-02T03:30:00+00:00",
+      "city": "Bend",
+      "venue": "Tower Theatre",
+      "url": "https://www.towertheatre.org/event/jake-shimabukuro-holidays-in-hawaii-12-1-26",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Cat Clyde & Dean Johnson",
+      "startsAt": "2026-12-02T04:00:00+00:00",
+      "city": "Bend",
+      "venue": "Volcanic Theatre Pub",
+      "url": "https://volcanictheatre.com/calendar",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Hawthorne Crossing Open House",
+      "startsAt": "2026-12-04T00:30:00+00:00",
+      "city": "Bend",
+      "venue": "Open Space Event Studios",
+      "url": "https://bendoregon.gov/event/hawthorne-crossing-open-house/",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "How The Grouch Stole Christmas Tour",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "city": "Bend",
+      "venue": "Volcanic Theatre Pub",
+      "url": "https://volcanictheatre.com/calendar",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Holiday Magic - The Winter Lantern: Legend of Caerwyn",
+      "startsAt": "2026-12-06T03:00:00+00:00",
+      "city": "Bend",
+      "venue": "Tower Theatre",
+      "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "The Winter Lantern: Legend of Caerwyn",
+      "startsAt": "2026-12-06T03:00:00+00:00",
+      "city": "Bend",
+      "venue": "Tower Theatre",
+      "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Bend Holiday Market",
+      "startsAt": "2026-12-06T18:00:00+00:00",
+      "city": "Bend",
+      "venue": "Open Space Event Studios",
+      "url": "https://www.openspace.studio/event-details/bend-holiday-market",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Satsang",
+      "startsAt": "2027-01-24T04:00:00+00:00",
+      "city": "Bend",
+      "venue": "Volcanic Theatre Pub",
+      "url": "https://volcanictheatre.com/calendar",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Fruition - Something More - the Final Tour",
+      "startsAt": "2027-01-28T04:00:00+00:00",
+      "city": "Bend",
+      "venue": "Volcanic Theatre Pub",
+      "url": "https://volcanictheatre.com/calendar",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Portland Has Things JSON",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "All Things Bend iCalendar",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "Rain Or Shows (selected Eugene venue pages)",
+      "ok": true,
+      "count": 0,
+      "note": "Only structured event data is imported; check source pages for any missing listings."
+    }
+  ]
+}
