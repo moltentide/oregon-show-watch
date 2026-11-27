@@ -57,6 +57,10 @@ def collect_portland():
     name="Portland Has Things JSON"
     try:
         data=get("https://portland.hasthings.com/feeds/events.json").json()
+        print("PORTLAND TYPE:", type(data).__name__)
+        print("PORTLAND KEYS:", list(data.keys()) if isinstance(data, dict) else "List")
+        print("PORTLAND SAMPLE:", json.dumps(data)[:4000])
+
         rows=data if isinstance(data, list) else data.get("events", [])
         for x in rows:
             vn=(x.get("venue") or {})
