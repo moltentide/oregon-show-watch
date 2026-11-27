@@ -18,6 +18,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 icalendar python-dateutil
+
       - name: Refresh events
         run: python scripts/refresh.py
 
@@ -28,3 +31,4 @@ jobs:
           git add data/events.json
           git diff --cached --quiet || git commit -m "Refresh events"
           git push
+          
