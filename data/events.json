@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-27T23:52:56.006364+00:00",
+  "updatedAt": "2026-11-28T00:00:10.771182+00:00",
   "events": [
+    {
+      "title": "Bodysnatcher: Hell Is Here, Hell Is Home Tour",
+      "startsAt": "2026-11-28T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.etix.com/ticket/p/95559151/bodysnatcherhell-is-herehell-is-home-tour-portland-hawthorne-theatre",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
     {
       "title": "The Roundabouts Post-Thanksgiving Show",
       "startsAt": "2026-11-28T03:30:00+00:00",
@@ -10,6 +20,56 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Decadent 80s Dance Party featuring DJ NoN",
+      "startsAt": "2026-11-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.etix.com/ticket/p/59613739/decadent-80s-dance-party-portland-mcmenamins-crystal-ballroom",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Garcia Birthday Band (21+ Event)",
+      "startsAt": "2026-11-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe98_",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Black Friday Boot Scoot with Silk & Steel and Dance Lessons with Peggy and Jared",
+      "startsAt": "2026-11-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/black-friday-boot-scoot-with-showdown-saloon-tickets/14447064",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Grand Royale [Beastie Boys tribute] \u2022 Radio Clash [The Clash",
+      "startsAt": "2026-11-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/35054633",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Storm Large Holiday Ordeal",
+      "startsAt": "2026-11-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.aladdin-theater.com/#shows-feed",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Fermentopia",
@@ -22,6 +82,16 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Inaugural Holiday Bazaar Brewfest",
+      "startsAt": "2026-11-28T21:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.etix.com/ticket/p/85115632/1st-annual-holiday-bazaar-brewfest-portland-mcmenamins-crystal-ballroom?_gl=1*b270vo*_ga*MTYyNDExMDg5Mi4xNzQzNzIyNzQ5*_ga_BKTLLLLP9L*czE3OTE0OTQ2NjgkbzcwJGcwJHQxNzkxNDk0NjY4JGo2MCRsMCRoMA..",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "The Nutcracker: A Child's Tale",
       "startsAt": "2026-11-28T21:30:00+00:00",
       "city": "Bend",
@@ -30,6 +100,206 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "The Jewelry & Sap & Sludge Mother",
+      "startsAt": "2026-11-29T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108814860?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Amity Affliction: HOUSE OF CARDS 2026",
+      "startsAt": "2026-11-29T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.etix.com/ticket/p/74596907/the-amity-afflictionhouse-of-cards-2026-portland-roseland-theater",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
+      "startsAt": "2026-11-29T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/tony-furtado-band-15th-annual-post-thanksgiving-bash",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "FRIENDS IN LOW PLACES ~ 90s Country Night",
+      "startsAt": "2026-11-29T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ffriends-in-low-places-showdown-saloon-tickets%252F15031143%26utm_medium%3daffiliate",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "David Jacobs-Strain",
+      "startsAt": "2026-11-29T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/1040221601?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Ladrones \"Arriba La L\" Usa 2026 Tour",
+      "startsAt": "2026-11-29T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.etix.com/ticket/p/35310875/ladronesarriba-la-lusa-2026-tour-portland-hawthorne-theatre",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Cure, Depeche Mode & New Order Tribute Night",
+      "startsAt": "2026-11-29T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.etix.com/ticket/p/70048567/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Storm Large Holiday Ordeal",
+      "startsAt": "2026-11-29T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.aladdin-theater.com/#shows-feed",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Marc Maron: Yammering into the Void Tour",
+      "startsAt": "2026-11-30T00:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Maron26",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "40 Oz To Freedom - Sublime Tribute Band",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/211092",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Chai & Roses Disco Tea Party for QTBIPOC. Allies welcome.",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/40974314/chai-rosesdisco-tea-dance-party-for-qtbipoc-allies-21-portland-holocene",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Doctrine of Love - US Tour",
+      "startsAt": "2026-11-30T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.bandsintown.com/t/108450211?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-11-30T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Pink Martini",
+      "startsAt": "2026-11-30T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7U1A",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Damian Erskine",
+      "startsAt": "2026-11-30T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://portland.hasthings.com/events/damian-erskine-2026-11-29",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Square Dancing / KARAOKE @ 9:30",
+      "startsAt": "2026-12-01T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
+      "category": "community",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Kilans",
+      "startsAt": "2026-12-01T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108777646?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Insomnium & Amorphis",
+      "startsAt": "2026-12-02T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.bandsintown.com/t/108806166?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Night Lovell",
+      "startsAt": "2026-12-02T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.etix.com/ticket/p/36513310/night-lovell-portland-roseland-theater",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2026-12-02T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Jake Shimabukuro: Holidays in Hawaii",
@@ -42,6 +312,16 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "A John Waters Christmas",
+      "startsAt": "2026-12-02T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.bandsintown.com/t/1039150640?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Cat Clyde & Dean Johnson",
       "startsAt": "2026-12-02T04:00:00+00:00",
       "city": "Bend",
@@ -50,6 +330,46 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Tommy Fleece",
+      "startsAt": "2026-12-03T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.bandsintown.com/t/1040206318?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "1788-L",
+      "startsAt": "2026-12-03T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/209111",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Madam Cooper's Country Cabaret",
+      "startsAt": "2026-12-03T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fmadam-coopers-country-cabaret-showdown-saloon-tickets%252F14330084%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Moosecreek Park & Softly & HummusVacuum",
+      "startsAt": "2026-12-03T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/1039980603?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Hawthorne Crossing Open House",
@@ -62,6 +382,166 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Dirty Heads",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.bandsintown.com/t/108985511?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Matt Hansen - Hawthorne Theatre - Portland",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.etix.com/ticket/p/71275156/matt-hansen-the-orchid-tour-portland-hawthorne-theatre",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Nug, How Strange It Is, and Bonus Room",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fnug-how-strange-it-is-showdown-saloon-tickets%252F14383104%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Zepparella the Led Zeppelin Powerhouse",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Zepp26",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Blaize Jenkins",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/1040833493?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Dweezil Zappa DZ20: Like Father, Like Son",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "http://truewest.info/Zappa2026",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Gauri B",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "http://truewest.info/Gauri26",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "[motus] Gala",
+      "startsAt": "2026-12-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.eventbrite.com/e/motus-gala-tickets-2004753007211",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Renee Christine",
+      "startsAt": "2026-12-05T01:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.bandsintown.com/t/108971904?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Amber Autry : Happy Holler Tour",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/50577979/amber-autryhappy-holler-tour-late-show-portland-revolution-hall",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Great, Big Tour: Part Three",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108559134?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 1",
+      "startsAt": "2026-12-05T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ffluff-gravy-records-15th-showdown-saloon-tickets%252F14405794%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Kamasi Washington w/ Bartees Strange",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvt7e",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "New Constellations w/ Vox Rea",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J74p",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Unkle",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAedk8",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Cat Clyde & Dean Johnson",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/CCDJ26",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "How The Grouch Stole Christmas Tour",
       "startsAt": "2026-12-05T04:00:00+00:00",
       "city": "Bend",
@@ -70,6 +550,56 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "The Fretliners - When The Kettle Sings Tour",
+      "startsAt": "2026-12-05T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/201773",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Buck Meek w/ Kisser",
+      "startsAt": "2026-12-05T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "http://truewest.info/Meek26",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Frankie and the Witch Fingers & Gibby Haynes & Spoon Benders",
+      "startsAt": "2026-12-06T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.bandsintown.com/t/109002095?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Amp Live & Brother Ali & Eligh & The Grouch",
+      "startsAt": "2026-12-06T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.bandsintown.com/t/108920428?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Horsepower",
+      "startsAt": "2026-12-06T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108651095?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Holiday Magic - The Winter Lantern: Legend of Caerwyn",
@@ -92,6 +622,76 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.etix.com%252Fticket%252Fp%252F80307484%252Fmatt-rogersthis-time-its-reallychristmas-tour-portland-aladdin-theater%26utm_medium%3daffiliate",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Two Runner with Trinity Jane",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ftwo-runner-with-trinity-jane-showdown-saloon-tickets%252F14195514%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "feeble little horse",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70U7s",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Jessica Lea Mayfield",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108656205?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "http://truewest.info/Jayhawks26",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Zepparella the Led Zeppelin Powerhouse",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Zepp26",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Navidad con El Vez y Los Centuries",
+      "startsAt": "2026-12-06T04:30:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/navidad-con-el-vez-y-los-centuries",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Bend Holiday Market",
       "startsAt": "2026-12-06T18:00:00+00:00",
       "city": "Bend",
@@ -100,6 +700,426 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "School of Rock Vancouver Fall '26 Mid-Season Showcase",
+      "startsAt": "2026-12-06T19:30:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.eventbrite.com/e/school-of-rock-vancouver-fall-26-mid-season-showcase-tickets-2004049118862",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Katy Sue & the Holiness and Nina Yates & the Heartaches",
+      "startsAt": "2026-12-07T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/katy-sue-the-holiness-showdown-saloon-tickets/14442454",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Emo Orchestra with The Spill Canvas (21 and Over Only w/ Valid Photo ID)",
+      "startsAt": "2026-12-07T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvUo-",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Buffalo Traffic Jam",
+      "startsAt": "2026-12-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAef_E",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Choir! Choir! Choir!",
+      "startsAt": "2026-12-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70f0t",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Frost Children w/ Kuru",
+      "startsAt": "2026-12-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvz-f",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Pete Yorn solo acoustic - 25th Anniversary of musicforthemorningafter",
+      "startsAt": "2026-12-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PI0a",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-12-07T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Square Dancing / KARAOKE @ 9:30",
+      "startsAt": "2026-12-08T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
+      "category": "community",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Tiny Habits w/ Marie Dresselhuis",
+      "startsAt": "2026-12-08T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIa8",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Cannons",
+      "startsAt": "2026-12-08T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UOt",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2026-12-09T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Miss May I x Born Of Osiris - Ages 21+",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY_M",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Strawberry Guy",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70zoV",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Yaelokre",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbfV",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Ripe (21+ Event)",
+      "startsAt": "2026-12-10T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvo8k",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Spike and the Gimme Gimmes w/ Riverboat Gamblers",
+      "startsAt": "2026-12-10T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe7OZ",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
+      "startsAt": "2026-12-10T04:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fwhiskey-wednesday-with-special-guests-showdown-saloon-tickets%252F14363954%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Luke Burbank w/ Pattie Gonia",
+      "startsAt": "2026-12-11T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZYfN",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Angine de Poitrine",
+      "startsAt": "2026-12-11T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700fb",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra, Max Marcos, Big Spender, Katy & the Null Sets, and more",
+      "startsAt": "2026-12-11T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/holiday-variety-show-featuring-fc-showdown-saloon-tickets/14405634",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Emo Night Tour (21 and Over with Valid Photo ID)",
+      "startsAt": "2026-12-12T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4GN",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 1",
+      "startsAt": "2026-12-12T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ffluff-gravy-records-15th-showdown-saloon-tickets%252F14405794%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Desi Banks (18 and Over)",
+      "startsAt": "2026-12-12T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70aZF",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Angine de Poitrine",
+      "startsAt": "2026-12-12T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700fb",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Daft Disko (21+ Event)",
+      "startsAt": "2026-12-12T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Eyes Set To Kill - Ages 21+",
+      "startsAt": "2026-12-13T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ3fM",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Rumble At The Roseland",
+      "startsAt": "2026-12-13T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJ6",
+      "category": "sports",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
+      "startsAt": "2026-12-13T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/a-very-tradwife-christmas-with-showdown-saloon-tickets/14394434",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Pineapple Thief",
+      "startsAt": "2026-12-13T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/49936209/the-pineapple-thief-portland-revolution-hall",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Save Ferris: Happy Skalidays Tour - Ages 21_",
+      "startsAt": "2026-12-14T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA748s",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-12-14T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Young the Giant",
+      "startsAt": "2026-12-14T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UOY",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Square Dancing / KARAOKE @ 9:30",
+      "startsAt": "2026-12-15T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
+      "category": "community",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2026-12-16T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "An Evening With Phoebe Judge",
+      "startsAt": "2026-12-16T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvg83",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Don't Worry with Phoebe Judge",
+      "startsAt": "2026-12-16T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/30185800/criminalpresentsan-evening-with-phoebe-judge-portland-revolution-hall",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Almost Monday w/ In Color",
+      "startsAt": "2026-12-17T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Fk3",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
+      "startsAt": "2026-12-17T04:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fwhiskey-wednesday-with-special-guests-showdown-saloon-tickets%252F14363954%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Honey Revenge x Dead Poet Society",
+      "startsAt": "2026-12-18T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.etix.com/ticket/p/65167861/honey-revenge-x-dead-poet-society-portland-roseland-theater",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Eelke Kleijn",
+      "startsAt": "2026-12-18T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvY4Y",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Pistil, Sam Gelband, and Withholden",
+      "startsAt": "2026-12-19T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/pistil-sam-gelband-and-withholden-showdown-saloon-tickets/14383034",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Satsang",
@@ -126,7 +1146,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 0
+      "count": 108
     },
     {
       "name": "All Things Bend iCalendar",
