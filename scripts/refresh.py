@@ -91,6 +91,9 @@ def collect_eugene_rainorshows():
     name="Rain Or Shows (selected Eugene venue pages)"
     slugs=["wow-hall","mcdonald-theatre","cuthbert-amphitheater"]
     before=len(events)
+        slugs=["wow-hall"]
+    print("EUGENE SAMPLE:", BeautifulSoup(get("https://rainorshows.com/venue/wow-hall/").text,"html.parser").get_text(" ",strip=True)[:12000])
+
     try:
         for slug in slugs:
             url=f"https://rainorshows.com/venue/{slug}/"
