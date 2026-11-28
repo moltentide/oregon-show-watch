@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17252b">
+<meta name="theme-color" content="#e9dfc6">
 <title>Oregon Show Watch</title>
 <style>
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+
 :root{--ink:#17252b;--muted:#66777b;--paper:#f4f5f1;--card:#fff;--line:#dce2dd;--accent:#d45b3f;--green:#2c7659}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{background:var(--ink);color:#fff;padding:25px max(20px,calc((100vw - 1050px)/2)) 22px}
@@ -22,9 +24,24 @@ button{cursor:pointer}button.active{background:var(--ink);color:#fff;border-colo
 .empty,.notice{background:#fff;border:1px dashed #c8d2cc;border-radius:12px;padding:22px;color:var(--muted);text-align:center}
 footer{color:var(--muted);font-size:.78rem;margin-top:24px;line-height:1.5}
 @media(min-width:700px){.toolbar{grid-template-columns:2fr 1fr 1fr}.events{grid-template-columns:1fr 1fr}}
+
+:root{--ink:#24211e;--muted:#655747;--paper:#e9dfc6;--card:#f2e8d1;--line:#a99c82;--accent:#963b28;--green:#426044}
+body{background-color:var(--paper);background-image:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,rgba(90,65,35,.025) 4px);font-family:Georgia,serif}
+header{background:transparent;color:var(--ink);text-align:center;padding:30px 18px 20px;border-bottom:5px double var(--ink)}
+header h1{font-family:'UnifrakturMaguntia','Old English Text MT',Georgia,serif;font-weight:400;font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;letter-spacing:0;max-width:1050px;margin:auto}
+header p{color:var(--accent);font:bold .78rem/1.5 system-ui,sans-serif;letter-spacing:.15em;margin-top:14px}
+input,select,button{background:var(--card);border:1px solid var(--ink);border-radius:2px;font-family:system-ui,sans-serif;font-size:.88rem}
+button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.tabs{gap:5px}.tabs button{flex:1;padding:10px 6px}.meta{font-family:system-ui,sans-serif;flex-wrap:wrap}
+.event{border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:0;background:var(--card);grid-template-columns:62px minmax(0,1fr);box-shadow:2px 2px 0 #c9bda1}
+.date{background:var(--accent);color:#fff5df;border-radius:0;padding:10px 4px}.date span{color:#fff5df;font-family:system-ui,sans-serif}.date strong{font-size:1.8rem}
+.event h2{font-size:1.3rem;line-height:1.2;overflow-wrap:anywhere}.event p{font-family:system-ui,sans-serif}.event a{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:.73rem;text-decoration:underline;text-underline-offset:3px}
+.tag{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:0;font-family:system-ui,sans-serif;font-weight:700}.empty,.notice{background:var(--card);border-radius:0;border-color:var(--line)}
+footer{border-top:3px double var(--ink);padding-top:14px} :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:699px){.toolbar input{grid-column:1/-1}.tabs button{font-size:.78rem}main{padding:18px 12px 40px}}
 </style></head>
 <body>
-<header><h1>OREGON SHOW WATCH</h1><p>EUGENE · PORTLAND · BEND</p></header>
+<header><h1>Oregon Show Watch</h1><p>EUGENE · PORTLAND · BEND</p></header>
 <main>
 <div class="toolbar">
 <input id="search" placeholder="Search artists, venues, events…" aria-label="Search">
