@@ -88,31 +88,82 @@ def collect_bend():
     except Exception as e: statuses.append({"name":name,"ok":False,"error":str(e)[:180]})
 
 def collect_eugene_rainorshows():
-    name="Rain Or Shows (selected Eugene venue pages)"
-    slugs=["wow-hall","mcdonald-theatre","cuthbert-amphitheater"]
-    before=len(events)
-    slugs=["wow-hall"]
-    print("EUGENE SAMPLE:", BeautifulSoup(get("https://rainorshows.com/venue/wow-hall/").text,"html.parser").get_text(" ",strip=True)[:12000])
+    def collect_eugene_rainorshows():
+    from zoneinfo import ZoneInfo
 
-    try:
-        for slug in slugs:
-            url=f"https://rainorshows.com/venue/{slug}/"
-            soup=BeautifulSoup(get(url).text,"html.parser")
-            # Use structured Event data when provided; do not infer dates from unstructured prose.
-            for tag in soup.find_all("script",type="application/ld+json"):
-                try: obj=json.loads(tag.string or tag.get_text())
-                except Exception: continue
-                stack=obj if isinstance(obj,list) else [obj]
-                for item in stack:
-                    if item.get("@type")=="Event":
-                        loc=item.get("location",{})
-                        vn=loc.get("name","") if isinstance(loc,dict) else str(loc)
-                        venue=match_venue(vn+" "+soup.title.get_text(" ",strip=True),"Eugene")
-                        if not venue: venue=match_venue(soup.title.get_text(" ",strip=True),"Eugene")
-                        if venue: add_event(item.get("name"),item.get("startDate"),venue,item.get("url") or url,"","scheduled",name)
-        statuses.append({"name":name,"ok":True,"count":len(events)-before,
-                         "note":"Only structured event data is imported; check source pages for any missing listings."})
-    except Exception as e: statuses.append({"name":name,"ok":False,"error":str(e)[:180]})
+    name = "Rain Or Shows Eugene"
+    slugs = {
+        "wow-hall": "WOW Hall",
+        "mcdonald-theatre": "McDonald Theatre",
+        "cuthbert-amphitheater": "Cuthbert Amphitheater",
+        "blairally-vintage-arcade": "Blairally Vintage Arcade",
+        "hult-center": "Hult Center",
+        "the-jazz-station": "The Jazz Station",
+        "whirled-pies": "Whirled Pies",
+        "the-shedd-institute": "The Shedd Institute",
+    }
+
+    tz = ZoneInfo("America/Los_Angeles")
+    now = datetime.now(tz)
+    before = len(events)
+
+    for slug, venue_name in slugs.items():
+        try:
+            url = f"https://rainorshows.com/venue/{slug}/"
+            soup = BeautifulSoup(get(url).text, "html.parser")
+            venue = match_venue(venue_name, "Eugene")
+            count = len(events)
+
+            for li in soup.find_all("li"):
+                text = li.get_text(" ", strip=True)
+                date_match = re.search(
+                    r"\b(\d{1,2})/(\d{1,2})\b", text
+                )
+                time_match = re.search(
+                    r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b",
+                    text, re.I
+                )
+                link = li.find("a", href=True)
+
+                if not date_match or not time_match or not link:
+                    continue
+
+                month, day = map(int, date_match.groups())
+                clock = datetime.strptime(
+                    " ".join(time_match.groups()).upper(),
+                    "%I:%M %p"
+                )
+
+                year = now.year
+                if (month, day) < (now.month, now.day):
+                    year += 1
+
+                start = datetime(
+                    year, month, day,
+                    clock.hour, clock.minute,
+                    tzinfo=tz
+                )
+
+                add_event(
+                    link.get_text(" ", strip=True),
+                    start.isoformat(),
+                    venue,
+                    urljoin(url, link["href"]),
+                    "music", "scheduled", name
+                )
+
+            print(venue_name, "events:", len(events) - count)
+
+        except Exception as e:
+            print(venue_name, "error:", str(e))
+
+    statuses.append({
+        "name": name,
+        "ok": len(events) > before,
+        "count": len(events) - before
+    })
+
+
 
 collect_portland()
 collect_bend()
