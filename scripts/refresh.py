@@ -90,10 +90,7 @@ def collect_eugene_rainorshows():
     now = datetime.now(tz)
     before = len(events)
     slugs = {"wow-hall": "WOW Hall", "mcdonald-theatre": "McDonald Theatre",
-             "cuthbert-amphitheater": "Cuthbert Amphitheater",
-             "blairally-vintage-arcade": "Blairally Vintage Arcade",
-             "hult-center": "Hult Center", "the-jazz-station": "The Jazz Station",
-             "whirled-pies": "Whirled Pies", "the-shedd-institute": "The Shedd Institute"}
+             "cuthbert-amphitheater": "Cuthbert Amphitheater"}
     for slug, venue_name in slugs.items():
         count = len(events)
         try:
@@ -122,9 +119,55 @@ def collect_eugene_rainorshows():
             print(venue_name, "error:", str(e))
     statuses.append({"name": name, "ok": len(events) > before, "count": len(events) - before})
 
+
+def collect_eugene_tonight():
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/Los_Angeles")
+    now = datetime.now(tz)
+    targets = [v for v in VENUES if v["city"] == "Eugene" and v["name"] in {
+        "Blairally Vintage Arcade", "Hult Center", "The Jazz Station",
+        "Whirled Pies", "The Shedd Institute"}]
+    name = "Eugene Tonight"
+    counts = {v["name"]: 0 for v in targets}
+    for path in ("live-music", "dj-dance"):
+        url = "https://eugenetonight.com/" + path
+        try:
+            soup = BeautifulSoup(get(url).text, "html.parser")
+            day = None
+            for tag in soup.find_all(["h2", "h3", "a"]):
+                if tag.name != "a":
+                    m = re.fullmatch(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Za-z]+)\s+(\d{1,2})", tag.get_text(" ", strip=True))
+                    if m:
+                        d = datetime.strptime(f"{m[1]} {m[2]} {now.year}", "%B %d %Y")
+                        if (now.date() - d.date()).days > 180:
+                            d = d.replace(year=now.year + 1)
+                        day = d
+                    continue
+                if day is None or not tag.get("href"):
+                    continue
+                text = tag.get_text(" ", strip=True)
+                m = re.match(r"^(?:[A-Z]\s+)?(\d{1,2})(?::(\d{2}))?\s*(am|pm)\s+(.+)$", text, re.I)
+                if not m: continue
+                for v in targets:
+                    loc = re.search(r"\b" + re.escape(v["name"]) + r"\b", m[4], re.I)
+                    if not loc: continue
+                    title = m[4][:loc.start()].strip()
+                    hour = int(m[1]) % 12 + (12 if m[3].lower() == "pm" else 0)
+                    start = day.replace(hour=hour, minute=int(m[2] or 0), tzinfo=tz)
+                    before = len(events)
+                    add_event(title, start.isoformat(), v, urljoin(url, tag["href"]), "music", "scheduled", name)
+                    counts[v["name"]] += len(events) - before
+                    break
+        except Exception as e:
+            print(name, path, "error:", str(e))
+    for venue, count in counts.items():
+        print(venue, "events:", count)
+    statuses.append({"name": name, "ok": all(counts.values()), "count": sum(counts.values()), "venues": counts})
+
 collect_portland()
 collect_bend()
 collect_eugene_rainorshows()
+collect_eugene_tonight()
 
 # De-duplicate by venue, normalized title and local calendar date.
 unique={}
