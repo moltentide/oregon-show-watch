@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T09:14:22.469681+00:00",
+  "updatedAt": "2026-11-28T11:41:19.594768+00:00",
   "events": [
     {
       "title": "Fermentopia",
@@ -1912,6 +1912,12 @@
       "name": "Hayden Homes Amphitheater official calendar",
       "ok": true,
       "count": 4
+    },
+    {
+      "name": "Ticketmaster playlist artists",
+      "ok": true,
+      "skipped": true,
+      "reason": "API key not configured"
     }
   ]
 }
