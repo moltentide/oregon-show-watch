@@ -21,6 +21,8 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4 icalendar python-dateutil
       - name: Refresh events
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
         run: python scripts/refresh.py
       - name: Save events
         run: |
