@@ -30,6 +30,7 @@ def match_venue(raw, city=None):
       ("Portland","McMenamins Crystal Ballroom"): "Crystal Ballroom",
       ("Portland","The Get Down Music Venue"): "The Get Down",
       ("Bend","Midtown Music Hall"): "Midtown Ballroom / Domino Room",
+      ("Bend","Midtown Ballroom"): "Midtown Ballroom / Domino Room",
       ("Bend","Domino Room"): "Midtown Ballroom / Domino Room",
       ("Eugene","Cuthbert Amphitheater"): "Cuthbert Amphitheater",
     }
@@ -129,7 +130,7 @@ def collect_eugene_tonight():
         "Whirled Pies", "The Shedd Institute"}]
     name = "Eugene Tonight"
     counts = {v["name"]: 0 for v in targets}
-    for path in ("live-music", "dj-dance"):
+    for path in ("live-music", "dj-nights"):
         url = "https://eugenetonight.com/" + path
         try:
             soup = BeautifulSoup(get(url).text, "html.parser")
@@ -164,6 +165,45 @@ def collect_eugene_tonight():
         print(venue, "events:", count)
     statuses.append({"name": name, "ok": all(counts.values()), "count": sum(counts.values()), "venues": counts})
 
+def collect_midtown():
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo('America/Los_Angeles')
+    now = datetime.now(tz)
+    name = 'Midtown official calendar'
+    url = 'https://midtownballroom.com/calendar'
+    before = len(events)
+    try:
+        venue = next(v for v in VENUES if v['city'] == 'Bend' and v['name'] == 'Midtown Ballroom / Domino Room')
+        soup = BeautifulSoup(get(url).text, 'html.parser')
+        for heading in soup.find_all(['h2', 'h3', 'h4']):
+            title = heading.get_text(' ', strip=True)
+            if not title or re.search(r'\bannex\b|moonlight market|celebration of life|Nicole Aimee Schreiber', title, re.I):
+                continue
+            for parent in list(heading.parents)[:7]:
+                text = parent.get_text(' ', strip=True)
+                dates = re.findall(r'\b(\d{1,2})/(\d{1,2})\b', text)
+                times = re.findall(r'\b(\d{1,2}):(\d{2})\s*(am|pm)\b', text, re.I)
+                if len(set(dates)) != 1 or len(set(times)) != 1:
+                    continue
+                month, day = map(int, dates[0])
+                h, minute, ap = times[0]
+                year = now.year + ((month, day) < (now.month, now.day) and now.month - month > 6)
+                try:
+                    start = datetime(year, month, day, int(h)%12 + (12 if ap.lower() == 'pm' else 0), int(minute), tzinfo=tz)
+                except ValueError:
+                    break
+                link = heading.find('a', href=True) or parent.find('a', href=True, string=re.compile(r'Buy|Box Office', re.I))
+                if link is None:
+                    link = next((a for a in parent.find_all('a', href=True) if a.get_text(' ', strip=True) == title), None)
+                add_event(title, start.isoformat(), venue, urljoin(url, link['href']) if link else url, 'music', 'scheduled', name)
+                break
+        statuses.append({'name': name, 'ok': len(events)>before, 'count': len(events)-before})
+    except Exception as e:
+        statuses.append({'name': name, 'ok': False, 'error': str(e)[:180]})
+    print(name, 'events:', len(events)-before)
+
+
+collect_midtown()
 collect_portland()
 collect_bend()
 collect_eugene_rainorshows()
@@ -177,3 +217,8 @@ for e in events:
 out={"updatedAt":datetime.now(timezone.utc).isoformat(),"events":sorted(unique.values(),key=lambda x:x["startsAt"]),"sources":statuses}
 (ROOT/"data/events.json").write_text(json.dumps(out,indent=2))
 print(f"Wrote {len(out['events'])} events; source statuses: {statuses}")
+
+print("VENUE AUDIT (unique listings):")
+for v in VENUES:
+    count = sum(e["city"] == v["city"] and e["venue"] == v["name"] for e in out["events"])
+    print(f"{v['city']} | {v['name']} | {count}")
