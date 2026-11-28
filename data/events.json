@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-28T00:36:07.576921+00:00",
+  "updatedAt": "2026-11-28T00:42:47.753097+00:00",
   "events": [
+    {
+      "title": "Katacombs: Bend's Premier Goth Night at The Domino Room",
+      "startsAt": "2026-11-27T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.facebook.com/events/1651078166422955/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
+      "title": "Church of 80s: DJ Jen \"Dr. Ake\" & Mel's Black Friday Takeover",
+      "startsAt": "2026-11-27T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/church-of-80s-dj-jen-dr-ake-and-mels-black-friday-takeover-1136",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
     {
       "title": "Bodysnatcher: Hell Is Here, Hell Is Home Tour",
       "startsAt": "2026-11-28T03:00:00+00:00",
@@ -90,6 +110,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "LEFTOVER STUFFING: Zaiden, Treejay Deejay & Chris Undermind",
+      "startsAt": "2026-11-28T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/leftover-stuffing-zaiden-treejay-deejay-and-chris-undermind-730",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "The Nutcracker: A Child's Tale",
@@ -422,6 +452,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Maddy O'Neal, Shalyssa, & Mango at Midtown Ballroom",
+      "startsAt": "2026-12-03T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/maddy-oneal-at-midtown-ballroom-tickets-2004488885215",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "Skillethead (First Thursday Acoustic Americana)",
       "startsAt": "2026-12-03T19:30:00-08:00",
       "city": "Eugene",
@@ -532,11 +572,31 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "FAMILY MYSTIC",
+      "startsAt": "2026-12-04T19:30:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://parallel44presents.com/event/6732898/779699965/family-mystic",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "Dan Davey & Friends: A Charlie Brown Christmas",
       "startsAt": "2026-12-04T19:30:00-08:00",
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://eugenetonight.com/events/dan-davey-and-friends-a-charlie-brown-christmas-975",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Church of 80's",
+      "startsAt": "2026-12-04T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://www.blairally.com/",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -650,6 +710,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Crank It Up For KPOV! at The Domino Room",
+      "startsAt": "2026-12-05T18:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.zeffy.com/en-US/ticketing/turn-it-up-for-kpov",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "Adam Harris Quartet",
@@ -1112,6 +1182,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "5th Annual Holiday Benefit Jam at The Domino Room",
+      "startsAt": "2026-12-11T18:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/zenart-ink-studios-5th-annual-holiday-benefit-jam-tickets-2003638334194",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "Beyond Toxics Fundraiser Concert with Aaron Meyer",
       "startsAt": "2026-12-11T19:00:00-08:00",
       "city": "Eugene",
@@ -1137,6 +1217,16 @@
       "city": "Eugene",
       "venue": "Whirled Pies",
       "url": "https://eugenetonight.com/events/the-royal-we-wayne-horvitz-skerik-andy-coe-dvonne-lewis-and-geoff-harp-1115",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Church of 80's",
+      "startsAt": "2026-12-11T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://www.blairally.com/",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1212,6 +1302,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Jeff Miller & The Congregation at The Domino Room",
+      "startsAt": "2026-12-12T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/jeff-miller-the-congregation-at-the-domino-room-tickets-1991018961310",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "The Community Center for the Performing Arts Annual Membership Party at WOW Hall with Rizo and Making Movies",
       "startsAt": "2026-12-12T20:00:00-08:00",
       "city": "Eugene",
@@ -1237,6 +1337,16 @@
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://eugenetonight.com/events/the-nutcracker-suite-8-pm-show-904",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "DJ Mandy Mac: 90s vs 00s",
+      "startsAt": "2026-12-12T22:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/dj-mandy-mac-90s-vs-00s-639",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1452,6 +1562,16 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Church of 80's",
+      "startsAt": "2026-12-18T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://www.blairally.com/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Pistil, Sam Gelband, and Withholden",
       "startsAt": "2026-12-19T04:00:00+00:00",
       "city": "Portland",
@@ -1460,6 +1580,36 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Church of 80's",
+      "startsAt": "2026-12-25T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://www.blairally.com/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Holiday Ho Down: Treejay Deejay, Soul Caller & Jiggedy",
+      "startsAt": "2026-12-26T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/holiday-ho-down-treejay-deejay-soul-caller-and-jiggedy-1112",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "DJ Mandy Mac: 90s vs 00s NYE Dance Party",
+      "startsAt": "2026-12-31T22:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/dj-mandy-mac-90s-vs-00s-nye-dance-party-731",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Kawaii Rave",
@@ -1634,6 +1784,11 @@
   ],
   "sources": [
     {
+      "name": "Midtown official calendar",
+      "ok": true,
+      "count": 12
+    },
+    {
       "name": "Portland Has Things JSON",
       "ok": true,
       "count": 108
@@ -1651,9 +1806,9 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 24,
+      "count": 33,
       "venues": {
-        "Blairally Vintage Arcade": 3,
+        "Blairally Vintage Arcade": 12,
         "Hult Center": 4,
         "The Jazz Station": 11,
         "Whirled Pies": 5,
