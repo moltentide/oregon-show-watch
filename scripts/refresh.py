@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Daily event collector for Oregon Show Watch.
-Sources are intentionally conservative: only retain events tied to the 24 chosen venues.
+Existing venue feeds retain the 24 chosen venues; optional artist feed covers Oregon.
 """
 import json, os, re
 from datetime import datetime, timezone
@@ -249,12 +249,81 @@ def collect_amphitheaters():
         print(name, "events:", len(events)-before)
 
 
+def collect_ticketmaster_artists():
+    from zoneinfo import ZoneInfo
+    name = 'Ticketmaster playlist artists'
+    api_key = os.environ.get('TICKETMASTER_API_KEY', '').strip()
+    if not api_key:
+        statuses.append({'name': name, 'ok': True, 'skipped': True, 'reason': 'API key not configured'})
+        return
+    before = len(events)
+    try:
+        import unicodedata
+        def artist_key(s):
+            return ' '.join(unicodedata.normalize('NFKC', s).casefold().split())
+        artists = {artist_key(a) for a in json.loads((ROOT / 'data/artists.json').read_text()) if isinstance(a, str) and a.strip()}
+        # Monthly windows avoid the Discovery API deep paging limit.
+        from dateutil.relativedelta import relativedelta
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        pending = []
+        for month in range(12):
+            start = now + relativedelta(months=month)
+            end = now + relativedelta(months=month+1)
+            page = 0
+            while True:
+                response = requests.get('https://app.ticketmaster.com/discovery/v2/events.json', params={
+                    'apikey': api_key, 'countryCode': 'US', 'stateCode': 'OR',
+                    'classificationName': 'music', 'size': 100, 'page': page,
+                    'startDateTime': start.strftime('%Y-%m-%dT%H:%M:%SZ'),
+                    'endDateTime': end.strftime('%Y-%m-%dT%H:%M:%SZ')}, timeout=25)
+                if response.status_code != 200:
+                    raise RuntimeError(f'Ticketmaster HTTP {response.status_code}')
+                payload = response.json()
+                for item in payload.get('_embedded', {}).get('events', []):
+                    embedded = item.get('_embedded', {})
+                    matched = [a['name'] for a in embedded.get('attractions', []) if a.get('name') and artist_key(a['name']) in artists]
+                    if not matched: continue
+                    dates = item.get('dates', {})
+                    status = dates.get('status', {}).get('code', 'scheduled')
+                    if status in ('cancelled', 'canceled', 'postponed'): continue
+                    d = dates.get('start', {})
+                    for v in embedded.get('venues', [])[:1]:
+                        if v.get('state', {}).get('stateCode') != 'OR': continue
+                        city, venue_name = v.get('city', {}).get('name'), v.get('name')
+                        if not city or not venue_name or not d.get('localDate'): continue
+                        tz = ZoneInfo(v.get('timezone') or dates.get('timezone') or 'America/Los_Angeles')
+                        local_date = d['localDate']
+                        if local_date < datetime.now(tz).date(): continue
+                        known = bool(d.get('localTime')) and not d.get('timeTBA') and not d.get('noSpecificTime')
+                        if d.get('dateTBA') or d.get('dateTBD'): continue
+                        dt = datetime.fromisoformat(local_date + 'T' + (d['localTime'] if known else '00:00:00')).replace(tzinfo=tz)
+                        if known and dt < now: continue
+                        venue = match_venue(venue_name, city) or {'city': city, 'name': venue_name}
+                        pending.append({'title': item.get('name') or ', '.join(matched), 'startsAt': dt.isoformat(), 'city': venue['city'], 'venue': venue['name'], 'url': item.get('url', ''), 'category': 'music', 'status': status, 'source': name, 'playlistArtists': matched, 'startTimeKnown': known})
+                page += 1
+                total = payload.get('page', {}).get('totalPages', 0)
+                if page >= total: break
+                if page >= 10: raise RuntimeError('Ticketmaster monthly paging limit reached')
+        for new in pending:
+            duplicate = next((e for e in events if norm(e['city']) == norm(new['city']) and norm(e['venue']) == norm(new['venue']) and e['startsAt'][:10] == new['startsAt'][:10] and norm(e['title']) == norm(new['title'])), None)
+            if duplicate is not None:
+                duplicate['playlistArtists'] = sorted(set(duplicate.get('playlistArtists', []) + new['playlistArtists']))
+            else:
+                events.append(new)
+        statuses.append({'name': name, 'ok': True, 'count': len(events)-before, 'matchedArtists': len(artists)})
+    except Exception as e:
+        # Do not log exception URLs, which may contain the API key.
+        statuses.append({'name': name, 'ok': False, 'error': type(e).__name__ + (': ' + str(e) if isinstance(e, RuntimeError) else '')})
+
+
 collect_midtown()
 collect_portland()
 collect_bend()
 collect_eugene_rainorshows()
 collect_eugene_tonight()
 collect_amphitheaters()
+
+collect_ticketmaster_artists()
 
 # De-duplicate by venue, normalized title and local calendar date.
 unique={}
