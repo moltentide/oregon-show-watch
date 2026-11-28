@@ -39,10 +39,15 @@ button.active{background:var(--accent);border-color:var(--accent);color:#fff}
 .tag{background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:0;font-family:system-ui,sans-serif;font-weight:700}.empty,.notice{background:var(--card);border-radius:0;border-color:var(--line)}
 footer{border-top:3px double var(--ink);padding-top:14px} :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:699px){.toolbar input{grid-column:1/-1}.tabs button{font-size:.78rem}main{padding:18px 12px 40px}}
+
+.support{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 16px;margin-bottom:16px;border-bottom:1px solid var(--line);font: .85rem/1.4 system-ui,sans-serif;color:var(--muted)}
+.support a{display:inline-block;flex-shrink:0;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border:1px solid var(--accent);border-radius:2px}.support a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 </style></head>
 <body>
 <header><h1>Oregon Show Watch</h1><p>EUGENE · PORTLAND · BEND</p></header>
 <main>
+<aside class="support" aria-label="Support this project"><span>Independently built. Always free.</span><a href="https://venmo.com/code?user_id=2933313891205120431&amp;created=1795855657" target="_blank" rel="noopener noreferrer">Donate via Venmo ↗</a></aside>
+
 <div class="toolbar">
 <input id="search" placeholder="Search artists, venues, events…" aria-label="Search">
 <select id="venueFilter" aria-label="Filter by venue"><option value="">All 24 venues</option></select>
