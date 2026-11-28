@@ -203,11 +203,58 @@ def collect_midtown():
     print(name, 'events:', len(events)-before)
 
 
+def collect_amphitheaters():
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/Los_Angeles")
+    date_pattern = r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}\b"
+    for city, venue_name, url in (("Eugene", "Cuthbert Amphitheater", "https://thecuthbert.com/events/"), ("Bend", "Hayden Homes Amphitheater", "https://www.bendconcerts.com/events")):
+        name = venue_name + " official calendar"
+        before = len(events)
+        try:
+            venue = next(v for v in VENUES if v["city"] == city and v["name"] == venue_name)
+            soup = BeautifulSoup(get(url).text, "html.parser")
+            for heading in soup.find_all(["h2", "h3", "h4"]):
+                title = heading.get_text(" ", strip=True)
+                if not title: continue
+                date = re.search(date_pattern, title)
+                card = heading
+                if date:
+                    title = title[date.end():].strip(" –—-:")
+                else:
+                    for parent in list(heading.parents)[:6]:
+                        matches = list(re.finditer(date_pattern, parent.get_text(" ", strip=True)))
+                        if len(matches) == 1:
+                            date = matches[0]
+                            card = parent
+                            break
+                        if len(matches) > 1: break
+                if not date or not title: continue
+                if card is heading:
+                    for parent in list(heading.parents)[:5]:
+                        if len(list(re.finditer(date_pattern, parent.get_text(" ", strip=True)))) != 1: break
+                        card = parent
+                        if parent.find("a", href=True): break
+                start = datetime.strptime(date.group(), "%B %d, %Y").replace(tzinfo=tz)
+                if start.date() < datetime.now(tz).date(): continue
+                link = next((a for a in card.find_all("a", href=True) if a.get_text(" ", strip=True) in (title, "Event Info", "View Event")), None)
+                if link is None: link = card.find("a", href=True)
+                event_url = urljoin(url, link["href"]) if link else url
+                # Midnight is a date-only placeholder, not a confirmed show time.
+                add_event(title, start.isoformat(), venue, event_url, "music", "scheduled", name)
+                if events and events[-1]["source"] == name and events[-1]["title"] == title:
+                    events[-1]["startTimeKnown"] = False
+            statuses.append({"name": name, "ok": len(events)>before, "count": len(events)-before})
+        except Exception as e:
+            statuses.append({"name": name, "ok": False, "error": str(e)[:180]})
+        print(name, "events:", len(events)-before)
+
+
 collect_midtown()
 collect_portland()
 collect_bend()
 collect_eugene_rainorshows()
 collect_eugene_tonight()
+collect_amphitheaters()
 
 # De-duplicate by venue, normalized title and local calendar date.
 unique={}
