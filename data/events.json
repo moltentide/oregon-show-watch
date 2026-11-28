@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T00:24:29.207401+00:00",
+  "updatedAt": "2026-11-28T00:36:07.576921+00:00",
   "events": [
     {
       "title": "Bodysnatcher: Hell Is Here, Hell Is Home Tour",
@@ -272,6 +272,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Mark O'Connor's An Appalachian Christmas",
+      "startsAt": "2026-12-01T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/mark-oconnors-an-appalachian-christmas-195",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Insomnium & Amorphis",
       "startsAt": "2026-12-02T03:00:00+00:00",
       "city": "Portland",
@@ -332,6 +342,46 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Cash Shepski Quintet (One Set Wednesday)",
+      "startsAt": "2026-12-02T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/cash-shepski-quintet-one-set-wednesday-900",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Jammin' with the Pros Jazz Jam",
+      "startsAt": "2026-12-02T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Whirled Pies",
+      "url": "https://eugenetonight.com/events/jammin-with-the-pros-jazz-jam-1016",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Cat Clyde & Dean Johnson",
+      "startsAt": "2026-12-02T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/cat-clyde-and-dean-johnson-196",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Jake Shimabukuro: Holidays in Hawaii",
+      "startsAt": "2026-12-02T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/jake-shimabukuro-holidays-in-hawaii-348",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Tommy Fleece",
       "startsAt": "2026-12-03T03:00:00+00:00",
       "city": "Portland",
@@ -370,6 +420,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Skillethead (First Thursday Acoustic Americana)",
+      "startsAt": "2026-12-03T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/skillethead-first-thursday-acoustic-americana-1019",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Ianto, The Get",
+      "startsAt": "2026-12-03T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/ianto-the-get-1014",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Hawthorne Crossing Open House",
@@ -460,6 +530,16 @@
       "category": "dj-party",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Dan Davey & Friends: A Charlie Brown Christmas",
+      "startsAt": "2026-12-04T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/dan-davey-and-friends-a-charlie-brown-christmas-975",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Renee Christine",
@@ -572,6 +652,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Adam Harris Quartet",
+      "startsAt": "2026-12-05T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/adam-harris-quartet-1020",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Buck Meek",
       "startsAt": "2026-12-05T20:00:00-08:00",
       "city": "Eugene",
@@ -580,6 +670,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Marv Ellis: Album Release Party w/ Full Band",
+      "startsAt": "2026-12-05T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/marv-ellis-album-release-party-w-full-band-638",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Frankie and the Witch Fingers & Gibby Haynes & Spoon Benders",
@@ -702,6 +802,26 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Gloria! A Holiday Celebration",
+      "startsAt": "2026-12-06T14:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/gloria-a-holiday-celebration-1085",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Eric Alterman (Classical on Broadway)",
+      "startsAt": "2026-12-06T15:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/eric-alterman-classical-on-broadway-1021",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Bend Holiday Market",
       "startsAt": "2026-12-06T18:00:00+00:00",
       "city": "Bend",
@@ -790,6 +910,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "First Monday Big Band",
+      "startsAt": "2026-12-07T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://www.thejazzstation.org/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Square Dancing / KARAOKE @ 9:30",
@@ -912,6 +1042,26 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Tim Isaac Charity Concert",
+      "startsAt": "2026-12-10T18:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Whirled Pies",
+      "url": "https://eugenetonight.com/events/tim-isaac-charity-concert-1114",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Eugene Symphony: Tchaikovsky Violin Concerto",
+      "startsAt": "2026-12-10T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/eugene-symphony-tchaikovsky-violin-concerto-198",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Mason Jennings",
       "startsAt": "2026-12-10T20:00:00-08:00",
       "city": "Eugene",
@@ -952,6 +1102,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "The Nutcracker Suite (5:30 PM show)",
+      "startsAt": "2026-12-11T17:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/the-nutcracker-suite-5-30-pm-show-901",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Beyond Toxics Fundraiser Concert with Aaron Meyer",
       "startsAt": "2026-12-11T19:00:00-08:00",
       "city": "Eugene",
@@ -960,6 +1120,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "The Nutcracker Suite (8 PM show)",
+      "startsAt": "2026-12-11T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/the-nutcracker-suite-8-pm-show-902",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "The Royal We: Wayne Horvitz, Skerik, Andy Coe, D'vonne Lewis & Geoff Harper",
+      "startsAt": "2026-12-11T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Whirled Pies",
+      "url": "https://eugenetonight.com/events/the-royal-we-wayne-horvitz-skerik-andy-coe-dvonne-lewis-and-geoff-harp-1115",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Emo Night Tour (21 and Over with Valid Photo ID)",
@@ -1012,6 +1192,26 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "R.A.D. Building Benefit: Dry Socket, Pig City, Confluence & Final Choice",
+      "startsAt": "2026-12-12T16:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/r-a-d-building-benefit-dry-socket-pig-city-confluence-and-final-choice-897",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "The Nutcracker Suite (5:30 PM show)",
+      "startsAt": "2026-12-12T17:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/the-nutcracker-suite-5-30-pm-show-903",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "The Community Center for the Performing Arts Annual Membership Party at WOW Hall with Rizo and Making Movies",
       "startsAt": "2026-12-12T20:00:00-08:00",
       "city": "Eugene",
@@ -1020,6 +1220,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "An Evening with the Garcia Birthday Band",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Whirled Pies",
+      "url": "https://eugenetonight.com/events/an-evening-with-the-garcia-birthday-band-977",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "The Nutcracker Suite (8 PM show)",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/the-nutcracker-suite-8-pm-show-904",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Eyes Set To Kill - Ages 21+",
@@ -1150,6 +1370,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Jammin' with the Pros Jazz Jam",
+      "startsAt": "2026-12-16T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Whirled Pies",
+      "url": "https://eugenetonight.com/events/jammin-with-the-pros-jazz-jam-1017",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Xander Buck (One Set Wednesday)",
+      "startsAt": "2026-12-16T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/xander-buck-one-set-wednesday-905",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Almost Monday w/ In Color",
@@ -1407,6 +1647,18 @@
       "name": "Rain Or Shows Eugene",
       "ok": true,
       "count": 25
+    },
+    {
+      "name": "Eugene Tonight",
+      "ok": true,
+      "count": 24,
+      "venues": {
+        "Blairally Vintage Arcade": 3,
+        "Hult Center": 4,
+        "The Jazz Station": 11,
+        "Whirled Pies": 5,
+        "The Shedd Institute": 1
+      }
     }
   ]
 }
