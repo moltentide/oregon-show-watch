@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-11-28T21:34:10.023914+00:00",
+  "updatedAt": "2026-11-29T21:34:26.977558+00:00",
   "events": [
-    {
-      "title": "LEFTOVER STUFFING: Zaiden, Treejay Deejay & Chris Undermind",
-      "startsAt": "2026-11-28T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/leftover-stuffing-zaiden-treejay-deejay-and-chris-undermind-730",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "The Jewelry & Sap & Sludge Mother",
-      "startsAt": "2026-11-29T02:00:00+00:00",
-      "city": "Portland",
-      "venue": "Polaris Hall",
-      "url": "https://www.bandsintown.com/t/108814860?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Amity Affliction: HOUSE OF CARDS 2026",
-      "startsAt": "2026-11-29T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.etix.com/ticket/p/74596907/the-amity-afflictionhouse-of-cards-2026-portland-roseland-theater",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
-      "startsAt": "2026-11-29T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/tony-furtado-band-15th-annual-post-thanksgiving-bash",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "FRIENDS IN LOW PLACES ~ 90s Country Night",
-      "startsAt": "2026-11-29T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ffriends-in-low-places-showdown-saloon-tickets%252F15031143%26utm_medium%3daffiliate",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "David Jacobs-Strain",
-      "startsAt": "2026-11-29T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.bandsintown.com/t/1040221601?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Ladrones \"Arriba La L\" Usa 2026 Tour",
-      "startsAt": "2026-11-29T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.etix.com/ticket/p/35310875/ladronesarriba-la-lusa-2026-tour-portland-hawthorne-theatre",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Cure, Depeche Mode & New Order Tribute Night",
-      "startsAt": "2026-11-29T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Wonder Ballroom",
-      "url": "https://www.etix.com/ticket/p/70048567/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Storm Large Holiday Ordeal",
-      "startsAt": "2026-11-29T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "https://www.aladdin-theater.com/#shows-feed",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Marc Maron: Yammering into the Void Tour",
       "startsAt": "2026-11-30T00:00:00+00:00",
@@ -932,6 +842,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Father of Peace",
+      "startsAt": "2026-12-08T02:30:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.bandsintown.com/t/108562176?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Square Dancing / KARAOKE @ 9:30",
       "startsAt": "2026-12-08T03:00:00+00:00",
       "city": "Portland",
@@ -956,7 +876,27 @@
       "startsAt": "2026-12-08T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UOt",
+      "url": "https://www.bandsintown.com/t/1040485313?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Born of Osiris & Convictions & Downswing & Miss May I",
+      "startsAt": "2026-12-09T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.bandsintown.com/t/108769344?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Halo / Cathedral Bells",
+      "startsAt": "2026-12-09T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/1040267049?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -972,12 +912,12 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Miss May I x Born Of Osiris - Ages 21+",
+      "title": "Miss May I x Born of Osiris: The Perpetural Iron Tour",
       "startsAt": "2026-12-09T04:00:00+00:00",
       "city": "Portland",
       "venue": "Hawthorne Theatre",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZY_M",
-      "category": "music",
+      "url": "https://www.etix.com/ticket/p/99332792/born-of-osiris-x-miss-may-i-portland-hawthorne-theatre",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -992,11 +932,21 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Yaelokre",
+      "title": "Yaelokre & Ben Caplan & Keath \u00d3sk",
       "startsAt": "2026-12-09T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvbfV",
+      "url": "https://www.bandsintown.com/t/108546698?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Oliver Hazard",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "http://truewest.info/Hazard26",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1020,6 +970,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Bryan Andrews Music",
+      "startsAt": "2026-12-10T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108641981?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Ripe (21+ Event)",
@@ -1552,6 +1512,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-12-21T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Church of 80's",
       "startsAt": "2026-12-25T21:15:00-08:00",
       "city": "Eugene",
@@ -1620,6 +1590,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Asher Fulero & Friends featuring Curtis Salgado at The Domino Room",
+      "startsAt": "2027-01-15T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/asher-fulero-friends-featuring-curtis-salgado-at-the-domino-room-tickets-2004962242038",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
+      "title": "TJ (Tanael Joachim) at The Domino Room",
+      "startsAt": "2027-01-16T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/tj-tanael-joachim-at-the-domino-room-tickets-1979748423829",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "Asher Fulero & Friends featuring Curtis Salgado",
@@ -1762,6 +1752,26 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "CODEFENDANTS + Jakob Nowell and THE CASTLE",
+      "startsAt": "2027-02-26T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-02-26-wow-hall-codefendants-jakob-nowell-and-the-castle/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Dirtwire \u2013 Zodiac Tour",
+      "startsAt": "2027-02-27T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-02-27-mcdonald-theatre-dirtwire-zodiac-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
       "title": "Matchbox Twenty",
       "startsAt": "2027-06-05T00:00:00-07:00",
       "city": "Bend",
@@ -1854,12 +1864,12 @@
     {
       "name": "Midtown official calendar",
       "ok": true,
-      "count": 12
+      "count": 16
     },
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 109
+      "count": 107
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1869,14 +1879,14 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 25
+      "count": 27
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "venues": {
-        "Blairally Vintage Arcade": 11,
+        "Blairally Vintage Arcade": 10,
         "Hult Center": 4,
         "The Jazz Station": 12,
         "Whirled Pies": 5,
