@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-01T04:27:21.911884+00:00",
+  "updatedAt": "2026-12-02T12:16:34.020372+00:00",
   "events": [
-    {
-      "title": "Mark O'Connor's An Appalachian Christmas",
-      "startsAt": "2026-12-01T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Hult Center",
-      "url": "https://eugenetonight.com/events/mark-oconnors-an-appalachian-christmas-195",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Amorphis & Insomnium",
-      "startsAt": "2026-12-02T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.bandsintown.com/t/108806166?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Night Lovell",
-      "startsAt": "2026-12-02T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.etix.com/ticket/p/36513310/night-lovell-portland-roseland-theater",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "startsAt": "2026-12-02T03:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Jake Shimabukuro: Holidays in Hawaii",
-      "startsAt": "2026-12-02T03:30:00+00:00",
-      "city": "Bend",
-      "venue": "Tower Theatre",
-      "url": "https://www.towertheatre.org/event/jake-shimabukuro-holidays-in-hawaii-12-1-26",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
-    },
-    {
-      "title": "A John Waters Christmas",
-      "startsAt": "2026-12-02T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "https://www.bandsintown.com/t/1039150640?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "comedy",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Cat Clyde & Dean Johnson",
-      "startsAt": "2026-12-02T04:00:00+00:00",
-      "city": "Bend",
-      "venue": "Volcanic Theatre Pub",
-      "url": "https://volcanictheatre.com/calendar",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
-    },
     {
       "title": "Cash Shepski Quintet (One Set Wednesday)",
       "startsAt": "2026-12-02T19:00:00-08:00",
@@ -123,12 +53,12 @@
     },
     {
       "title": "1788-L",
-      "startsAt": "2026-12-03T04:00:00+00:00",
+      "startsAt": "2026-12-03T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "https://www.tixr.com/e/209111",
       "category": "music",
-      "status": "scheduled",
+      "status": "cancelled",
       "source": "Portland Has Things JSON"
     },
     {
@@ -137,7 +67,7 @@
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fmadam-coopers-country-cabaret-showdown-saloon-tickets%252F14330084%26utm_medium%3daffiliate",
-      "category": "music",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -672,6 +602,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-12-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Choir! Choir! Choir!",
       "startsAt": "2026-12-07T04:00:00+00:00",
       "city": "Portland",
@@ -717,16 +657,6 @@
       "city": "Portland",
       "venue": "Holocene",
       "url": "https://www.bandsintown.com/t/108909583?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Casual Eddie with Special Guest Dominic Robison",
-      "startsAt": "2026-12-07T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1002,6 +932,26 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "LIVE at Mississippi Studios",
+      "startsAt": "2026-12-11T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/live-at-mississippi-studios",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Live Wire with Pattie Gonia, Ophira Eisenberg, and Team Dresch",
+      "startsAt": "2026-12-11T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Luke Burbank w/ Pattie Gonia",
       "startsAt": "2026-12-11T03:30:00+00:00",
       "city": "Portland",
@@ -1016,20 +966,30 @@
       "startsAt": "2026-12-11T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700fb",
+      "url": "http://truewest.info/Angine26",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra, Max Marcos, Big Spender, Katy & the Null Sets, and more",
+      "title": "Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra",
       "startsAt": "2026-12-11T04:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/holiday-variety-show-featuring-fc-showdown-saloon-tickets/14405634",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fholiday-variety-show-featuring-fc-showdown-saloon-tickets%252F14405634%26utm_medium%3daffiliate",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Coffee Clatter \u2013 Cascade Financial Strategies",
+      "startsAt": "2026-12-11T16:30:00+00:00",
+      "city": "Bend",
+      "venue": "Open Space Event Studios",
+      "url": "https://www.visitredmondoregon.com/event/coffee-clatter-cascade-financial-strategies/",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
     },
     {
       "title": "The Nutcracker Suite (5:30 PM show)",
@@ -1126,7 +1086,7 @@
       "startsAt": "2026-12-12T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A700fb",
+      "url": "http://truewest.info/Angine26",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1492,6 +1452,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2026-12-23T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Church of 80's",
       "startsAt": "2026-12-25T21:15:00-08:00",
       "city": "Eugene",
@@ -1527,6 +1497,16 @@
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
       "url": "https://eugenetonight.com/events/dj-mandy-mac-90s-vs-00s-nye-dance-party-731",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Church of 80's",
+      "startsAt": "2027-01-01T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://www.blairally.com/",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1774,6 +1754,17 @@
       "startTimeKnown": false
     },
     {
+      "title": "Adam Ray and Andrew Santino",
+      "startsAt": "2027-06-18T00:00:00-07:00",
+      "city": "Bend",
+      "venue": "Hayden Homes Amphitheater",
+      "url": "https://www.bendconcerts.com/events",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Hayden Homes Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
       "title": "An Evening with Chicago",
       "startsAt": "2027-06-20T00:00:00-07:00",
       "city": "Eugene",
@@ -1782,6 +1773,17 @@
       "category": "music",
       "status": "scheduled",
       "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
+      "title": "Russell Dickerson",
+      "startsAt": "2027-07-24T00:00:00-07:00",
+      "city": "Bend",
+      "venue": "Hayden Homes Amphitheater",
+      "url": "https://www.bendconcerts.com/events",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Hayden Homes Amphitheater official calendar",
       "startTimeKnown": false
     },
     {
@@ -1854,7 +1856,7 @@
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "Rain Or Shows Eugene",
@@ -1866,8 +1868,8 @@
       "ok": true,
       "count": 33,
       "venues": {
-        "Blairally Vintage Arcade": 10,
-        "Hult Center": 4,
+        "Blairally Vintage Arcade": 11,
+        "Hult Center": 3,
         "The Jazz Station": 12,
         "Whirled Pies": 5,
         "The Shedd Institute": 2
@@ -1881,7 +1883,7 @@
     {
       "name": "Hayden Homes Amphitheater official calendar",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "Ticketmaster playlist artists",
