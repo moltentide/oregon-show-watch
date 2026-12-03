@@ -59,14 +59,16 @@ button.active,button.active:hover{background:#963b28;border-color:#963b28;color:
 .support a:hover{background:#19432f;transform:translateY(-1px)}
 :focus-visible{outline:3px solid #a72e17;outline-offset:3px}
 /* Contact link below the masthead */
-.contact-strip{display:flex;justify-content:center;padding:0 18px 14px;font:700 .85rem/1.4 system-ui,sans-serif}
+.contact-strip{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;padding:0 18px 14px;font:700 .85rem/1.4 system-ui,sans-serif}
 .contact-strip a{color:#782616;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .contact-strip a:hover{color:#45160e}
+.contact-strip .submit-link{display:inline-block;background:#842c1d;color:#fffaf0;text-decoration:none;padding:10px 16px;border:2px solid #652317;box-shadow:3px 3px 0 #c5b493}
+.contact-strip .submit-link:hover{background:#652317;color:#fffaf0}
 </style></head>
 <body>
 <header><h1><span>Soundcheck</span><span class="state">Oregon</span></h1><p>Local music… And everything else.</p></header>
 <main>
-<nav class="contact-strip" aria-label="Contact"><a href="mailto:contact@soundcheckoregon.com">Contact Us ✉</a></nav>
+<nav class="contact-strip" aria-label="Get involved"><a class="submit-link" href="https://tally.so/r/X5WyAg" target="_blank" rel="noopener noreferrer">Submit a Show ↗</a><a href="mailto:contact@soundcheckoregon.com">Contact Us ✉</a></nav>
 <aside class="support" aria-label="Support this project"><span>Independently built. Always free.</span><a href="https://venmo.com/code?user_id=2933313891205120431&amp;created=1795855657" target="_blank" rel="noopener noreferrer">Donate via Venmo ↗</a></aside>
 
 <div class="toolbar">
