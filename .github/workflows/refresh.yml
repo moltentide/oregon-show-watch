@@ -5,10 +5,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
-  group: oregon-show-watch-pages
+  group: oregon-show-watch-refresh
   cancel-in-progress: false
 jobs:
   refresh:
@@ -19,10 +17,12 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 icalendar python-dateutil
+        run: pip install requests beautifulsoup4 icalendar python-dateutil google-auth
       - name: Refresh events
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: 1gTl-J3ikS8qY-DJ6rci3uRy2V2aCt6CkrvPaGGoJU9s
         run: python scripts/refresh.py
       - name: Save events
         run: |
@@ -31,24 +31,3 @@ jobs:
           git add data/events.json
           git diff --cached --quiet || git commit -m 'Refresh events'
           git push
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Prepare website
-        run: |
-          mkdir -p _site/data
-          cp index.html _site/
-          cp data/*.json _site/data/
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-  deploy:
-    needs: refresh
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Publish website
-        id: deployment
-        uses: actions/deploy-pages@v4
