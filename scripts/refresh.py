@@ -316,6 +316,120 @@ def collect_ticketmaster_artists():
         statuses.append({'name': name, 'ok': False, 'error': type(e).__name__ + (': ' + str(e) if isinstance(e, RuntimeError) else '')})
 
 
+def collect_approved_submissions():
+    """Read approved Tally rows from a private Sheet; publish no personal fields."""
+    from zoneinfo import ZoneInfo
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import AuthorizedSession
+
+    name = "Approved community submissions"
+    credentials_json = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
+    sheet_id = os.environ.get("GOOGLE_SHEET_ID", "").strip()
+    if not credentials_json or not sheet_id:
+        statuses.append({"name": name, "ok": True, "skipped": True,
+                         "reason": "Google Sheets credentials or spreadsheet ID not configured"})
+        return
+
+    # A failed Sheets fetch must not silently wipe previously published submissions.
+    credentials = service_account.Credentials.from_service_account_info(
+        json.loads(credentials_json),
+        scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"],
+    )
+    session = AuthorizedSession(credentials)
+    base = f"https://sheets.googleapis.com/v4/spreadsheets/{sheet_id}"
+    meta = session.get(base, params={"fields": "sheets.properties.title"}, timeout=30)
+    meta.raise_for_status()
+    tz = ZoneInfo("America/Los_Angeles")
+    today = datetime.now(tz).date()
+    count = 0
+    found_tab = False
+
+    for sheet in meta.json().get("sheets", []):
+        tab = sheet["properties"]["title"]
+        # Escape worksheet names in A1 notation, including apostrophes.
+        a1 = "'" + tab.replace("'", "''") + "'!A:O"
+        response = session.get(base + "/values/" + requests.utils.quote(a1, safe=""), timeout=30)
+        response.raise_for_status()
+        rows = response.json().get("values", [])
+        if not rows:
+            continue
+        headers = [re.sub(r"\s+", " ", str(h).strip()).casefold() for h in rows[0]]
+        needed = {"artist / band name", "venue name", "city", "show date", "approval status"}
+        # Tally may truncate the display of headers, but not the actual values.
+        def index_of(*names):
+            for label in names:
+                if label in headers:
+                    return headers.index(label)
+            return None
+        artist_col = index_of("artist / band name", "artist / band name(s)")
+        venue_col = index_of("venue name")
+        city_col = index_of("city")
+        date_col = index_of("show date")
+        approval_col = index_of("approval status")
+        if None in (artist_col, venue_col, city_col, date_col, approval_col):
+            continue
+        found_tab = True
+        time_col = index_of("time", "show time")
+        link_col = next((i for i, h in enumerate(headers) if h.startswith("ticket / event li")), None)
+        lineup_col = next((i for i, h in enumerate(headers) if h.startswith("other bands / a")), None)
+        for row_number, row in enumerate(rows[1:], start=2):
+            def cell(i):
+                return str(row[i]).strip() if i is not None and i < len(row) else ""
+            if cell(approval_col).casefold() != "approved":
+                continue
+            artist, venue_name, city, date_text = (cell(artist_col), cell(venue_col), cell(city_col), cell(date_col))
+            if not all((artist, venue_name, city, date_text)):
+                print(f"Approved submission row {row_number}: missing required event data; skipped")
+                continue
+            try:
+                show_date = datetime.strptime(date_text[:10], "%Y-%m-%d").date()
+            except ValueError:
+                print(f"Approved submission row {row_number}: invalid show date; skipped")
+                continue
+            if show_date < today:
+                continue
+            time_text = cell(time_col)
+            time_known = False
+            hour, minute = 0, 0
+            if time_text:
+                parsed = None
+                for fmt in ("%H:%M", "%H:%M:%S", "%I:%M %p", "%I %p", "%I:%M%p"):
+                    try:
+                        parsed = datetime.strptime(time_text.upper(), fmt)
+                        break
+                    except ValueError:
+                        pass
+                if parsed is None:
+                    print(f"Approved submission row {row_number}: unrecognized time; skipped")
+                    continue
+                hour, minute, time_known = parsed.hour, parsed.minute, True
+            start = datetime(show_date.year, show_date.month, show_date.day, hour, minute, tzinfo=tz)
+            if time_known and start < datetime.now(tz):
+                continue
+            title = artist
+            # Lineup is public event information; do not include private notes or email.
+            lineup = cell(lineup_col)
+            if lineup:
+                title += " + " + lineup
+            url = cell(link_col)
+            try:
+                parsed_url = requests.utils.urlparse(url)
+                if parsed_url.scheme not in ("http", "https") or not parsed_url.netloc:
+                    url = ""
+            except ValueError:
+                url = ""
+            event = {"title": title, "startsAt": start.isoformat(), "city": city,
+                     "venue": venue_name, "url": url,
+                     "category": "music", "status": "scheduled", "source": name,
+                     "startTimeKnown": time_known}
+            events.append(event)
+            count += 1
+    if not found_tab:
+        raise RuntimeError("No spreadsheet tab has the required submission headers, including Approval Status")
+    statuses.append({"name": name, "ok": True, "count": count})
+    print(name, "events:", count)
+
+
 collect_midtown()
 collect_portland()
 collect_bend()
@@ -324,6 +438,7 @@ collect_eugene_tonight()
 collect_amphitheaters()
 
 collect_ticketmaster_artists()
+collect_approved_submissions()
 
 # De-duplicate by venue, normalized title and local calendar date.
 unique={}
