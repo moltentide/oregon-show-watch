@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-04T04:16:25.757266+00:00",
+  "updatedAt": "2026-12-04T06:48:39.694861+00:00",
   "events": [
-    {
-      "title": "Ianto, The Get",
-      "startsAt": "2026-12-03T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/ianto-the-get-1014",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
     {
       "title": "FAMILY MYSTIC",
       "startsAt": "2026-12-04T19:30:00-08:00",
@@ -2067,9 +2057,9 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 45,
+      "count": 44,
       "venues": {
-        "Blairally Vintage Arcade": 12,
+        "Blairally Vintage Arcade": 11,
         "Hult Center": 1,
         "The Jazz Station": 10,
         "Whirled Pies": 4,
