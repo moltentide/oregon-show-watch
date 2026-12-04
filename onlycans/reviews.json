@@ -1,20 +1,3 @@
 {
-  "reviews": [
-    {
-      "approved": true,
-      "venue": "test",
-      "city": "test",
-      "ratings": {
-        "cleanliness": 5,
-        "privacy": 5,
-        "accessibility": 5,
-        "supplies": 5,
-        "functionality": 5
-      },
-      "comment": "test test test",
-      "displayName": "Anonymous",
-      "date": "2026-12-04 8:35:42",
-      "photo": ""
-    }
-  ]
+  "reviews": []
 }
