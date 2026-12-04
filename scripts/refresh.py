@@ -127,7 +127,7 @@ def collect_eugene_tonight():
     now = datetime.now(tz)
     targets = [v for v in VENUES if v["city"] == "Eugene" and v["name"] in {
         "Blairally Vintage Arcade", "Hult Center", "The Jazz Station",
-        "Whirled Pies", "The Shedd Institute", "John Henry's"}]
+        "Whirled Pies", "The Shedd Institute", "John Henry's", "Mac's Restaurant & Nightclub"}]
     name = "Eugene Tonight"
     counts = {v["name"]: 0 for v in targets}
     for path in ("live-music", "dj-nights"):
