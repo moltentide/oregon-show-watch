@@ -441,10 +441,15 @@ collect_ticketmaster_artists()
 collect_approved_submissions()
 
 # De-duplicate by venue, normalized title and local calendar date.
+# If a community-approved show matches an automated listing, keep the
+# approved version so it appears in Local Music Spotlight rather than
+# under All Other Upcoming Events.
 unique={}
 for e in events:
-    key=(e["city"],e["venue"],norm(e["title"]),e["startsAt"][:10])
-    if key not in unique: unique[key]=e
+    key=(norm(e["city"]),norm(e["venue"]),norm(e["title"]),e["startsAt"][:10])
+    existing=unique.get(key)
+    if existing is None or (e.get("source") == "Approved community submissions" and existing.get("source") != "Approved community submissions"):
+        unique[key]=e
 out={"updatedAt":datetime.now(timezone.utc).isoformat(),"events":sorted(unique.values(),key=lambda x:x["startsAt"]),"sources":statuses}
 (ROOT/"data/events.json").write_text(json.dumps(out,indent=2))
 print(f"Wrote {len(out['events'])} events; source statuses: {statuses}")
