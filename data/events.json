@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:08:32.239253+00:00",
+  "updatedAt": "2026-12-04T10:15:57.532691+00:00",
   "events": [
     {
       "title": "FAMILY MYSTIC",
@@ -1954,17 +1954,6 @@
       "startTimeKnown": false
     },
     {
-      "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
-      "startsAt": "2027-06-17T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/june-17-2027-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
       "title": "Adam Ray and Andrew Santino",
       "startsAt": "2027-06-18T00:00:00-07:00",
       "city": "Bend",
@@ -1976,17 +1965,6 @@
       "startTimeKnown": false
     },
     {
-      "title": "An Evening with Chicago",
-      "startsAt": "2027-06-20T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/june-20-2027-an-evening-with-chicago/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
       "title": "Russell Dickerson",
       "startsAt": "2027-07-24T00:00:00-07:00",
       "city": "Bend",
@@ -1995,17 +1973,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
-      "title": "Ben Folds Five On Tour",
-      "startsAt": "2027-07-25T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/july-25-2027-ben-folds-five-on-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     },
     {
@@ -2039,17 +2006,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
-      "title": "Mat Kearney \u2013 Hanging By A Heartstring Tour",
-      "startsAt": "2027-08-28T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/saturday-august-28-2027-mat-kearney-hanging-by-a-heartstring-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     }
   ],
@@ -2090,8 +2046,8 @@
     },
     {
       "name": "Cuthbert Amphitheater official calendar",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='thecuthbert.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Hayden Homes Amphitheater official calendar",
