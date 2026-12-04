@@ -118,7 +118,7 @@ function render() {
       String(b.date || '').localeCompare(String(a.date || '')));
     return `<div class="venue">
       <button type="button" aria-expanded="false" aria-controls="venue-detail-${index}" data-idx="${index}">${esc(group.venue)}</button>
-      <small>${esc(group.city)} · ${group.items.length} review${group.items.length === 1 ? '' : 's'}</small>
+      <small>${esc(group.city)} · ${overall === 'Not rated' ? overall : overall + ' / 5 overall'} · ${group.items.length} review${group.items.length === 1 ? '' : 's'}</small>
       <div class="venue-details" id="venue-detail-${index}" hidden>
         <div class="venue-summary">
           <h3>Overall Rating: ${overall === 'Not rated' ? overall : overall + ' / 5'}</h3>
