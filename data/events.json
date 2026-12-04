@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:19:33.321492+00:00",
+  "updatedAt": "2026-12-04T01:46:22.677418+00:00",
   "events": [
     {
       "title": "Maddy O'Neal, Shalyssa, & Mango at Midtown Ballroom",
@@ -30,16 +30,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
-    },
-    {
-      "title": "Hawthorne Crossing Open House",
-      "startsAt": "2026-12-04T00:30:00+00:00",
-      "city": "Bend",
-      "venue": "Open Space Event Studios",
-      "url": "https://bendoregon.gov/event/hawthorne-crossing-open-house/",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
     },
     {
       "title": "Dirty Heads",
@@ -840,6 +830,17 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "vssvdsz",
+      "startsAt": "2026-12-11T00:00:00-08:00",
+      "city": "svdvsdvs",
+      "venue": "dsvvsdv",
+      "url": "",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Approved community submissions",
+      "startTimeKnown": false
     },
     {
       "title": "The Duke Of Cello",
@@ -1722,6 +1723,176 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Beach Weather",
+      "startsAt": "2027-03-05T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-03-05-wow-hall-beach-weather/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Henry Cho: It\u2019s What I Do",
+      "startsAt": "2027-03-06T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-06-mcdonald-theatre-henry-cho-it-s-what-i-do/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Grateful Shred",
+      "startsAt": "2027-03-09T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-09-mcdonald-theatre-grateful-shred/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Oteil & Friends featuring Steve Kimock, Jason Crosby, Lamar Williams Jr., Johnny Kimock, & Tom Guarna.",
+      "startsAt": "2027-03-10T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-10-mcdonald-theatre-oteil-friends-featuring-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Wheeler Walker Jr. \u2013 Pullin\u2019 Out: The Farewell Tour",
+      "startsAt": "2027-03-23T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-23-mcdonald-theatre-wheeler-walker-jr-pullin-out-the-farewell-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Grace Potter & The Trespassers",
+      "startsAt": "2027-03-25T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-25-mcdonald-theatre-grace-potter-the-trespassers/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Kash'd Out",
+      "startsAt": "2027-03-26T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-03-26-wow-hall-kash-d-out/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Babes In Canyon",
+      "startsAt": "2027-04-03T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-04-03-wow-hall-babes-in-canyon/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Sullivan King \u2013 Anthems of the Afterlife Tour",
+      "startsAt": "2027-04-04T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-04-04-mcdonald-theatre-sullivan-king-anthems-of-the-afterlife-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Maria Bamford",
+      "startsAt": "2027-04-16T19:30:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-04-16-mcdonald-theatre-maria-bamford/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Hell's Belles",
+      "startsAt": "2027-04-16T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-04-16-wow-hall-hell-s-belles/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "The California Honeydrops",
+      "startsAt": "2027-04-24T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-04-24-wow-hall-the-california-honeydrops/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Richy Mitch & The Coal Miners",
+      "startsAt": "2027-04-25T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-04-25-wow-hall-richy-mitch-the-coal-miners/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Cavetown \u2013 Running With Scissors North America Tour Pt. 2",
+      "startsAt": "2027-05-11T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-05-11-mcdonald-theatre-cavetown-running-with-scissors-north-america-tour-pt-2/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Bored Teachers: \u201cIs It Friday Yet?!\u201d Comedy Tour",
+      "startsAt": "2027-05-14T19:30:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-05-14-mcdonald-theatre-bored-teachers-is-it-friday-yet-comedy-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Whitney Cummings: Large Language Mother Tour",
+      "startsAt": "2027-05-21T19:00:00-07:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-05-21-mcdonald-theatre-whitney-cummings-large-language-mother-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Hazlett",
+      "startsAt": "2027-05-29T19:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-05-29-wow-hall-hazlett/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
       "title": "Matchbox Twenty",
       "startsAt": "2027-06-05T00:00:00-07:00",
       "city": "Bend",
@@ -1857,12 +2028,12 @@
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 29
+      "count": 46
     },
     {
       "name": "Eugene Tonight",
@@ -1891,6 +2062,11 @@
       "ok": true,
       "skipped": true,
       "reason": "API key not configured"
+    },
+    {
+      "name": "Approved community submissions",
+      "ok": true,
+      "count": 1
     }
   ]
 }
