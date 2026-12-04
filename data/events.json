@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:04:37.166682+00:00",
+  "updatedAt": "2026-12-04T04:16:25.757266+00:00",
   "events": [
     {
       "title": "Ianto, The Get",
@@ -27,6 +27,16 @@
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://eugenetonight.com/events/dan-davey-and-friends-a-charlie-brown-christmas-975",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Riffle",
+      "startsAt": "2026-12-04T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/riffle-407",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -190,6 +200,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Northwest Women Rhythm & Blues present a benefit for Pete Moore Hospice House",
+      "startsAt": "2026-12-05T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/northwest-women-rhythm-and-blues-present-a-benefit-for-pete-moore-hosp-1081",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Ghost House w/ Skully, Refugium & Heath",
@@ -602,6 +622,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Paul Biondi & Friends",
+      "startsAt": "2026-12-09T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/paul-biondi-and-friends-408",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "THAT 1 GUY \u2013 SALTY SNACKS TOUR",
       "startsAt": "2026-12-09T20:00:00-08:00",
       "city": "Eugene",
@@ -707,6 +737,16 @@
       "city": "Eugene",
       "venue": "Whirled Pies",
       "url": "https://eugenetonight.com/events/tim-isaac-charity-concert-1114",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Rooster's Blues Jam",
+      "startsAt": "2026-12-10T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://macslivemusic.com/",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -840,6 +880,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Anya Lecuyer & Friends",
+      "startsAt": "2026-12-11T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/anya-lecuyer-and-friends-409",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "The Nutcracker Suite (8 PM show)",
@@ -977,6 +1027,16 @@
       "city": "Eugene",
       "venue": "Whirled Pies",
       "url": "https://eugenetonight.com/events/an-evening-with-the-garcia-birthday-band-977",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Moon Music",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/moon-music-410",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1152,6 +1212,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "The Savvy Katz with special guests",
+      "startsAt": "2026-12-16T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/the-savvy-katz-with-special-guests-1119",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Xander Buck (One Set Wednesday)",
       "startsAt": "2026-12-16T19:00:00-08:00",
       "city": "Eugene",
@@ -1180,6 +1250,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Rooster's Blues Jam",
+      "startsAt": "2026-12-17T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://macslivemusic.com/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Ben Rice\u2019s 2nd Annual Christmas Blues Show",
@@ -1252,6 +1332,16 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Eastside All Stars",
+      "startsAt": "2026-12-18T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/eastside-all-stars-513",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Church of 80's",
       "startsAt": "2026-12-18T21:15:00-08:00",
       "city": "Eugene",
@@ -1277,6 +1367,16 @@
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://eugenetonight.com/events/sarah-b-rose-907",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Ty Curtis",
+      "startsAt": "2026-12-19T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/ty-curtis-1120",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1967,14 +2067,15 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 35,
+      "count": 45,
       "venues": {
         "Blairally Vintage Arcade": 12,
         "Hult Center": 1,
         "The Jazz Station": 10,
         "Whirled Pies": 4,
         "The Shedd Institute": 2,
-        "John Henry's": 6
+        "John Henry's": 6,
+        "Mac's Restaurant & Nightclub": 10
       }
     },
     {
