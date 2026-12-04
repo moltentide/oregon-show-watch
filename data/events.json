@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-04T03:07:39.980306+00:00",
+  "updatedAt": "2026-12-04T03:35:14.425259+00:00",
   "events": [
-    {
-      "title": "Skillethead (First Thursday Acoustic Americana)",
-      "startsAt": "2026-12-03T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/skillethead-first-thursday-acoustic-americana-1019",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
     {
       "title": "Ianto, The Get",
       "startsAt": "2026-12-03T21:00:00-08:00",
@@ -820,17 +810,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "vssvdsz",
-      "startsAt": "2026-12-11T00:00:00-08:00",
-      "city": "svdvsdvs",
-      "venue": "dsvvsdv",
-      "url": "",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Approved community submissions",
-      "startTimeKnown": false
     },
     {
       "title": "The Duke Of Cello",
@@ -2028,11 +2007,11 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 32,
+      "count": 31,
       "venues": {
         "Blairally Vintage Arcade": 12,
         "Hult Center": 2,
-        "The Jazz Station": 12,
+        "The Jazz Station": 11,
         "Whirled Pies": 4,
         "The Shedd Institute": 2
       }
@@ -2056,7 +2035,7 @@
     {
       "name": "Approved community submissions",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ]
 }
