@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:15:57.532691+00:00",
+  "updatedAt": "2026-12-04T21:49:49.359882+00:00",
   "events": [
     {
       "title": "FAMILY MYSTIC",
@@ -82,7 +82,7 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 1",
+      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 2",
       "startsAt": "2026-12-05T03:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -942,7 +942,7 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 1",
+      "title": "Fluff & Gravy Records 15th Anniversary ~ Night 2",
       "startsAt": "2026-12-12T03:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -972,11 +972,41 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Daft Disko (21+ Event)",
+      "title": "Mason Jennings",
+      "startsAt": "2026-12-12T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/108916283?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Pokey LaFarge w/ Cicada Rhythm",
+      "startsAt": "2026-12-12T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Pokey26",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Daft Disko: Portland",
       "startsAt": "2026-12-12T05:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
-      "url": "https://www.eventbrite.com/e/daft-disko-portland-or-tickets-1995670537299",
+      "url": "https://www.tixr.com/e/200442",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Willi Carlisle - The Universal Bubba Tour",
+      "startsAt": "2026-12-12T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "http://truewest.info/Carlisle26",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1954,6 +1984,17 @@
       "startTimeKnown": false
     },
     {
+      "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
+      "startsAt": "2027-06-17T00:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://thecuthbert.com/events/june-17-2027-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
       "title": "Adam Ray and Andrew Santino",
       "startsAt": "2027-06-18T00:00:00-07:00",
       "city": "Bend",
@@ -1965,6 +2006,17 @@
       "startTimeKnown": false
     },
     {
+      "title": "An Evening with Chicago",
+      "startsAt": "2027-06-20T00:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://thecuthbert.com/events/june-20-2027-an-evening-with-chicago/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
       "title": "Russell Dickerson",
       "startsAt": "2027-07-24T00:00:00-07:00",
       "city": "Bend",
@@ -1973,6 +2025,17 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
+      "title": "Ben Folds Five On Tour",
+      "startsAt": "2027-07-25T00:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://thecuthbert.com/events/july-25-2027-ben-folds-five-on-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     },
     {
@@ -1998,6 +2061,17 @@
       "startTimeKnown": false
     },
     {
+      "title": "[Test] The Red Clay Strays Friday Show",
+      "startsAt": "2027-08-20T00:00:00-07:00",
+      "city": "Bend",
+      "venue": "Hayden Homes Amphitheater",
+      "url": "https://www.bendconcerts.com/events",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Hayden Homes Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
       "title": "The Red Clay Strays Saturday Show",
       "startsAt": "2027-08-21T00:00:00-07:00",
       "city": "Bend",
@@ -2006,6 +2080,17 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
+      "title": "Mat Kearney \u2013 Hanging By A Heartstring Tour",
+      "startsAt": "2027-08-28T00:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://thecuthbert.com/events/saturday-august-28-2027-mat-kearney-hanging-by-a-heartstring-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     }
   ],
@@ -2018,7 +2103,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 91
+      "count": 94
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2046,13 +2131,13 @@
     },
     {
       "name": "Cuthbert Amphitheater official calendar",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='thecuthbert.com', port=443): Read timed out. (read timeout=25)"
+      "ok": true,
+      "count": 4
     },
     {
       "name": "Hayden Homes Amphitheater official calendar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Ticketmaster playlist artists",
