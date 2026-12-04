@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:48:39.694861+00:00",
+  "updatedAt": "2026-12-04T09:52:35.183722+00:00",
   "events": [
     {
       "title": "FAMILY MYSTIC",
@@ -497,6 +497,16 @@
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://www.thejazzstation.org/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Metal Monday w/ LORDFIREGIANT",
+      "startsAt": "2026-12-07T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/metal-monday-w-lordfiregiant-1261",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1582,6 +1592,16 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Merkules - Europe 2 America Tour at The Domino Room",
+      "startsAt": "2027-01-23T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.tixr.com/groups/1988entertainment/events/merkules-europe-2-america-tour-208810",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "Satsang",
       "startsAt": "2027-01-24T04:00:00+00:00",
       "city": "Bend",
@@ -2037,7 +2057,7 @@
     {
       "name": "Midtown official calendar",
       "ok": true,
-      "count": 16
+      "count": 18
     },
     {
       "name": "Portland Has Things JSON",
@@ -2057,14 +2077,14 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 44,
+      "count": 45,
       "venues": {
         "Blairally Vintage Arcade": 11,
         "Hult Center": 1,
         "The Jazz Station": 10,
         "Whirled Pies": 4,
         "The Shedd Institute": 2,
-        "John Henry's": 6,
+        "John Henry's": 7,
         "Mac's Restaurant & Nightclub": 10
       }
     },
