@@ -1,14 +1,19 @@
 
+import hashlib
 import json
 import os
 import re
 from pathlib import Path
+from urllib.parse import urlparse
 
+import requests
 from google.oauth2 import service_account
 from google.auth.transport.requests import AuthorizedSession
 
 SHEET_ID = os.environ["ONLYCANS_SHEET_ID"]
 OUTPUT = Path("onlycans/reviews.json")
+PHOTO_DIR = Path("onlycans/photos")
+MAX_PHOTO_BYTES = 8 * 1024 * 1024
 
 
 def normalize(value):
@@ -44,6 +49,79 @@ def get_rating(value):
         return number if 1 <= number <= 5 else None
     except (ValueError, TypeError):
         return None
+
+
+def download_photo(url):
+    if not url:
+        return ""
+
+    parsed = urlparse(url)
+
+    # Only accept Tally's expected storage domain.
+    if parsed.scheme != "https" or parsed.hostname != "storage.tally.so":
+        print("Skipping unexpected photo URL")
+        return ""
+
+    try:
+        response = requests.get(
+            url,
+            timeout=30,
+            stream=True,
+            allow_redirects=False,
+        )
+        response.raise_for_status()
+
+        content_type = response.headers.get(
+            "Content-Type", ""
+        ).split(";")[0].lower()
+
+        extensions = {
+            "image/jpeg": ".jpg",
+            "image/png": ".png",
+            "image/webp": ".webp",
+        }
+
+        if content_type not in extensions:
+            print("Skipping unsupported photo type")
+            return ""
+
+        data = bytearray()
+
+        for chunk in response.iter_content(65536):
+            data.extend(chunk)
+
+            if len(data) > MAX_PHOTO_BYTES:
+                print("Skipping oversized photo")
+                return ""
+
+        # Verify the file signature.
+        raw = bytes(data)
+
+        if content_type == "image/jpeg" and not raw.startswith(b"\xff\xd8\xff"):
+            return ""
+
+        if content_type == "image/png" and not raw.startswith(b"\x89PNG\r\n\x1a\n"):
+            return ""
+
+        if content_type == "image/webp" and not (
+            raw.startswith(b"RIFF") and raw[8:12] == b"WEBP"
+        ):
+            return ""
+
+        digest = hashlib.sha256(raw).hexdigest()[:24]
+        filename = digest + extensions[content_type]
+
+        PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+        destination = PHOTO_DIR / filename
+
+        if not destination.exists():
+            destination.write_bytes(raw)
+
+        return f"./photos/{filename}"
+
+    except requests.RequestException as exc:
+        print(f"Photo download failed: {type(exc).__name__}")
+        return ""
 
 
 def main():
@@ -86,6 +164,9 @@ def main():
             )
         }
 
+        photo_url = get_value(record, "Bathroom Photo")
+        photo_path = download_photo(photo_url)
+
         reviews.append({
             "approved": True,
             "venue": venue,
@@ -93,19 +174,29 @@ def main():
             "ratings": ratings,
             "comment": get_value(record, "Written Review"),
             "displayName": (
-                get_value(record, "Display Name (Optional)", "Display Name")
+                get_value(
+                    record,
+                    "Display Name (Optional)",
+                    "Display Name",
+                )
                 or "Anonymous"
             ),
             "date": get_value(
-                record, "Submission Date", "Submitted at",
-                "Submission time", "Submission ID"
+                record,
+                "Submission Date",
+                "Submitted at",
+                "Submission time",
             ),
-            "photo": "",
+            "photo": photo_path,
         })
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
-        json.dumps({"reviews": reviews}, indent=2, ensure_ascii=False),
+        json.dumps(
+            {"reviews": reviews},
+            indent=2,
+            ensure_ascii=False,
+        ),
         encoding="utf-8",
     )
 
