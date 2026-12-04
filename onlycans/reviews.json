@@ -1,3 +1,20 @@
 {
-  "reviews": []
+  "reviews": [
+    {
+      "approved": true,
+      "venue": "photo test",
+      "city": "eugene",
+      "ratings": {
+        "cleanliness": 5,
+        "privacy": 5,
+        "accessibility": 5,
+        "supplies": 5,
+        "functionality": 5
+      },
+      "comment": "jhgfdfghj",
+      "displayName": "Anonymous",
+      "date": "2026-12-04 8:46:17",
+      "photo": "./photos/08da7ac0e4f60577cc560cbf.webp"
+    }
+  ]
 }
