@@ -14,6 +14,24 @@
 .venue-review blockquote{margin:10px 0;font-style:italic;overflow-wrap:anywhere}
 .venue-review img{display:block;width:100%;max-width:400px;height:auto;margin-top:12px;border:2px solid var(--ink)}
 @media(max-width:500px){.venue-ratings{grid-template-columns:1fr}}
+
+/* Higher-contrast vintage poster treatment */
+:root{--paper:#ead9b4;--ink:#1c1a16;--edge:#554733;--rust:#742c1d}
+header{background:#1c1a16;color:#f4e8cc;border-bottom:7px solid var(--mustard);box-shadow:0 5px 0 #4e3d24}
+header h1{color:#f4e8cc;text-shadow:3px 3px 0 #514638}
+header .strap{color:#1c1a16;border:2px solid #f4e8cc;box-shadow:4px 4px 0 #000}
+header p{color:#e3d3b0}
+.btn{background:#1c1a16;color:#f7edda;border-color:#1c1a16;box-shadow:3px 3px 0 #8c7650}
+.btn:hover,.btn:focus-visible{background:#742c1d;color:#fff}
+h2 .marker{color:#1c1a16;box-shadow:3px 3px 0 #1c1a16}
+.review,.venue-details,.empty{background:#f7ecd1;border-color:#554733}
+.review{box-shadow:4px 4px 0 #766345}
+.venue{border-bottom:2px solid #554733}
+.venue button{color:#1c1a16}
+.venue button:hover{color:#742c1d}
+.venue small,.byline,.note{color:#4a3e2d}
+input,select{background:#fff7e5;border-color:#1c1a16}
+footer{border-top-color:#1c1a16}
 </style></head><body><header><div class="wrap"><h1>ONLY CANS</h1><div class="strap">THE PORCELAIN UNDERGROUND</div><p>Oregon's music venue bathroom directory</p></div></header><main class="wrap"><div class="intro"><p></p><a class="btn" href="https://tally.so/r/NqWv7G">Submit a Review ↗</a></div><section aria-labelledby="latest"><h2 id="latest"><span class="marker">Latest Photo Reviews</span></h2><div id="photoReviews" class="reviews"></div><p id="photoEmpty" class="empty" hidden>No approved photo reviews yet. Be the first to document the porcelain underground.</p></section><hr class="line"><div class="lower"><section aria-labelledby="find"><h2 id="find"><span class="marker">Find a Venue</span></h2><div class="filters"><input id="search" type="search" placeholder="Search venues…" aria-label="Search venues"><select id="city" aria-label="Filter by city"><option value="">All cities</option></select></div><div id="venues"></div><p id="venueEmpty" class="empty" hidden>No matching venues yet.</p></section><section aria-labelledby="about"><h2 id="about"><span class="marker">About Only Cans</span></h2><p>A user-submitted field guide to bathrooms at Oregon music venues.</p><ol class="categories"><li><strong>Cleanliness</strong>Overall condition and maintenance</li><li><strong>Privacy</strong>Doors, locks, and separation</li><li><strong>Accessibility</strong>Reported wheelchair access and usable fixtures</li><li><strong>Supplies</strong>Toilet paper, soap, and hand drying</li><li><strong>Functionality</strong>Working toilets, sinks, lights, and plumbing</li></ol><p class="note">Ratings are subjective, and accessibility reviews are user observations—not official ADA assessments. Only photograph empty bathrooms. No people, identifying information, or occupied restroom photography. All submissions require moderation.</p><a class="btn" href="https://tally.so/r/NqWv7G">Submit a Review ↗</a></section></div><footer>ONLY CANS · An unofficial bathroom field guide. No affiliation with reviewed venues. <span class="muted"></span></footer></main><script>
 // Only approved reviews from reviews.json are displayed.
 const $ = selector => document.querySelector(selector);
