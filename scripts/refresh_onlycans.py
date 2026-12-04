@@ -1,16 +1,18 @@
 
 import json
 import os
-from datetime import datetime, timezone
+import re
 from pathlib import Path
 
-import requests
 from google.oauth2 import service_account
 from google.auth.transport.requests import AuthorizedSession
 
-
 SHEET_ID = os.environ["ONLYCANS_SHEET_ID"]
 OUTPUT = Path("onlycans/reviews.json")
+
+
+def normalize(value):
+    return re.sub(r"\s+", " ", str(value).strip()).lower()
 
 
 def get_rows():
@@ -19,28 +21,26 @@ def get_rows():
         scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"],
     )
     session = AuthorizedSession(credentials)
-
-    url = f"https://sheets.googleapis.com/v4/spreadsheets/{SHEET_ID}/values/Sheet1!A:ZZ"
+    url = (
+        f"https://sheets.googleapis.com/v4/spreadsheets/"
+        f"{SHEET_ID}/values/Sheet1!A:ZZ"
+    )
     response = session.get(url, timeout=30)
     response.raise_for_status()
     return response.json().get("values", [])
 
 
-def normalize(text):
-    return str(text).strip().lower().replace("_", " ")
-
-
-def find_value(record, *names):
+def get_value(record, *names):
     for name in names:
         value = record.get(normalize(name), "")
         if value:
-            return value
+            return value.strip()
     return ""
 
 
-def rating(value):
+def get_rating(value):
     try:
-        number = int(float(str(value).strip()))
+        number = int(float(value))
         return number if 1 <= number <= 5 else None
     except (ValueError, TypeError):
         return None
@@ -61,7 +61,7 @@ def main():
 
     for row in rows[1:]:
         record = {
-            header: row[i] if i < len(row) else ""
+            header: str(row[i]) if i < len(row) else ""
             for i, header in enumerate(headers)
             if header
         }
@@ -69,31 +69,43 @@ def main():
         if normalize(record.get("approval status", "")) != "approved":
             continue
 
-        venue = find_value(record, "Venue Name")
-        city = find_value(record, "City")
+        venue = get_value(record, "Venue Name")
+        city = get_value(record, "City")
 
         if not venue or not city:
             continue
 
-        review = {
-            "venue": venue,
-            "city": city,
-            "cleanliness": rating(find_value(record, "Cleanliness")),
-            "privacy": rating(find_value(record, "Privacy")),
-            "accessibility": rating(find_value(record, "Accessibility")),
-            "supplies": rating(find_value(record, "Supplies")),
-            "functionality": rating(find_value(record, "Functionality")),
-            "review": find_value(record, "Written Review"),
-            "name": find_value(record, "Display Name (Optional)", "Display Name") or "Anonymous",
-            "date": find_value(record, "Submission Date", "Submitted at", "Submission time"),
-            "photo": "",
+        ratings = {
+            category: get_rating(get_value(record, category))
+            for category in (
+                "cleanliness",
+                "privacy",
+                "accessibility",
+                "supplies",
+                "functionality",
+            )
         }
 
-        reviews.append(review)
+        reviews.append({
+            "approved": True,
+            "venue": venue,
+            "city": city,
+            "ratings": ratings,
+            "comment": get_value(record, "Written Review"),
+            "displayName": (
+                get_value(record, "Display Name (Optional)", "Display Name")
+                or "Anonymous"
+            ),
+            "date": get_value(
+                record, "Submission Date", "Submitted at",
+                "Submission time", "Submission ID"
+            ),
+            "photo": "",
+        })
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
-        json.dumps(reviews, indent=2, ensure_ascii=False),
+        json.dumps({"reviews": reviews}, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 
