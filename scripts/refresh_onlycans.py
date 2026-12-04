@@ -189,7 +189,21 @@ def main():
             ),
             "photo": photo_path,
         })
+    # Remove photos no longer referenced by approved reviews.
+    active_photos = {
+        Path(review["photo"]).name
+        for review in reviews
+        if review.get("photo")
+    }
 
+    if PHOTO_DIR.exists():
+        for photo in PHOTO_DIR.iterdir():
+            if photo.is_file() and photo.suffix.lower() in {
+                ".jpg", ".jpeg", ".png", ".webp"
+            }:
+                if photo.name not in active_photos:
+                    photo.unlink()
+                    print(f"Removed unapproved photo: {photo.name}")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
         json.dumps(
