@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:46:22.677418+00:00",
+  "updatedAt": "2026-12-04T01:53:27.779718+00:00",
   "events": [
     {
       "title": "Maddy O'Neal, Shalyssa, & Mango at Midtown Ballroom",
@@ -830,17 +830,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "vssvdsz",
-      "startsAt": "2026-12-11T00:00:00-08:00",
-      "city": "svdvsdvs",
-      "venue": "dsvvsdv",
-      "url": "",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Approved community submissions",
-      "startTimeKnown": false
     },
     {
       "title": "The Duke Of Cello",
@@ -2066,7 +2055,7 @@
     {
       "name": "Approved community submissions",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ]
 }
