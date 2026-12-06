@@ -1,205 +1,15 @@
 {
-  "updatedAt": "2026-12-05T21:44:12.126487+00:00",
+  "updatedAt": "2026-12-06T21:38:31.166987+00:00",
   "events": [
     {
-      "title": "Crank It Up For KPOV! at The Domino Room",
-      "startsAt": "2026-12-05T18:00:00-08:00",
-      "city": "Bend",
-      "venue": "Midtown Ballroom / Domino Room",
-      "url": "https://www.zeffy.com/en-US/ticketing/turn-it-up-for-kpov",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Midtown official calendar"
-    },
-    {
-      "title": "Adam Harris Quartet",
-      "startsAt": "2026-12-05T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/adam-harris-quartet-1020",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Buck Meek",
-      "startsAt": "2026-12-05T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-05-wow-hall-buck-meek/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Northwest Women Rhythm & Blues present a benefit for Pete Moore Hospice House",
-      "startsAt": "2026-12-05T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/events/northwest-women-rhythm-and-blues-present-a-benefit-for-pete-moore-hosp-1081",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Ghost House w/ Skully, Refugium & Heath",
-      "startsAt": "2026-12-05T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/ghost-house-w-skully-refugium-and-heath-1129",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Marv Ellis: Album Release Party w/ Full Band",
-      "startsAt": "2026-12-05T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/marv-ellis-album-release-party-w-full-band-638",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Frankie and the Witch Fingers & Gibby Haynes & Spoon Benders",
-      "startsAt": "2026-12-06T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.bandsintown.com/t/109002095?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Amp Live & Brother Ali & Eligh & The Grouch",
-      "startsAt": "2026-12-06T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.bandsintown.com/t/108920428?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Horsepower",
-      "startsAt": "2026-12-06T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Polaris Hall",
-      "url": "https://www.bandsintown.com/t/108651095?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Holiday Magic - The Winter Lantern: Legend of Caerwyn",
-      "startsAt": "2026-12-06T03:00:00+00:00",
-      "city": "Bend",
-      "venue": "Tower Theatre",
-      "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
-    },
-    {
       "title": "The Winter Lantern: Legend of Caerwyn",
-      "startsAt": "2026-12-06T03:00:00+00:00",
+      "startsAt": "2026-12-06T23:00:00+00:00",
       "city": "Bend",
       "venue": "Tower Theatre",
-      "url": "https://www.towertheatre.org/event/holiday-magic---the-winter-lantern---legend-of-caerwyn-12-5-26",
+      "url": "https://www.towertheatre.org/event/the-winter-lantern-legend-of-caerwyn-12-6-26",
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
-    },
-    {
-      "title": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.etix.com%252Fticket%252Fp%252F80307484%252Fmatt-rogersthis-time-its-reallychristmas-tour-portland-aladdin-theater%26utm_medium%3daffiliate",
-      "category": "comedy",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Two Runner with Trinity Jane",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ftwo-runner-with-trinity-jane-showdown-saloon-tickets%252F14195514%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "feeble little horse",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Wonder Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70U7s",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Jessica Lea Mayfield",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Polaris Hall",
-      "url": "https://www.bandsintown.com/t/108656205?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "http://truewest.info/Jayhawks26",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Zepparella the Led Zeppelin Powerhouse",
-      "startsAt": "2026-12-06T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "http://truewest.info/Zepp26",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Navidad con El Vez y Los Centuries",
-      "startsAt": "2026-12-06T04:30:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/navidad-con-el-vez-y-los-centuries",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Bend Holiday Market",
-      "startsAt": "2026-12-06T18:00:00+00:00",
-      "city": "Bend",
-      "venue": "Open Space Event Studios",
-      "url": "https://www.openspace.studio/event-details/bend-holiday-market",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
-    },
-    {
-      "title": "School of Rock Vancouver Fall '26 Mid-Season Showcase",
-      "startsAt": "2026-12-06T19:30:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.eventbrite.com/e/school-of-rock-vancouver-fall-26-mid-season-showcase-tickets-2004049118862",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
     },
     {
       "title": "Katy Sue & the Holiness and Nina Yates & the Heartaches",
@@ -362,12 +172,12 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Square Dancing / KARAOKE @ 9:30",
+      "title": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
       "startsAt": "2026-12-08T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -612,11 +422,11 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "The Dread Crew of Oddwood w/ special guest",
+      "title": "The Dread Crew of Oddwood w/ Pixieogre",
       "startsAt": "2026-12-10T21:00:00-08:00",
       "city": "Eugene",
       "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/the-dread-crew-of-oddwood-w-special-guest-242",
+      "url": "https://eugenetonight.com/events/the-dread-crew-of-oddwood-w-pixieogre-242",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -757,6 +567,16 @@
       "city": "Eugene",
       "venue": "Whirled Pies",
       "url": "https://eugenetonight.com/events/the-royal-we-wayne-horvitz-skerik-andy-coe-dvonne-lewis-and-geoff-harp-1115",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Whipsaw w/ The Taxpayers",
+      "startsAt": "2026-12-11T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/whipsaw-w-the-taxpayers-1290",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -932,6 +752,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "LGBTQ+ dance night",
+      "startsAt": "2026-12-12T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/lgbtq-dance-night-1291",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "DJ Mandy Mac: 90s vs 00s",
       "startsAt": "2026-12-12T22:00:00-08:00",
       "city": "Eugene",
@@ -982,21 +812,21 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+      "title": "The Pineapple Thief",
       "startsAt": "2026-12-13T04:00:00+00:00",
       "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/ok-not-ok-radiohead-tribute-plays-the-bends-live",
+      "venue": "Revolution Hall",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.etix.com%252Fticket%252Fp%252F49936209%252Fthe-pineapple-thief-portland-revolution-hall%26utm_medium%3daffiliate",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "The Pineapple Thief",
+      "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
       "startsAt": "2026-12-13T04:00:00+00:00",
       "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.etix.com/ticket/p/49936209/the-pineapple-thief-portland-revolution-hall",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/ok-not-ok-radiohead-tribute-plays-the-bends-live",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1012,11 +842,31 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Save Ferris: Happy Skalidays Tour - Ages 21_",
+      "title": "94.7's December to Remember",
+      "startsAt": "2026-12-14T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.bandsintown.com/t/108983944?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Josie Edwards",
+      "startsAt": "2026-12-14T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.bandsintown.com/t/108882692?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Save Ferris",
       "startsAt": "2026-12-14T03:30:00+00:00",
       "city": "Portland",
       "venue": "Hawthorne Theatre",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA748s",
+      "url": "https://www.bandsintown.com/t/108961144?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1032,11 +882,31 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Young the Giant",
+      "title": "Young The Giant as part of 94/7fm's \"December to Remember",
       "startsAt": "2026-12-14T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UOY",
+      "url": "https://www.etix.com/ticket/p/96243215/december-to-rememberyoung-the-giant-portland-mcmenamins-crystal-ballroom",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Ruby Haunt & vhs ghost",
+      "startsAt": "2026-12-14T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/1039660514?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Tispur",
+      "startsAt": "2026-12-14T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/1040298674?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1052,12 +922,22 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Square Dancing / KARAOKE @ 9:30",
+      "title": "Square Dancing with Miss Praline's Whip Lodge Tenderstrokes",
       "startsAt": "2026-12-15T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Amulets",
+      "startsAt": "2026-12-15T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/1040725425?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -1242,6 +1122,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Psyclops w/ Milton & Egotones",
+      "startsAt": "2026-12-18T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/psyclops-w-milton-and-egotones-1294",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Church of 80's",
       "startsAt": "2026-12-18T21:15:00-08:00",
       "city": "Eugene",
@@ -1292,6 +1182,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Emo Night",
+      "startsAt": "2026-12-19T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/emo-night-1295",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Honky Tonk Christmas with Pati Rojas Band, William Surly and the Barroom Gospel Band, Keston Brouillette and the Pickled Hearts, and Jake and the Hill People",
       "startsAt": "2026-12-20T04:30:00+00:00",
       "city": "Portland",
@@ -1320,6 +1220,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Motown Monday",
+      "startsAt": "2026-12-21T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/motown-monday-1296",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Winter Solstice Celebration: Butterchurch/Sm\u00f6rkyrka with Scandi Dance Lessons and A Winter Song Circle",
@@ -1382,11 +1292,31 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Holiday Gloom w/ x4NGSTx + guests",
+      "startsAt": "2026-12-24T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/holiday-gloom-w-x4ngstx-guests-1297",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Church of 80's",
       "startsAt": "2026-12-25T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
       "url": "https://www.blairally.com/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "00ps All Bangers (2000s dance party)",
+      "startsAt": "2026-12-26T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/00ps-all-bangers-2000s-dance-party-1298",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1420,6 +1350,26 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2026-12-28T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "J-Rock's Bday Party",
+      "startsAt": "2026-12-28T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/j-rocks-bday-party-1300",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "THE HASBENS & CALL DOWN THUNDER - NYE PARTY at The Domino Room",
@@ -1660,6 +1610,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Zoso - The Ultimate Led Zeppelin Experience at Midtown Ballroom",
+      "startsAt": "2027-02-18T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.jmaxproductions.net/tm-event/zoso-the-ultimate-led-zeppelin-experience/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "Sons of Cream",
@@ -2012,30 +1972,30 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 87
+      "count": 81
     },
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 46
+      "count": 45
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 44,
+      "count": 48,
       "venues": {
-        "Blairally Vintage Arcade": 10,
+        "Blairally Vintage Arcade": 9,
         "Hult Center": 1,
-        "The Jazz Station": 11,
+        "The Jazz Station": 10,
         "Whirled Pies": 4,
         "The Shedd Institute": 2,
-        "John Henry's": 6,
-        "Mac's Restaurant & Nightclub": 10
+        "John Henry's": 13,
+        "Mac's Restaurant & Nightclub": 9
       }
     },
     {
