@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-08T03:21:49.334039+00:00",
+  "updatedAt": "2026-12-09T00:33:01.655015+00:00",
   "events": [
-    {
-      "title": "Metal Monday w/ LORDFIREGIANT",
-      "startsAt": "2026-12-07T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/metal-monday-w-lordfiregiant-1261",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Tiny Habits w/ Marie Dresselhuis",
-      "startsAt": "2026-12-08T03:30:00+00:00",
-      "city": "Portland",
-      "venue": "Wonder Ballroom",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PIa8",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Cannons",
-      "startsAt": "2026-12-08T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Crystal Ballroom",
-      "url": "https://www.bandsintown.com/t/1040485313?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Born of Osiris & Convictions & Downswing & Miss May I",
       "startsAt": "2026-12-09T02:00:00+00:00",
@@ -226,7 +196,7 @@
       "startsAt": "2026-12-10T18:30:00-08:00",
       "city": "Eugene",
       "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://macslivemusic.com/",
+      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -416,7 +386,7 @@
       "startsAt": "2026-12-11T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://www.blairally.com/",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -906,7 +876,7 @@
       "startsAt": "2026-12-17T18:30:00-08:00",
       "city": "Eugene",
       "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://macslivemusic.com/",
+      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -938,6 +908,16 @@
       "venue": "Roseland Theater",
       "url": "https://www.etix.com/ticket/p/65167861/honey-revenge-x-dead-poet-society-portland-roseland-theater",
       "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
+      "startsAt": "2026-12-18T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/portland-songwriters-guild-holiday-hits-vol-5",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -1006,7 +986,7 @@
       "startsAt": "2026-12-18T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://www.blairally.com/",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1156,7 +1136,7 @@
       "startsAt": "2026-12-24T18:30:00-08:00",
       "city": "Eugene",
       "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://macslivemusic.com/",
+      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1176,7 +1156,7 @@
       "startsAt": "2026-12-25T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://www.blairally.com/",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1242,6 +1222,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2026-12-30T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "THE HASBENS & CALL DOWN THUNDER - NYE PARTY at The Domino Room",
       "startsAt": "2026-12-31T20:00:00-08:00",
       "city": "Bend",
@@ -1276,7 +1266,17 @@
       "startsAt": "2027-01-01T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://www.blairally.com/",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "CHUB: Brief Encounters w/ DJ Enriquedamnit",
+      "startsAt": "2027-01-02T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/chub-brief-encounters-w-dj-enriquedamnit-1359",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1530,6 +1530,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Bend Made Community Open House: Open Space Event Studios",
+      "startsAt": "2027-02-26T01:00:00+00:00",
+      "city": "Bend",
+      "venue": "Open Space Event Studios",
+      "url": "https://bendoregon.gov/event/bend-made-community-open-house-open-space-event-studios/",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
     },
     {
       "title": "CODEFENDANTS + Jakob Nowell and THE CASTLE",
@@ -1851,6 +1861,28 @@
       "status": "scheduled",
       "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
+    },
+    {
+      "title": "Roger Waters Presents LEGACY \u2013 A Pink Floyd Tribute Show",
+      "startsAt": "2027-09-05T00:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://thecuthbert.com/events/september-5-2027-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
+    },
+    {
+      "title": "Lynyrd Skynyrd x Foreigner",
+      "startsAt": "2027-09-24T00:00:00-07:00",
+      "city": "Bend",
+      "venue": "Hayden Homes Amphitheater",
+      "url": "https://www.bendconcerts.com/events",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Hayden Homes Amphitheater official calendar",
+      "startTimeKnown": false
     }
   ],
   "sources": [
@@ -1867,7 +1899,7 @@
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "Rain Or Shows Eugene",
@@ -1879,24 +1911,24 @@
       "ok": true,
       "count": 47,
       "venues": {
-        "Blairally Vintage Arcade": 9,
+        "Blairally Vintage Arcade": 10,
         "Hult Center": 1,
         "The Jazz Station": 9,
         "Whirled Pies": 4,
         "The Shedd Institute": 2,
-        "John Henry's": 13,
+        "John Henry's": 12,
         "Mac's Restaurant & Nightclub": 9
       }
     },
     {
       "name": "Cuthbert Amphitheater official calendar",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "Hayden Homes Amphitheater official calendar",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Ticketmaster playlist artists",
