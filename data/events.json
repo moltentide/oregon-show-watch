@@ -1,86 +1,6 @@
 {
-  "updatedAt": "2026-12-12T06:56:44.731148+00:00",
+  "updatedAt": "2026-12-13T05:30:35.493158+00:00",
   "events": [
-    {
-      "title": "R.A.D. Building Benefit: Dry Socket, Pig City, Confluence & Final Choice",
-      "startsAt": "2026-12-12T16:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/r-a-d-building-benefit-dry-socket-pig-city-confluence-and-final-choice-897",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "The Nutcracker Suite (5:30 PM show)",
-      "startsAt": "2026-12-12T17:30:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/the-nutcracker-suite-5-30-pm-show-903",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Jeff Miller & The Congregation at The Domino Room",
-      "startsAt": "2026-12-12T19:00:00-08:00",
-      "city": "Bend",
-      "venue": "Midtown Ballroom / Domino Room",
-      "url": "https://www.eventbrite.com/e/jeff-miller-the-congregation-at-the-domino-room-tickets-1991018961310",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Midtown official calendar"
-    },
-    {
-      "title": "The Community Center for the Performing Arts Annual Membership Party at WOW Hall with Rizo and Making Movies",
-      "startsAt": "2026-12-12T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-12-wow-hall-the-community-center-for-the-performing-arts-annual-membership-party-at-wow-hall-with-rizo-and-making-movies/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "An Evening with the Garcia Birthday Band",
-      "startsAt": "2026-12-12T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Whirled Pies",
-      "url": "https://eugenetonight.com/events/an-evening-with-the-garcia-birthday-band-977",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Moon Music",
-      "startsAt": "2026-12-12T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/events/moon-music-410",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "The Nutcracker Suite (8 PM show)",
-      "startsAt": "2026-12-12T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/the-nutcracker-suite-8-pm-show-904",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "LGBTQ+ dance night",
-      "startsAt": "2026-12-12T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/lgbtq-dance-night-1291",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
     {
       "title": "DJ Mandy Mac: 90s vs 00s",
       "startsAt": "2026-12-12T22:00:00-08:00",
@@ -90,66 +10,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
-    },
-    {
-      "title": "Eyes Set To Kill",
-      "startsAt": "2026-12-13T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.etix.com/ticket/p/89288432/eyes-set-to-kill-portland-hawthorne-theatre",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Rumble At The Roseland",
-      "startsAt": "2026-12-13T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJ6",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Robber Robber",
-      "startsAt": "2026-12-13T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Polaris Hall",
-      "url": "https://www.bandsintown.com/t/109043639?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
-      "startsAt": "2026-12-13T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fa-very-tradwife-christmas-with-showdown-saloon-tickets%252F14394434%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Pineapple Thief",
-      "startsAt": "2026-12-13T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.etix.com%252Fticket%252Fp%252F49936209%252Fthe-pineapple-thief-portland-revolution-hall%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
-      "startsAt": "2026-12-13T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/ok-not-ok-radiohead-tribute-plays-the-bends-live",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
     },
     {
       "title": "Community is not Conspiracy",
@@ -662,11 +522,51 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Honky Tonk Christmas with Pati Rojas Band, William Surly and the Barroom Gospel Band, Keston Brouillette and the Pickled Hearts, and Jake and the Hill People",
+      "title": "Band of Comerados",
+      "startsAt": "2026-12-20T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Polaris Hall",
+      "url": "https://www.bandsintown.com/t/109079957?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Dark Dazey & Couch Dog",
+      "startsAt": "2026-12-20T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.bandsintown.com/t/109062827?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Honeycomb",
+      "startsAt": "2026-12-20T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/214465",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "True Loves",
+      "startsAt": "2026-12-20T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Loves26",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Honky Tonk Christmas with Pati Rojas Band",
       "startsAt": "2026-12-20T04:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/honky-tonk-christmas-with-pati-showdown-saloon-tickets/14391894",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fhonky-tonk-christmas-with-pati-showdown-saloon-tickets%252F14391894%26utm_medium%3daffiliate",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1052,11 +952,51 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "David Friesen & John Stowell Duo",
+      "startsAt": "2027-01-02T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/david-friesen-and-john-stowell-duo-1195",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "CHUB: Brief Encounters w/ DJ Enriquedamnit",
       "startsAt": "2027-01-02T21:00:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
       "url": "https://eugenetonight.com/events/chub-brief-encounters-w-dj-enriquedamnit-1359",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Disco Biscuits",
+      "startsAt": "2027-01-03T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvN84",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
+      "startsAt": "2027-01-03T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/my-life-in-black-showdown-saloon-tickets/15058603",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Joyce Chen & Wonkak Kim (Classical on Broadway)",
+      "startsAt": "2027-01-03T14:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/joyce-chen-and-wonkak-kim-classical-on-broadway-1345",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1222,7 +1162,7 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Travis Book & And Falco play Jerry",
+      "title": "Falco & Book Play Jerry",
       "startsAt": "2027-02-04T20:00:00-08:00",
       "city": "Eugene",
       "venue": "WOW Hall",
@@ -1290,6 +1230,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Zoso - The Ultimate Led Zeppelin Experience at Midtown Ballroom",
+      "startsAt": "2027-02-18T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.jmaxproductions.net/tm-event/zoso-the-ultimate-led-zeppelin-experience/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "Sons of Cream",
@@ -1397,6 +1347,26 @@
       "city": "Eugene",
       "venue": "McDonald Theatre",
       "url": "https://rainorshows.com/show/2027-03-10-mcdonald-theatre-oteil-friends-featuring-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "The Garcia Project (Night 1)",
+      "startsAt": "2027-03-18T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-03-18-wow-hall-the-garcia-project-night-1/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "The Garcia Project (Night 2)",
+      "startsAt": "2027-03-19T20:00:00-07:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-03-19-wow-hall-the-garcia-project-night-2/",
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
@@ -1724,20 +1694,20 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 49
+      "count": 50
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 36,
       "venues": {
-        "Blairally Vintage Arcade": 10,
+        "Blairally Vintage Arcade": 9,
         "Hult Center": 1,
         "The Jazz Station": 7,
-        "Whirled Pies": 2,
+        "Whirled Pies": 1,
         "The Shedd Institute": 2,
-        "John Henry's": 11,
-        "Mac's Restaurant & Nightclub": 7
+        "John Henry's": 10,
+        "Mac's Restaurant & Nightclub": 6
       }
     },
     {
