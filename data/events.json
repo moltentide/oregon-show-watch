@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-15T11:11:24.344127+00:00",
+  "updatedAt": "2026-12-16T06:54:16.349755+00:00",
   "events": [
-    {
-      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-      "startsAt": "2026-12-16T03:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "An Evening With Phoebe Judge",
-      "startsAt": "2026-12-16T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvg83",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Don't Worry with Phoebe Judge",
-      "startsAt": "2026-12-16T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.etix.com/ticket/p/30185800/criminalpresentsan-evening-with-phoebe-judge-portland-revolution-hall",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "JD McPherson - SOCKS: A Rock N' Roll Christmas Tour w/ Melissa Carper",
-      "startsAt": "2026-12-16T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "http://truewest.info/JD26",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Swervedriver raise at 35",
-      "startsAt": "2026-12-16T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "http://truewest.info/Swerve26",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "MOVE - Where Faith Finds Its Rhythm",
       "startsAt": "2026-12-16T17:30:00-08:00",
@@ -442,16 +392,6 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Winter Solstice Sound Bath",
-      "startsAt": "2026-12-20T15:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2026-12-20-mcdonald-theatre-winter-solstice-sound-bath/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "The Heart of Christmas with Evynne Hollens",
       "startsAt": "2026-12-20T15:00:00-08:00",
       "city": "Eugene",
@@ -490,16 +430,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Winter Solstice Sound Bath",
-      "startsAt": "2026-12-21T18:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2026-12-21-mcdonald-theatre-winter-solstice-sound-bath/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Motown Monday",
@@ -932,6 +862,26 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "startsAt": "2027-01-06T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Ninajirachi",
+      "startsAt": "2027-01-06T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzjU",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Jake Byers (One Set Wednesday)",
       "startsAt": "2027-01-06T19:00:00-08:00",
       "city": "Eugene",
@@ -1292,6 +1242,16 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Dustin Nickerson at Midtown Ballroom",
+      "startsAt": "2027-02-25T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/dustin-nickerson-at-midtown-ballroom-tickets-1995469573210",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
+    },
+    {
       "title": "Bend Made Community Open House: Open Space Event Studios",
       "startsAt": "2027-02-26T01:00:00+00:00",
       "city": "Bend",
@@ -1367,6 +1327,26 @@
       "city": "Eugene",
       "venue": "McDonald Theatre",
       "url": "https://rainorshows.com/show/2027-03-10-mcdonald-theatre-oteil-friends-featuring-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Preservation Hall Jazz Band",
+      "startsAt": "2027-03-11T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-11-mcdonald-theatre-preservation-hall-jazz-band/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "High Step Society & MarchFourth",
+      "startsAt": "2027-03-13T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-03-13-mcdonald-theatre-high-step-society-marchfourth/",
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
@@ -1452,7 +1432,7 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Henry's Child: Clearly Confused 30th Anniversary",
+      "title": "Henry\u2019s Child 30th Anniversary Show",
       "startsAt": "2027-04-10T19:30:00-07:00",
       "city": "Eugene",
       "venue": "WOW Hall",
@@ -1574,15 +1554,24 @@
       "startTimeKnown": false
     },
     {
-      "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
-      "startsAt": "2027-06-17T00:00:00-07:00",
+      "title": "An Evening with Yo La Tengo",
+      "startsAt": "2027-06-14T20:00:00-07:00",
       "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/june-17-2027-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
+      "venue": "McDonald Theatre",
+      "url": "https://rainorshows.com/show/2027-06-14-mcdonald-theatre-an-evening-with-yo-la-tengo/",
       "category": "music",
       "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
+      "startsAt": "2027-06-17T19:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://rainorshows.com/show/2027-06-17-cuthbert-amphitheater-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Adam Ray and Andrew Santino",
@@ -1607,6 +1596,16 @@
       "startTimeKnown": false
     },
     {
+      "title": "Chicago",
+      "startsAt": "2027-06-20T19:00:00-07:00",
+      "city": "Eugene",
+      "venue": "Cuthbert Amphitheater",
+      "url": "https://rainorshows.com/show/2027-06-20-cuthbert-amphitheater-chicago/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
       "title": "Russell Dickerson",
       "startsAt": "2027-07-24T00:00:00-07:00",
       "city": "Bend",
@@ -1619,14 +1618,13 @@
     },
     {
       "title": "Ben Folds Five On Tour",
-      "startsAt": "2027-07-25T00:00:00-07:00",
+      "startsAt": "2027-07-25T18:30:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/july-25-2027-ben-folds-five-on-tour/",
+      "url": "https://rainorshows.com/show/2027-07-25-cuthbert-amphitheater-ben-folds-five-on-tour/",
       "category": "music",
       "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Leon Bridges Presents",
@@ -1663,14 +1661,13 @@
     },
     {
       "title": "Mat Kearney \u2013 Hanging By A Heartstring Tour",
-      "startsAt": "2027-08-28T00:00:00-07:00",
+      "startsAt": "2027-08-28T19:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/saturday-august-28-2027-mat-kearney-hanging-by-a-heartstring-tour/",
+      "url": "https://rainorshows.com/show/2027-08-28-cuthbert-amphitheater-mat-kearney-hanging-by-a-heartstring-tour/",
       "category": "music",
       "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Earth, Wind & Fire",
@@ -1685,14 +1682,13 @@
     },
     {
       "title": "Roger Waters Presents LEGACY \u2013 A Pink Floyd Tribute Show",
-      "startsAt": "2027-09-05T00:00:00-07:00",
+      "startsAt": "2027-09-05T19:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/september-5-2027-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
+      "url": "https://rainorshows.com/show/2027-09-05-cuthbert-amphitheater-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
       "category": "music",
       "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Lynyrd Skynyrd x Foreigner",
@@ -1710,12 +1706,12 @@
     {
       "name": "Midtown official calendar",
       "ok": true,
-      "count": 18
+      "count": 20
     },
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 51
+      "count": 48
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1725,7 +1721,7 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 49
+      "count": 55
     },
     {
       "name": "Eugene Tonight",
