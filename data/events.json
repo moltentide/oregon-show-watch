@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:54:16.349755+00:00",
+  "updatedAt": "2026-12-16T22:03:29.952849+00:00",
   "events": [
     {
       "title": "MOVE - Where Faith Finds Its Rhythm",
@@ -157,6 +157,16 @@
       "city": "Portland",
       "venue": "Hawthorne Theatre",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvY4Y",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Finger Heart (K Pop Night) - Portland (21+)",
+      "startsAt": "2026-12-18T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/62355048/finger-heartthe-kpop-night-21-portland-holocene",
       "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -892,6 +902,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Madam Cooper's Country Cabaret",
+      "startsAt": "2027-01-07T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fmadam-coopers-country-cabaret-showdown-saloon-tickets%252F14330084%26utm_medium%3daffiliate",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Rooster's Blues Jam",
       "startsAt": "2027-01-07T18:30:00-08:00",
       "city": "Eugene",
@@ -1012,6 +1032,16 @@
       "source": "Midtown official calendar"
     },
     {
+      "title": "Church of 80's",
+      "startsAt": "2027-01-15T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "TJ (Tanael Joachim) at The Domino Room",
       "startsAt": "2027-01-16T19:00:00-08:00",
       "city": "Bend",
@@ -1070,6 +1100,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Bend Made Trivia Night at Silver Moon Brewing",
+      "startsAt": "2027-01-27T03:00:00+00:00",
+      "city": "Bend",
+      "venue": "Silver Moon Brewing",
+      "url": "https://bendoregon.gov/event/bend-made-trivia-night/",
+      "category": "",
+      "status": "scheduled",
+      "source": "All Things Bend iCalendar"
     },
     {
       "title": "Fruition - Something More - the Final Tour",
@@ -1711,12 +1751,12 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 48
+      "count": 50
     },
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "Rain Or Shows Eugene",
@@ -1726,9 +1766,9 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 42,
+      "count": 43,
       "venues": {
-        "Blairally Vintage Arcade": 8,
+        "Blairally Vintage Arcade": 9,
         "Hult Center": 1,
         "The Jazz Station": 12,
         "Whirled Pies": 2,
