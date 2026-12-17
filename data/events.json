@@ -1,86 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:03:29.952849+00:00",
+  "updatedAt": "2026-12-17T18:50:30.608876+00:00",
   "events": [
-    {
-      "title": "MOVE - Where Faith Finds Its Rhythm",
-      "startsAt": "2026-12-16T17:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-16-wow-hall-move-where-faith-finds-its-rhythm/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Jammin' with the Pros Jazz Jam",
-      "startsAt": "2026-12-16T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Whirled Pies",
-      "url": "https://eugenetonight.com/events/jammin-with-the-pros-jazz-jam-1017",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "The Savvy Katz with special guests",
-      "startsAt": "2026-12-16T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/events/the-savvy-katz-with-special-guests-1119",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Xander Buck (One Set Wednesday)",
-      "startsAt": "2026-12-16T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/xander-buck-one-set-wednesday-905",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "45th Parallel Holiday Variety Show II",
-      "startsAt": "2026-12-17T02:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/45th-parallel-holiday-variety-show-ii",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "almost monday as part of 94/7fm's \"December to Remember\" @ Crystal Ballroom, w/ In Color & Edgehill",
-      "startsAt": "2026-12-17T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Crystal Ballroom",
-      "url": "https://www.etix.com/ticket/p/89152126/december-to-rememberalmost-monday-portland-mcmenamins-crystal-ballroom",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Lucky Star",
-      "startsAt": "2026-12-17T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Holocene",
-      "url": "https://www.bandsintown.com/t/1040748687?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
-      "startsAt": "2026-12-17T04:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fwhiskey-wednesday-with-special-guests-showdown-saloon-tickets%252F14363954%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Rooster's Blues Jam",
       "startsAt": "2026-12-17T18:30:00-08:00",
@@ -242,11 +162,11 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Church of 80's",
+      "title": "Church of 80s: Santa Party w/ DJ John the Revelator & DJ Jen \"Dr. Ake\"",
       "startsAt": "2026-12-18T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "url": "https://eugenetonight.com/events/church-of-80s-santa-party-w-dj-john-the-revelator-and-dj-jen-dr-ake-1458",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -502,7 +422,7 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
       "startsAt": "2026-12-23T03:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -627,7 +547,7 @@
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -642,7 +562,7 @@
       "source": "All Things Bend iCalendar"
     },
     {
-      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
       "startsAt": "2026-12-30T03:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -652,12 +572,32 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Hear You Loud & Queer Holiday Comedy Show",
+      "startsAt": "2026-12-31T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://portland.hasthings.com/events/hear-you-loud-and-queer-holiday-comedy-show",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Motet: 2-Night NYE Run (12/30 - Funk is Dead | 12/31 - OG Motet)",
+      "startsAt": "2026-12-31T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/208945",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "High On Fire",
       "startsAt": "2026-12-31T03:50:00+00:00",
       "city": "Portland",
       "venue": "Roseland Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJF",
-      "category": "music",
+      "url": "https://www.etix.com/ticket/p/66141352/high-on-fire-portland-roseland-theater",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -752,21 +692,21 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "The Bridge City Sinners w/ Riley Downing",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJa",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
       "title": "The Motet (21+ Event)",
       "startsAt": "2027-01-01T05:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe989",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Bridge City Sinners w/ Riley Downing",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJa",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -780,6 +720,16 @@
       "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "New Years Party with the Sober Social Club",
+      "startsAt": "2027-01-01T18:00:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-01-01-wow-hall-new-years-party-with-the-sober-social-club/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Church of 80's",
@@ -862,6 +812,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "startsAt": "2027-01-04T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "First Monday Night Big Band",
       "startsAt": "2027-01-04T19:00:00-08:00",
       "city": "Eugene",
@@ -872,7 +832,17 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+      "title": "Square Dancing with Caller Jane Palmieri and Alexander Mu\u00f1oz with Forty Drop Few/Karaoke @ 9:30",
+      "startsAt": "2027-01-05T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
       "startsAt": "2027-01-06T03:30:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -887,7 +857,7 @@
       "city": "Portland",
       "venue": "Crystal Ballroom",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzjU",
-      "category": "music",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -940,6 +910,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
+    },
+    {
+      "title": "Line Dancing Lessons with Kat",
+      "startsAt": "2027-01-08T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/line-dancing-lessons-with-kat-showdown-saloon-tickets/15101983",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Shane Allen",
@@ -1062,7 +1042,7 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Merkules - Europe 2 America Tour at The Domino Room",
+      "title": "Merkules - Merica Tour at The Domino Room",
       "startsAt": "2027-01-23T19:00:00-08:00",
       "city": "Bend",
       "venue": "Midtown Ballroom / Domino Room",
@@ -1751,7 +1731,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 50
+      "count": 51
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1766,15 +1746,15 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 43,
+      "count": 40,
       "venues": {
         "Blairally Vintage Arcade": 9,
         "Hult Center": 1,
-        "The Jazz Station": 12,
-        "Whirled Pies": 2,
+        "The Jazz Station": 11,
+        "Whirled Pies": 1,
         "The Shedd Institute": 2,
         "John Henry's": 10,
-        "Mac's Restaurant & Nightclub": 7
+        "Mac's Restaurant & Nightclub": 6
       }
     },
     {
