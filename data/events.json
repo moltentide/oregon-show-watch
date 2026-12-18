@@ -1,106 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:50:30.608876+00:00",
+  "updatedAt": "2026-12-18T18:39:07.536963+00:00",
   "events": [
-    {
-      "title": "Rooster's Blues Jam",
-      "startsAt": "2026-12-17T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Ben Rice\u2019s 2nd Annual Christmas Blues Show",
-      "startsAt": "2026-12-17T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-17-wow-hall-ben-rice-s-2nd-annual-christmas-blues-show/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Velnias w/ Mania & Redivivus",
-      "startsAt": "2026-12-17T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/velnias-w-mania-and-redivivus-1116",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Honey Revenge x Dead Poet Society",
-      "startsAt": "2026-12-18T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.etix.com/ticket/p/65167861/honey-revenge-x-dead-poet-society-portland-roseland-theater",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Hunny",
-      "startsAt": "2026-12-18T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.bandsintown.com/t/108945441?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
-      "startsAt": "2026-12-18T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/portland-songwriters-guild-holiday-hits-vol-5",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-      "startsAt": "2026-12-18T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/western-edition-and-country-waltz-showdown-saloon-tickets/15101933",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Eelke Kleijn",
-      "startsAt": "2026-12-18T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvY4Y",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Finger Heart (K Pop Night) - Portland (21+)",
-      "startsAt": "2026-12-18T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Holocene",
-      "url": "https://www.etix.com/ticket/p/62355048/finger-heartthe-kpop-night-21-portland-holocene",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Wayfarer",
-      "startsAt": "2026-12-18T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.bandsintown.com/t/1040520218?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Crosstalk",
       "startsAt": "2026-12-18T19:30:00-08:00",
@@ -332,7 +232,7 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "title": "Casual Eddie",
       "startsAt": "2026-12-21T04:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -512,7 +412,7 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "title": "Casual Eddie",
       "startsAt": "2026-12-28T04:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -682,12 +582,42 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Jenny Don't and the Spurs",
+      "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026 w/ Toody Cole and Her Band",
       "startsAt": "2027-01-01T04:00:00+00:00",
       "city": "Portland",
       "venue": "Aladdin Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv40N",
+      "url": "http://truewest.info/Dont26",
       "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Macks",
+      "startsAt": "2027-01-01T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/108972442?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Motet: 2-Night NYE Run (12/30 - Funk is Dead | 12/31 - OG Motet)",
+      "startsAt": "2027-01-01T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/208945",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The Bridge City Sinners",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Roseland Theater",
+      "url": "https://www.etix.com/ticket/p/50811774/the-bridge-city-sinners-portland-roseland-theater",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -702,22 +632,42 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "The Bridge City Sinners w/ Riley Downing",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7fJa",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
       "title": "Tropical Latin Goth Club NYE Pari",
       "startsAt": "2027-01-01T05:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Ftropical-latin-goth-club-nye-showdown-saloon-tickets%252F14429074%26utm_medium%3daffiliate",
       "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "2000s New Years Eve Y2K Ball @ the Crystal Ballroom & Lola's Room",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.etix.com/ticket/p/50680894/2000s-new-years-eve-y2k-ball-portland-mcmenamins-crystal-ballroom",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Blade Rave",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.etix.com/ticket/p/78504675/blade-rave-portland-hawthorne-theatre",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "NYE 27 at The Downbeat & Contrast Gallery",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.eventbrite.com/e/nye-27-at-the-downbeat-contrast-gallery-tickets-2007040036778",
+      "category": "art",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -812,7 +762,7 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Casual Eddie with Special Guest Dominic Robison",
+      "title": "Casual Eddie",
       "startsAt": "2027-01-04T04:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
@@ -960,6 +910,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Rose Gerber and The Lowtimers",
+      "startsAt": "2027-01-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/rose-gerber-and-the-lowtimers-showdown-saloon-tickets/15057933",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Metal 4 Meals III",
@@ -1307,6 +1267,16 @@
       "city": "Eugene",
       "venue": "WOW Hall",
       "url": "https://rainorshows.com/show/2027-02-28-wow-hall-golden-a-k-pop-kids-party/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Community JAM",
+      "startsAt": "2027-03-04T17:30:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-03-04-wow-hall-community-jam/",
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
@@ -1731,7 +1701,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 51
+      "count": 50
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1746,15 +1716,15 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 38,
       "venues": {
         "Blairally Vintage Arcade": 9,
         "Hult Center": 1,
         "The Jazz Station": 11,
         "Whirled Pies": 1,
         "The Shedd Institute": 2,
-        "John Henry's": 10,
-        "Mac's Restaurant & Nightclub": 6
+        "John Henry's": 9,
+        "Mac's Restaurant & Nightclub": 5
       }
     },
     {
