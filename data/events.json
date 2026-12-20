@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:07:36.582613+00:00",
+  "updatedAt": "2026-12-20T18:09:40.186921+00:00",
   "events": [
-    {
-      "title": "Sarah B. Rose",
-      "startsAt": "2026-12-19T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/sarah-b-rose-907",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Ty Curtis",
-      "startsAt": "2026-12-19T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/events/ty-curtis-1120",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Brooklyn Del & The Revelators w/ The Alex Lucero Band",
-      "startsAt": "2026-12-19T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/brooklyn-del-and-the-revelators-w-the-alex-lucero-band-810",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Emo Night",
-      "startsAt": "2026-12-19T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/emo-night-1295",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Band of Comerados",
-      "startsAt": "2026-12-20T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Polaris Hall",
-      "url": "https://www.bandsintown.com/t/109079957?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Dark Dazey & Couch Dog",
-      "startsAt": "2026-12-20T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.bandsintown.com/t/109062827?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Honeycomb",
-      "startsAt": "2026-12-20T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.tixr.com/e/214465",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "True Loves",
-      "startsAt": "2026-12-20T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "http://truewest.info/Loves26",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Honky Tonk Christmas with Pati Rojas Band",
-      "startsAt": "2026-12-20T04:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fhonky-tonk-christmas-with-pati-showdown-saloon-tickets%252F14391894%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "The Heart of Christmas with Evynne Hollens",
       "startsAt": "2026-12-20T15:00:00-08:00",
@@ -312,12 +222,12 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Square Dancing with Caller Jane Palmieri and Alexander Mu\u00f1oz with Forty Drop Few/Karaoke @ 9:30",
+      "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
       "startsAt": "2026-12-29T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "music",
+      "category": "community",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -512,6 +422,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "\"The First Ever Drag Show\" a Moxy Portland NYE Celebration",
+      "startsAt": "2027-01-01T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.eventbrite.com/e/the-first-ever-drag-show-a-moxy-portland-nye-celebration-tickets-2005934900285",
+      "category": "community",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "2000s New Years Eve Y2K Ball @ the Crystal Ballroom & Lola's Room",
       "startsAt": "2027-01-01T05:00:00+00:00",
       "city": "Portland",
@@ -692,6 +612,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Damian Erskine",
+      "startsAt": "2027-01-04T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://portland.hasthings.com/events/damian-erskine-2026-12-20",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "First Monday Night Big Band",
       "startsAt": "2027-01-04T19:00:00-08:00",
       "city": "Eugene",
@@ -702,12 +632,12 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Square Dancing with Caller Jane Palmieri and Alexander Mu\u00f1oz with Forty Drop Few/Karaoke @ 9:30",
+      "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
       "startsAt": "2027-01-05T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "music",
+      "category": "community",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -782,6 +712,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Jacqueline Hyde & Acoustic Minds",
+      "startsAt": "2027-01-08T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/jacqueline-hyde-and-acoustic-minds",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Line Dancing Lessons with Kat",
       "startsAt": "2027-01-08T03:00:00+00:00",
       "city": "Portland",
@@ -832,11 +772,31 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Battle of the McMenamins Bands",
+      "startsAt": "2027-01-09T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.etix.com/ticket/p/55721675/battle-of-the-mcmenamins-bands-portland-mcmenamins-crystal-ballroom",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Rose Gerber and The Lowtimers",
       "startsAt": "2027-01-09T04:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/rose-gerber-and-the-lowtimers-showdown-saloon-tickets/15057933",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Frose-gerber-and-the-lowtimers-showdown-saloon-tickets%252F15057933%26utm_medium%3daffiliate",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Family Worship Center & White Lightning Co. (Album Release)",
+      "startsAt": "2027-01-09T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://portland.hasthings.com/events/family-worship-center-and-white-lightning-co-album-release",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -897,6 +857,16 @@
       "city": "Portland",
       "venue": "The Get Down",
       "url": "https://www.ticketweb.com/event/shannon-mcnally-showdown-saloon-tickets/14340494",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Casual Eddie",
+      "startsAt": "2027-01-11T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fcasual-eddie-showdown-saloon-tickets%252F14314804%26utm_medium%3daffiliate",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -1002,6 +972,26 @@
       "source": "Midtown official calendar"
     },
     {
+      "title": "Jesse Cook",
+      "startsAt": "2027-01-16T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/jesse-cook-891",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Ron Bertucci/Olem Alves Quintet",
+      "startsAt": "2027-01-16T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/ron-bertucci-olem-alves-quintet-1406",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "Asher Fulero & Friends featuring Curtis Salgado",
       "startsAt": "2027-01-16T20:00:00-08:00",
       "city": "Eugene",
@@ -1010,6 +1000,46 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Willie Waldman Project feat. Norwood Fisher, Tony Austin & Rocky George",
+      "startsAt": "2027-01-16T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/willie-waldman-project-feat-norwood-fisher-tony-austin-and-rocky-georg-1015",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "THIEF w/ Snakes of Russia, Screechers & Sombre Lux",
+      "startsAt": "2027-01-17T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/thief-w-snakes-of-russia-screechers-and-sombre-lux-1117",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Aimee Macdonald Quintet (One Set Wednesday)",
+      "startsAt": "2027-01-20T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/aimee-macdonald-quintet-one-set-wednesday-1254",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "KC Isaman's Home Office",
+      "startsAt": "2027-01-21T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/kc-isamans-home-office-1182",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Merkules - Merica Tour at The Domino Room",
@@ -1260,6 +1290,16 @@
       "category": "",
       "status": "scheduled",
       "source": "All Things Bend iCalendar"
+    },
+    {
+      "title": "Winter PrideFest: Queer Comedy Night at Midtown Ballroom",
+      "startsAt": "2027-02-26T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://highdesert.boldtypetickets.com/events/187230965/queer-comedy-night-winter-pridefest-2027",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "CODEFENDANTS + Jakob Nowell and THE CASTLE",
@@ -1716,12 +1756,12 @@
     {
       "name": "Midtown official calendar",
       "ok": true,
-      "count": 20
+      "count": 22
     },
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 51
+      "count": 52
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1736,15 +1776,15 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 42,
       "venues": {
         "Blairally Vintage Arcade": 8,
         "Hult Center": 2,
-        "The Jazz Station": 13,
+        "The Jazz Station": 15,
         "Whirled Pies": 1,
-        "The Shedd Institute": 2,
+        "The Shedd Institute": 3,
         "John Henry's": 9,
-        "Mac's Restaurant & Nightclub": 5
+        "Mac's Restaurant & Nightclub": 4
       }
     },
     {
