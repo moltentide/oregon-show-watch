@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-21T21:56:53.246758+00:00",
+  "updatedAt": "2026-12-22T20:13:31.944768+00:00",
   "events": [
-    {
-      "title": "Motown Monday w/ Atom & Steph",
-      "startsAt": "2026-12-21T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/motown-monday-w-atom-and-steph-1296",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Winter Solstice Celebration: Butterchurch/Sm\u00f6rkyrka with Scandi Dance Lessons and A Winter Song Circle",
-      "startsAt": "2026-12-22T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketweb.com/event/winter-solstice-celebration-butterchurchsmrkyrka-with-showdown-saloon-tickets/14455194",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
-      "startsAt": "2026-12-22T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "http://truewest.info/Sagal26",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Omari Jazz",
-      "startsAt": "2026-12-22T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.bandsintown.com/t/1040748637?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Tony Glausi",
       "startsAt": "2026-12-22T18:00:00-08:00",
@@ -172,12 +132,12 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
+      "title": "Square Dancing with Caller Andy Grummon and Probably Poly String Band",
       "startsAt": "2026-12-29T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -442,11 +402,11 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "Church of 80's",
+      "title": "Church of 80s: DJ Jon \"Supa J\" Smith's Birthday Bash",
       "startsAt": "2027-01-01T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "url": "https://eugenetonight.com/events/church-of-80s-dj-jon-supa-j-smiths-birthday-bash-1526",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -602,12 +562,12 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
+      "title": "Square Dancing with Caller Andy Grummon and Probably Poly String Band",
       "startsAt": "2027-01-05T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -682,11 +642,11 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Jacqueline Hyde & Acoustic Minds",
+      "title": "Jacqueline Hyde (EP Release) with LASKA",
       "startsAt": "2027-01-08T03:00:00+00:00",
       "city": "Portland",
       "venue": "Mississippi Studios",
-      "url": "https://portland.hasthings.com/events/jacqueline-hyde-and-acoustic-minds",
+      "url": "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -882,12 +842,22 @@
       "source": "Portland Has Things JSON"
     },
     {
-      "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
+      "title": "Square Dancing with Caller Andy Grummon and Probably Poly String Band",
       "startsAt": "2027-01-12T03:00:00+00:00",
       "city": "Portland",
       "venue": "The Get Down",
       "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fsquare-dancing-karaoke-showdown-saloon-tickets%252F14314924%26utm_medium%3daffiliate",
-      "category": "community",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Anna von Hausswolff",
+      "startsAt": "2027-01-12T03:00:00+00:00",
+      "city": "Portland",
+      "venue": "Wonder Ballroom",
+      "url": "https://www.bandsintown.com/t/1038252651?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -900,6 +870,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
+    },
+    {
+      "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
+      "startsAt": "2027-01-13T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.ticketweb.com/event/two-step-tuesday-showdown-saloon-tickets/14363654",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Jazz Station Jam",
@@ -1047,16 +1027,6 @@
       "city": "Eugene",
       "venue": "The Jazz Station",
       "url": "https://eugenetonight.com/events/aimee-macdonald-quintet-one-set-wednesday-1254",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "KC Isaman's Home Office",
-      "startsAt": "2027-01-21T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/kc-isamans-home-office-1182",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1352,7 +1322,7 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Community JAM",
+      "title": "Community JAM! featuring The Sugar Beets",
       "startsAt": "2027-03-04T17:30:00-08:00",
       "city": "Eugene",
       "venue": "WOW Hall",
@@ -1781,7 +1751,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 53
+      "count": 52
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1796,14 +1766,14 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 42,
+      "count": 40,
       "venues": {
         "Blairally Vintage Arcade": 8,
         "Hult Center": 2,
-        "The Jazz Station": 15,
+        "The Jazz Station": 14,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
-        "John Henry's": 9,
+        "John Henry's": 8,
         "Mac's Restaurant & Nightclub": 4
       }
     },
