@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Daily event collector for Oregon Show Watch.
-Existing venue feeds retain the 24 chosen venues; optional artist feed covers Oregon.
+Existing venue feeds cover the chosen venues; optional artist feed covers Oregon.
 """
 import json, os, re
 from datetime import datetime, timezone
@@ -31,6 +31,8 @@ def match_venue(raw, city=None):
       ("Bend","Domino Room"): "Midtown Ballroom / Domino Room",
       ("Bend","Volcanic Theatre"): "Volcanic Theatre Pub",
       ("Eugene","Cuthbert Amphitheater"): "Cuthbert Amphitheater",
+      ("Eugene","Olsen Run Comedy Club and Lounge"): "Olsen Run Comedy Club & Lounge",
+      ("Eugene","Olsen Run Comedy Club"): "Olsen Run Comedy Club & Lounge",
     }
 
     # Match complete normalized venue-name phrases, never arbitrary words or
@@ -263,6 +265,103 @@ def collect_amphitheaters():
         print(name, "events:", len(events)-before)
 
 
+OLSEN_VENUE = "Olsen Run Comedy Club & Lounge"
+OLSEN_SOURCE = "Olsen Run official calendar"
+OLSEN_URL = "https://olsenrun.com/products.json"
+
+
+def parse_olsen_products(products, venue):
+    """Use the venue's published ticket variants, not door times or guessed dates."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("America/Los_Angeles")
+    performances = {}
+    for product in products:
+        tags = product.get("tags") or []
+        if isinstance(tags, str):
+            tags = tags.split(",")
+        if "upcoming" not in {str(t).strip().lower() for t in tags}:
+            continue
+        if product.get("vendor") != "Olsen Run Comedy Club and Lounge":
+            continue
+        handle, title = product.get("handle"), str(product.get("title") or "").strip()
+        if not title or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", handle or ""):
+            continue
+        # The feed labels ticket products as upcoming, but does not supply a genre.
+        # Classify recognizable music/other show titles; the venue's core is comedy.
+        category = ("music" if re.search(r"dueling pianos|\btribute\b", title, re.I)
+                    else "entertainment" if re.search(r"life afterlife|heated rivalry", title, re.I)
+                    else "comedy")
+        for variant in product.get("variants", []):
+            date_text = str(variant.get("option1") or "")
+            time_text = str(variant.get("option2") or "")
+            date_match = re.fullmatch(
+                r"([A-Za-z]+)\s*-\s*([A-Za-z]+)\s+(\d{1,2})(?:st|nd|rd|th)?\s*(?:-\s*)?(\d{4})",
+                date_text, re.I)
+            time_match = re.match(r"^(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b", time_text.strip(), re.I)
+            if not date_match or not time_match:
+                continue
+            weekday, month, day, year = date_match.groups()
+            hour, minute, meridiem = time_match.groups()
+            try:
+                start = datetime.strptime(
+                    f"{month} {day} {year} {hour}:{minute or '00'} {meridiem.upper()}",
+                    "%B %d %Y %I:%M %p").replace(tzinfo=tz)
+            except ValueError:
+                continue
+            if start.strftime("%A").lower() != weekday.lower():
+                continue
+            key = (handle, start)
+            # Seating and meet-and-greet tiers are the same performance.
+            available = variant.get("available")
+            if key not in performances:
+                performances[key] = [title, category, available is False]
+            elif available is not False:
+                performances[key][2] = False
+    return [(title, start, venue, f"https://olsenrun.com/products/{handle}",
+             category, "sold out" if sold_out else "scheduled", OLSEN_SOURCE)
+            for (handle, start), (title, category, sold_out) in performances.items()]
+
+
+def collect_olsen_run():
+    before = len(events)
+    try:
+        venue = next(v for v in VENUES if v["city"] == "Eugene" and v["name"] == OLSEN_VENUE)
+        products = []
+        page = 1
+        while True:
+            payload = get(f"{OLSEN_URL}?limit=250&page={page}").json()
+            batch = payload["products"]
+            if not isinstance(batch, list):
+                raise ValueError("Unexpected Olsen Run product format")
+            products.extend(batch)
+            if len(batch) < 250:
+                break
+            page += 1
+            if page > 10:
+                raise RuntimeError("Olsen Run pagination exceeded expected limit")
+        rows = parse_olsen_products(products, venue)
+        if not rows and products:
+            raise RuntimeError("No recognizable Olsen Run showtimes")
+        for row in rows:
+            add_event(*row)
+        statuses.append({"name": OLSEN_SOURCE, "ok": True, "count": len(events)-before})
+    except Exception as e:
+        statuses.append({"name": OLSEN_SOURCE, "ok": False, "error": str(e)[:180]})
+
+
+def event_dedupe_key(e):
+    key = (norm(e["city"]), norm(e["venue"]), norm(e["title"]), e["startsAt"][:10])
+    if e["city"] == "Eugene" and norm(e["venue"]) == norm(OLSEN_VENUE):
+        # Olsen Run often has an early and a late show on the same day.
+        # Compare full instants for this venue only; leave other feeds unchanged.
+        try:
+            dt = datetime.fromisoformat(e["startsAt"].replace("Z", "+00:00"))
+            key = key[:3] + (dt.astimezone(timezone.utc).isoformat(),)
+        except ValueError:
+            key = key[:3] + (e["startsAt"],)
+    return key
+
+
 def collect_ticketmaster_artists():
     from zoneinfo import ZoneInfo
     name = 'Ticketmaster playlist artists'
@@ -451,6 +550,7 @@ def main():
     collect_eugene_rainorshows()
     collect_eugene_tonight()
     collect_amphitheaters()
+    collect_olsen_run()
 
     collect_ticketmaster_artists()
     collect_approved_submissions()
@@ -461,7 +561,7 @@ def main():
     # under All Other Upcoming Events.
     unique={}
     for e in events:
-        key=(norm(e["city"]),norm(e["venue"]),norm(e["title"]),e["startsAt"][:10])
+        key=event_dedupe_key(e)
         existing=unique.get(key)
         if existing is None or (e.get("source") == "Approved community submissions" and existing.get("source") != "Approved community submissions"):
             unique[key]=e
