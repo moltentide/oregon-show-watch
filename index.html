@@ -123,7 +123,16 @@ const venues = [
 ["Portland","Hawthorne Theatre"],["Portland","Mississippi Studios"],["Portland","Wonder Ballroom"],["Portland","Crystal Ballroom"],["Portland","Roseland Theater"],["Portland","Revolution Hall"],["Portland","Holocene"],["Portland","Polaris Hall"],["Portland","The Get Down"],["Portland","Aladdin Theater"],
 ["Bend","Midtown Ballroom / Domino Room"],["Bend","Volcanic Theatre Pub"],["Bend","Hayden Homes Amphitheater"],["Bend","Tower Theatre"],["Bend","Silver Moon Brewing"],["Bend","Open Space Event Studios"]
 ];
-venues.forEach(([city,name])=>{let o=document.createElement("option");o.value=name;o.textContent=name+" · "+city;$("#venueFilter").append(o)});
+const venueGroups = new Map();
+venues.slice().sort(([cityA,nameA],[cityB,nameB])=>cityA.localeCompare(cityB,"en-US")||nameA.localeCompare(nameB,"en-US")).forEach(([city,name])=>{
+ let group=venueGroups.get(city);
+ if(!group){
+  group=document.createElement("optgroup");group.label=city;
+  venueGroups.set(city,group);$("#venueFilter").append(group);
+ }
+ let o=document.createElement("option");o.value=name;o.textContent=name+" · "+city;
+ group.append(o);
+});
 document.querySelectorAll("[data-city]").forEach(b=>b.addEventListener("click",()=>{selectedCity=b.dataset.city;document.querySelectorAll("[data-city]").forEach(x=>x.classList.toggle("active",x===b));render()}));
 ["search","venueFilter","sortFilter"].forEach(id=>$("#"+id).addEventListener("input",render));
 function fmtDate(s){let d=new Date(s);return {day:d.toLocaleDateString("en-US",{day:"2-digit"}),month:d.toLocaleDateString("en-US",{month:"short"}),full:d.toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})}}
