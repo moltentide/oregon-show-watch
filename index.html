@@ -130,7 +130,7 @@ venues.slice().sort(([cityA,nameA],[cityB,nameB])=>cityA.localeCompare(cityB,"en
   group=document.createElement("optgroup");group.label=city;
   venueGroups.set(city,group);$("#venueFilter").append(group);
  }
- let o=document.createElement("option");o.value=name;o.textContent=name+" · "+city;
+ let o=document.createElement("option");o.value=name;o.textContent=name;
  group.append(o);
 });
 document.querySelectorAll("[data-city]").forEach(b=>b.addEventListener("click",()=>{selectedCity=b.dataset.city;document.querySelectorAll("[data-city]").forEach(x=>x.classList.toggle("active",x===b));render()}));
