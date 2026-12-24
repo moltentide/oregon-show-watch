@@ -20,24 +20,38 @@ def norm(s):
 
 def match_venue(raw, city=None):
     n = norm(raw)
+    if not n:
+        return None
     candidates = [v for v in VENUES if (not city or v["city"] == city)]
-    for v in candidates:
-        vn = norm(v["name"])
-        parts = [p for p in vn.split() if len(p) > 3]
-        if vn and (vn in n or (parts and sum(p in n for p in parts) >= min(2, len(parts)))):
-            return v
     aliases = {
       ("Portland","McMenamins Crystal Ballroom"): "Crystal Ballroom",
       ("Portland","The Get Down Music Venue"): "The Get Down",
       ("Bend","Midtown Music Hall"): "Midtown Ballroom / Domino Room",
       ("Bend","Midtown Ballroom"): "Midtown Ballroom / Domino Room",
       ("Bend","Domino Room"): "Midtown Ballroom / Domino Room",
+      ("Bend","Volcanic Theatre"): "Volcanic Theatre Pub",
       ("Eugene","Cuthbert Amphitheater"): "Cuthbert Amphitheater",
     }
-    for (c,a), target in aliases.items():
-        if (not city or city == c) and norm(a) in n:
-            return next(v for v in VENUES if v["city"] == c and v["name"] == target)
-    return None
+
+    # Match complete normalized venue-name phrases, never arbitrary words or
+    # substrings. Otherwise "down" in Showdown or Downtown matches The Get Down.
+    # Exact names/aliases win; a unique complete phrase can also match a
+    # location with appended address or description (e.g. the Bend iCalendar).
+    exact, embedded = [], []
+    for v in candidates:
+        vn = norm(v["name"])
+        names = {vn} if vn else set()
+        if vn.startswith("the "):
+            names.add(vn[4:])
+        names.update(norm(a) for (c, a), target in aliases.items()
+                     if c == v["city"] and target == v["name"])
+        if n in names:
+            exact.append(v)
+        elif any(f" {name} " in f" {n} " for name in names):
+            embedded.append(v)
+
+    matches = exact or embedded
+    return matches[0] if len(matches) == 1 else None
 
 def add_event(title, start, venue, url="", category="", status="scheduled", source=""):
     if not title or not start or not venue: return
@@ -430,31 +444,36 @@ def collect_approved_submissions():
     print(name, "events:", count)
 
 
-collect_midtown()
-collect_portland()
-collect_bend()
-collect_eugene_rainorshows()
-collect_eugene_tonight()
-collect_amphitheaters()
+def main():
+    collect_midtown()
+    collect_portland()
+    collect_bend()
+    collect_eugene_rainorshows()
+    collect_eugene_tonight()
+    collect_amphitheaters()
 
-collect_ticketmaster_artists()
-collect_approved_submissions()
+    collect_ticketmaster_artists()
+    collect_approved_submissions()
 
-# De-duplicate by venue, normalized title and local calendar date.
-# If a community-approved show matches an automated listing, keep the
-# approved version so it appears in Local Music Spotlight rather than
-# under All Other Upcoming Events.
-unique={}
-for e in events:
-    key=(norm(e["city"]),norm(e["venue"]),norm(e["title"]),e["startsAt"][:10])
-    existing=unique.get(key)
-    if existing is None or (e.get("source") == "Approved community submissions" and existing.get("source") != "Approved community submissions"):
-        unique[key]=e
-out={"updatedAt":datetime.now(timezone.utc).isoformat(),"events":sorted(unique.values(),key=lambda x:x["startsAt"]),"sources":statuses}
-(ROOT/"data/events.json").write_text(json.dumps(out,indent=2))
-print(f"Wrote {len(out['events'])} events; source statuses: {statuses}")
+    # De-duplicate by venue, normalized title and local calendar date.
+    # If a community-approved show matches an automated listing, keep the
+    # approved version so it appears in Local Music Spotlight rather than
+    # under All Other Upcoming Events.
+    unique={}
+    for e in events:
+        key=(norm(e["city"]),norm(e["venue"]),norm(e["title"]),e["startsAt"][:10])
+        existing=unique.get(key)
+        if existing is None or (e.get("source") == "Approved community submissions" and existing.get("source") != "Approved community submissions"):
+            unique[key]=e
+    out={"updatedAt":datetime.now(timezone.utc).isoformat(),"events":sorted(unique.values(),key=lambda x:x["startsAt"]),"sources":statuses}
+    (ROOT/"data/events.json").write_text(json.dumps(out,indent=2))
+    print(f"Wrote {len(out['events'])} events; source statuses: {statuses}")
 
-print("VENUE AUDIT (unique listings):")
-for v in VENUES:
-    count = sum(e["city"] == v["city"] and e["venue"] == v["name"] for e in out["events"])
-    print(f"{v['city']} | {v['name']} | {count}")
+    print("VENUE AUDIT (unique listings):")
+    for v in VENUES:
+        count = sum(e["city"] == v["city"] and e["venue"] == v["name"] for e in out["events"])
+        print(f"{v['city']} | {v['name']} | {count}")
+
+
+if __name__ == "__main__":
+    main()
