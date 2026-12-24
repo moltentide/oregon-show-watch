@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-23T19:47:05.205247+00:00",
+  "updatedAt": "2026-12-24T19:47:40.042936+00:00",
   "events": [
-    {
-      "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
-      "startsAt": "2026-12-24T04:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "http://ticketmaster.evyy.net/c/253158/264167/4272?u=https%3a%2f%2fticketmaster.evyy.net%2fc%2f258147%2f271177%2f4272%3fu%3dhttps%253A%252F%252Fwww.ticketweb.com%252Fevent%252Fwhiskey-wednesday-with-special-guests-showdown-saloon-tickets%252F14363954%26utm_medium%3daffiliate",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "Rooster's Blues Jam",
       "startsAt": "2026-12-24T18:30:00-08:00",
@@ -22,11 +12,11 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Holiday Gloom w/ x4NGSTx + guests",
+      "title": "Gloom w/ x4NGSTx",
       "startsAt": "2026-12-24T21:00:00-08:00",
       "city": "Eugene",
       "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/holiday-gloom-w-x4ngstx-guests-1297",
+      "url": "https://eugenetonight.com/events/gloom-w-x4ngstx-1297",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -922,6 +912,26 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Lady Killers: Women-Centered Stand Up Comedy",
+      "startsAt": "2027-01-14T02:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://portland.hasthings.com/events/lady-killers-women-centered-stand-up-comedy",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The 4 x 20s Comedy Show (Seated Show)",
+      "startsAt": "2027-01-14T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-4-x-20s-comedy-show-seated-show--218567",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts",
       "startsAt": "2027-01-14T04:30:00+00:00",
       "city": "Portland",
@@ -960,6 +970,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
+    },
+    {
+      "title": "Five For Fighting with String Quartet",
+      "startsAt": "2027-01-15T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J4b-",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "Asher Fulero & Friends featuring Curtis Salgado at The Domino Room",
@@ -1047,16 +1067,6 @@
       "city": "Eugene",
       "venue": "John Henry's",
       "url": "https://eugenetonight.com/events/thief-w-snakes-of-russia-screechers-and-sombre-lux-1117",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Aimee Macdonald Quintet (One Set Wednesday)",
-      "startsAt": "2027-01-20T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "The Jazz Station",
-      "url": "https://eugenetonight.com/events/aimee-macdonald-quintet-one-set-wednesday-1254",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1801,7 +1811,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 56
+      "count": 58
     },
     {
       "name": "All Things Bend iCalendar",
@@ -1816,11 +1826,11 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "venues": {
         "Blairally Vintage Arcade": 10,
         "Hult Center": 2,
-        "The Jazz Station": 12,
+        "The Jazz Station": 11,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
         "John Henry's": 8,
