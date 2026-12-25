@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-24T19:47:40.042936+00:00",
+  "updatedAt": "2026-12-25T19:34:19.343867+00:00",
   "events": [
-    {
-      "title": "Rooster's Blues Jam",
-      "startsAt": "2026-12-24T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Gloom w/ x4NGSTx",
-      "startsAt": "2026-12-24T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/gloom-w-x4ngstx-1297",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
     {
       "title": "Church of 80s: Christmas Night w/ DJ John the Revelator & DJ Jen \"Dr. Ake\"",
       "startsAt": "2026-12-25T21:15:00-08:00",
@@ -60,6 +40,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Midtown official calendar"
+    },
+    {
+      "title": "Holiday Rehab",
+      "startsAt": "2026-12-27T03:30:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "J-Rock's Bday Party",
@@ -128,7 +118,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/dueling-pianos-2027-new-years-eve-party",
       "category": "music",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -308,7 +298,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/creedence-clearwater-revival-tribute-fortunate-sons",
       "category": "music",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -842,12 +832,32 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Zane Thomas Records a Special with Ben Harkins and Adam Pasi",
+      "startsAt": "2027-01-15T01:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/217846",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Five For Fighting with String Quartet",
       "startsAt": "2027-01-15T04:00:00+00:00",
       "city": "Portland",
       "venue": "Aladdin Theater",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J4b-",
       "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Club Slayyy - Portland (21+)",
+      "startsAt": "2027-01-15T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/53208442/club-slayyyslayyyter-hyperpop-night-21-portland-holocene",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -888,7 +898,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -900,6 +910,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
+    },
+    {
+      "title": "DJ Meredith Marks YOU. CAN. DANCE. Tour - Ages 21+",
+      "startsAt": "2027-01-16T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsoe",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "BIG JAY OAKERSON",
@@ -1028,7 +1048,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/preacher-lawson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1167,6 +1187,16 @@
       "city": "Eugene",
       "venue": "WOW Hall",
       "url": "https://rainorshows.com/show/2027-01-29-wow-hall-kr3ture/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "InSight & Ohm Present: Kr3ture",
+      "startsAt": "2027-01-29T20:30:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-01-29-wow-hall-insight-ohm-present-kr3ture/",
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
@@ -2641,7 +2671,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 32
+      "count": 36
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2651,20 +2681,20 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 55
+      "count": 56
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 39,
+      "count": 37,
       "venues": {
         "Blairally Vintage Arcade": 10,
         "Hult Center": 2,
         "The Jazz Station": 11,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
-        "John Henry's": 8,
-        "Mac's Restaurant & Nightclub": 4
+        "John Henry's": 7,
+        "Mac's Restaurant & Nightclub": 3
       }
     },
     {
@@ -2678,6 +2708,11 @@
       "count": 9
     },
     {
+      "name": "Olsen Run official calendar",
+      "ok": true,
+      "count": 109
+    },
+    {
       "name": "Ticketmaster playlist artists",
       "ok": true,
       "skipped": true,
@@ -2687,11 +2722,6 @@
       "name": "Approved community submissions",
       "ok": true,
       "count": 0
-    },
-    {
-      "name": "Olsen Run official calendar",
-      "ok": true,
-      "count": 109
     }
   ]
 }
