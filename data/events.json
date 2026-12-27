@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:38:36.197227+00:00",
+  "updatedAt": "2026-12-27T18:42:48.942716+00:00",
   "events": [
-    {
-      "title": "00ps All Bangers (2000s dance party)",
-      "startsAt": "2026-12-26T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/00ps-all-bangers-2000s-dance-party-1298",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Holiday Ho Down: Treejay Deejay, Soul Caller & Jiggedy",
-      "startsAt": "2026-12-26T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/holiday-ho-down-treejay-deejay-soul-caller-and-jiggedy-1112",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Club Reggaeton with DJ Mistico & DJ Cruz",
-      "startsAt": "2026-12-26T22:00:00-08:00",
-      "city": "Bend",
-      "venue": "Midtown Ballroom / Domino Room",
-      "url": "https://www.facebook.com/events/1486534023431711/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Midtown official calendar"
-    },
-    {
-      "title": "Holiday Rehab",
-      "startsAt": "2026-12-27T03:30:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
-      "category": "comedy",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "J-Rock's Bday Party",
       "startsAt": "2026-12-28T21:00:00-08:00",
@@ -898,7 +858,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1027,6 +987,26 @@
       "city": "Eugene",
       "venue": "John Henry's",
       "url": "https://eugenetonight.com/events/thief-w-snakes-of-russia-screechers-and-sombre-lux-1117",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Aimee Macdonald Quintet (One Set Wednesday)",
+      "startsAt": "2027-01-20T19:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/aimee-macdonald-quintet-one-set-wednesday-1254",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Rooster's Blues Jam",
+      "startsAt": "2027-01-21T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1238,7 +1218,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1660,6 +1640,16 @@
       "category": "comedy",
       "status": "sold out",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "Winter PrideFest: Snow Ball! The Dance Party at Midtown Ballroom",
+      "startsAt": "2027-02-27T20:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://highdesert.boldtypetickets.com/events/187231124/snow-ball-the-dance-party-winter-pride-fest-2027",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "Dirtwire \u2013 Zodiac Tour",
@@ -2691,7 +2681,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 39
+      "count": 38
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2708,13 +2698,13 @@
       "ok": true,
       "count": 36,
       "venues": {
-        "Blairally Vintage Arcade": 9,
+        "Blairally Vintage Arcade": 8,
         "Hult Center": 2,
-        "The Jazz Station": 11,
+        "The Jazz Station": 12,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
-        "John Henry's": 7,
-        "Mac's Restaurant & Nightclub": 3
+        "John Henry's": 6,
+        "Mac's Restaurant & Nightclub": 4
       }
     },
     {
