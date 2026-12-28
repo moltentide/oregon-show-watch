@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:42:48.942716+00:00",
+  "updatedAt": "2026-12-28T23:40:09.157060+00:00",
   "events": [
     {
       "title": "J-Rock's Bday Party",
@@ -340,6 +340,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "Ghost House w/ DJs Heath, 4NGST & Refugium",
+      "startsAt": "2027-01-02T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/ghost-house-w-djs-heath-4ngst-and-refugium-1573",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "CHUB: Brief Encounters w/ DJ Enriquedamnit",
@@ -858,7 +868,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -877,6 +887,36 @@
       "city": "Portland",
       "venue": "Crystal Ballroom",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvsoe",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "One Way Out (Allman Brothers Band Tribute)",
+      "startsAt": "2027-01-16T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Sang Bleu & Times infinity",
+      "startsAt": "2027-01-16T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/1040820329?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "The TRL Party: The Ultimate 2000s Throwback Party",
+      "startsAt": "2027-01-16T04:30:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.etix.com/ticket/p/82718745/the-trl-partythe-ultimate-2000s-throwback-party-portland-hawthorne-theatre",
       "category": "dj-party",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -952,12 +992,12 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Elvin Bishop & The Hell Raisin??? Revue - Ages 21+",
+      "title": "Elvin Bishop & The Hell Raisin' Revue",
       "startsAt": "2027-01-17T03:30:00+00:00",
       "city": "Portland",
       "venue": "Roseland Theater",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_q0",
-      "category": "music",
+      "url": "https://www.etix.com/ticket/p/56351388/elvin-bishops-raisin-hell-review-portland-roseland-theater",
+      "category": "theatre",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -1012,6 +1052,36 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "KC Isaman's Home Office",
+      "startsAt": "2027-01-21T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/kc-isamans-home-office-1182",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "The Legend of Korra in Concert",
+      "startsAt": "2027-01-21T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/the-legend-of-korra-in-concert-993",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Banshee Tree",
+      "startsAt": "2027-01-21T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/banshee-tree-1324",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "PREACHER LAWSON",
       "startsAt": "2027-01-22T18:00:00-08:00",
       "city": "Eugene",
@@ -1048,7 +1118,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/preacher-lawson",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1218,7 +1288,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -2681,7 +2751,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 38
+      "count": 41
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2696,14 +2766,14 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 36,
+      "count": 40,
       "venues": {
-        "Blairally Vintage Arcade": 8,
-        "Hult Center": 2,
-        "The Jazz Station": 12,
+        "Blairally Vintage Arcade": 9,
+        "Hult Center": 3,
+        "The Jazz Station": 13,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
-        "John Henry's": 6,
+        "John Henry's": 7,
         "Mac's Restaurant & Nightclub": 4
       }
     },
