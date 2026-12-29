@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-28T23:40:09.157060+00:00",
+  "updatedAt": "2026-12-29T21:03:44.568578+00:00",
   "events": [
-    {
-      "title": "J-Rock's Bday Party",
-      "startsAt": "2026-12-28T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "John Henry's",
-      "url": "https://eugenetonight.com/events/j-rocks-bday-party-1300",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
     {
       "title": "Hoodoo Ski Area\u2019s Wintervention Series",
       "startsAt": "2026-12-30T02:00:00+00:00",
@@ -162,6 +152,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "New Year, New Diva: Nye Disco Spa - 21+",
+      "startsAt": "2027-01-01T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/67735162/new-yearnew-divanye-disco-spa-21-portland-holocene",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "The Macks",
       "startsAt": "2027-01-01T04:00:00+00:00",
       "city": "Portland",
@@ -262,11 +262,11 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "Church of 80s: DJ Jon \"Supa J\" Smith's Birthday Bash",
+      "title": "Church of 80s: DJ Jon \"Supa J\" Smith's Birthday Bash w/ DJ John the Revelator",
       "startsAt": "2027-01-01T21:15:00-08:00",
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/church-of-80s-dj-jon-supa-j-smiths-birthday-bash-1526",
+      "url": "https://eugenetonight.com/events/church-of-80s-dj-jon-supa-j-smiths-birthday-bash-w-dj-john-the-revelat-1526",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -288,6 +288,16 @@
       "venue": "Crystal Ballroom",
       "url": "https://www.etix.com/ticket/p/95545836",
       "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Emo Nite at Holocene presented by Emo Nite LA - 21+ event",
+      "startsAt": "2027-01-02T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/77185808/emo-nite-at-holocene-presented-by-emo-nite-la-21event-portland-holocene",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -378,6 +388,16 @@
       "venue": "Revolution Hall",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvN84",
       "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Cumbiatron: The Cumbia Rave - 21+",
+      "startsAt": "2027-01-03T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/95528223/cumbiatronthe-cumbia-rave-21-portland-holocene",
+      "category": "dj-party",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -482,6 +502,16 @@
       "source": "Portland Has Things JSON"
     },
     {
+      "title": "Tenants // New Body Electric // Good Time Cowboy - 21+",
+      "startsAt": "2027-01-08T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/30707871/tenants-new-body-electric-good-time-cowboy-21-portland-holocene",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "MELISSA VILLASE\u00d1OR",
       "startsAt": "2027-01-08T18:00:00-08:00",
       "city": "Eugene",
@@ -557,6 +587,16 @@
       "city": "Portland",
       "venue": "Mississippi Studios",
       "url": "https://portland.hasthings.com/events/family-worship-center-and-white-lightning-co-album-release",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Party Girl: A Night Of Party Girl Anthems",
+      "startsAt": "2027-01-09T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/60571175/party-girla-night-of-party-girl-anthems-21-portland-holocene",
       "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -638,6 +678,16 @@
       "venue": "Hawthorne Theatre",
       "url": "https://www.etix.com/ticket/p/57947927/folk-night-outthe-indie-folk-dj-night-portland-hawthorne-theatre",
       "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "RHYTHM IS A DANCER: early evening 90s Dance Party",
+      "startsAt": "2027-01-10T01:00:00+00:00",
+      "city": "Portland",
+      "venue": "Holocene",
+      "url": "https://www.etix.com/ticket/p/95058177/rhythm-is-a-danceran-early-evening-90s-dance-party-hosted-by-snap21-portland-holocene",
+      "category": "dj-party",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -1288,7 +1338,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -2751,7 +2801,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 41
+      "count": 47
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2766,14 +2816,14 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "venues": {
         "Blairally Vintage Arcade": 9,
         "Hult Center": 3,
         "The Jazz Station": 13,
         "Whirled Pies": 2,
         "The Shedd Institute": 2,
-        "John Henry's": 7,
+        "John Henry's": 6,
         "Mac's Restaurant & Nightclub": 4
       }
     },
