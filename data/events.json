@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-29T21:03:44.568578+00:00",
+  "updatedAt": "2026-12-30T20:33:26.069885+00:00",
   "events": [
-    {
-      "title": "Hoodoo Ski Area\u2019s Wintervention Series",
-      "startsAt": "2026-12-30T02:00:00+00:00",
-      "city": "Bend",
-      "venue": "Volcanic Theatre Pub",
-      "url": "https://www.visitredmondoregon.com/event/hoodoo-ski-areas-wintervention-series-5/",
-      "category": "",
-      "status": "scheduled",
-      "source": "All Things Bend iCalendar"
-    },
     {
       "title": "Hear You Loud & Queer Holiday Comedy Show",
       "startsAt": "2026-12-31T02:00:00+00:00",
@@ -62,6 +52,16 @@
       "source": "Olsen Run official calendar"
     },
     {
+      "title": "Dyke NYE 2027",
+      "startsAt": "2026-12-31T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2026-12-31-wow-hall-dyke-nye-2027/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
+    },
+    {
       "title": "Carmen in Concert: New Year's Eve",
       "startsAt": "2026-12-31T19:30:00-08:00",
       "city": "Eugene",
@@ -82,16 +82,6 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "Dyke NYE 2027",
-      "startsAt": "2026-12-31T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-31-wow-hall-dyke-nye-2027/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "New Year's Eve with The Hank Shreve Band",
       "startsAt": "2026-12-31T20:00:00-08:00",
       "city": "Eugene",
@@ -102,11 +92,11 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Token Rhymes New Year's Eve Party",
+      "title": "New Year's Eve Party with Token Rhymes",
       "startsAt": "2026-12-31T21:30:00-08:00",
       "city": "Eugene",
       "venue": "Whirled Pies",
-      "url": "https://eugenetonight.com/events/token-rhymes-new-years-eve-party-1505",
+      "url": "https://eugenetonight.com/events/new-years-eve-party-with-token-rhymes-1505",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -128,7 +118,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/dueling-pianos-2027-new-years-eve-party",
       "category": "music",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -233,7 +223,7 @@
     },
     {
       "title": "New Years Party with the Sober Social Club",
-      "startsAt": "2027-01-01T18:00:00-08:00",
+      "startsAt": "2027-01-01T18:30:00-08:00",
       "city": "Eugene",
       "venue": "WOW Hall",
       "url": "https://rainorshows.com/show/2027-01-01-wow-hall-new-years-party-with-the-sober-social-club/",
@@ -1092,6 +1082,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "Black Flag",
+      "startsAt": "2027-01-21T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pq8",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Rooster's Blues Jam",
       "startsAt": "2027-01-21T18:30:00-08:00",
       "city": "Eugene",
@@ -1168,7 +1168,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/preacher-lawson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1322,6 +1322,16 @@
       "source": "Rain Or Shows Eugene"
     },
     {
+      "title": "Church of 80's",
+      "startsAt": "2027-01-29T21:15:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "SHENG WANG - WORK IN PROGRESS",
       "startsAt": "2027-01-30T18:00:00-08:00",
       "city": "Eugene",
@@ -1338,7 +1348,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -2801,12 +2811,12 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "name": "All Things Bend iCalendar",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Rain Or Shows Eugene",
@@ -2816,9 +2826,9 @@
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "venues": {
-        "Blairally Vintage Arcade": 9,
+        "Blairally Vintage Arcade": 10,
         "Hult Center": 3,
         "The Jazz Station": 13,
         "Whirled Pies": 2,
