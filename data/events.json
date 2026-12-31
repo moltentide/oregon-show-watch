@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:33:26.069885+00:00",
+  "updatedAt": "2026-12-31T20:47:49.866238+00:00",
   "events": [
-    {
-      "title": "Hear You Loud & Queer Holiday Comedy Show",
-      "startsAt": "2026-12-31T02:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://portland.hasthings.com/events/hear-you-loud-and-queer-holiday-comedy-show",
-      "category": "comedy",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Motet: 2-Night NYE Run (12/30 - Funk is Dead | 12/31 - OG Motet)",
-      "startsAt": "2026-12-31T03:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.tixr.com/e/208945",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "High On Fire",
-      "startsAt": "2026-12-31T03:50:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.etix.com/ticket/p/66141352/high-on-fire-portland-roseland-theater",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Motet (21+ Event)",
-      "startsAt": "2026-12-31T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe989",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "DUELING PIANOS - 2027 NEW YEAR'S EVE PARTY",
       "startsAt": "2026-12-31T18:30:00-08:00",
@@ -878,7 +838,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -900,6 +860,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
+    },
+    {
+      "title": "The Builders and the Butchers at Aladdin Theater",
+      "startsAt": "2027-01-15T20:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://portland.hasthings.com/events/the-builders-and-the-butchers-at-aladdin-theater",
+      "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
     },
     {
       "title": "BIG JAY OAKERSON",
@@ -968,7 +938,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1312,16 +1282,6 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "InSight & Ohm Present: Kr3ture",
-      "startsAt": "2027-01-29T20:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-29-wow-hall-insight-ohm-present-kr3ture/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "Church of 80's",
       "startsAt": "2027-01-29T21:15:00-08:00",
       "city": "Eugene",
@@ -1348,7 +1308,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "sold out",
+      "status": "scheduled",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1420,6 +1380,16 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "Come On, Let\u2019s Go! - a Buddy Holly & Ritchie Valens Tribute by Joshua Josu\u00e9",
+      "startsAt": "2027-02-06T21:00:00-08:00",
+      "city": "Eugene",
+      "venue": "WOW Hall",
+      "url": "https://rainorshows.com/show/2027-02-06-wow-hall-come-on-let-s-go-a-buddy-holly-ritchie-valens-tribute-by-joshua-josu/",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "ALFRED ROBLES",
@@ -1728,7 +1698,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/dave-attell",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -2811,7 +2781,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 48
+      "count": 45
     },
     {
       "name": "All Things Bend iCalendar",
