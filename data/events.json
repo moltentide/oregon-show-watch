@@ -1,176 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:47:49.866238+00:00",
+  "updatedAt": "2027-01-01T21:09:56.104922+00:00",
   "events": [
-    {
-      "title": "DUELING PIANOS - 2027 NEW YEAR'S EVE PARTY",
-      "startsAt": "2026-12-31T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Olsen Run Comedy Club & Lounge",
-      "url": "https://olsenrun.com/products/dueling-pianos-2027-new-years-eve-party",
-      "category": "music",
-      "status": "sold out",
-      "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Dyke NYE 2027",
-      "startsAt": "2026-12-31T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2026-12-31-wow-hall-dyke-nye-2027/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Carmen in Concert: New Year's Eve",
-      "startsAt": "2026-12-31T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Hult Center",
-      "url": "https://eugenetonight.com/events/carmen-in-concert-new-years-eve-200",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "THE HASBENS & CALL DOWN THUNDER - NYE PARTY at The Domino Room",
-      "startsAt": "2026-12-31T20:00:00-08:00",
-      "city": "Bend",
-      "venue": "Midtown Ballroom / Domino Room",
-      "url": "https://layitout.evvnt.com/events/bend-nye-party-call-down-thunder-the-hasbens-12-31-2026",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Midtown official calendar"
-    },
-    {
-      "title": "New Year's Eve with The Hank Shreve Band",
-      "startsAt": "2026-12-31T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Mac's Restaurant & Nightclub",
-      "url": "https://eugenetonight.com/events/new-years-eve-with-the-hank-shreve-band-1121",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "New Year's Eve Party with Token Rhymes",
-      "startsAt": "2026-12-31T21:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Whirled Pies",
-      "url": "https://eugenetonight.com/events/new-years-eve-party-with-token-rhymes-1505",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "DJ Mandy Mac: 90s vs 00s NYE Dance Party",
-      "startsAt": "2026-12-31T22:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/dj-mandy-mac-90s-vs-00s-nye-dance-party-731",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "DUELING PIANOS - 2027 NEW YEAR'S EVE PARTY",
-      "startsAt": "2026-12-31T22:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Olsen Run Comedy Club & Lounge",
-      "url": "https://olsenrun.com/products/dueling-pianos-2027-new-years-eve-party",
-      "category": "music",
-      "status": "sold out",
-      "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Disco Biscuits",
-      "startsAt": "2027-01-01T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvN84",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026 w/ Toody Cole and Her Band",
-      "startsAt": "2027-01-01T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Aladdin Theater",
-      "url": "http://truewest.info/Dont26",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "New Year, New Diva: Nye Disco Spa - 21+",
-      "startsAt": "2027-01-01T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Holocene",
-      "url": "https://www.etix.com/ticket/p/67735162/new-yearnew-divanye-disco-spa-21-portland-holocene",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Macks",
-      "startsAt": "2027-01-01T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.bandsintown.com/t/108972442?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Motet: 2-Night NYE Run (12/30 - Funk is Dead | 12/31 - OG Motet)",
-      "startsAt": "2027-01-01T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.tixr.com/e/208945",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Bridge City Sinners",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Roseland Theater",
-      "url": "https://www.etix.com/ticket/p/50811774/the-bridge-city-sinners-portland-roseland-theater",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "The Motet (21+ Event)",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe989",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "2000s New Years Eve Y2K Ball @ the Crystal Ballroom & Lola's Room",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Crystal Ballroom",
-      "url": "https://www.etix.com/ticket/p/50680894/2000s-new-years-eve-y2k-ball-portland-mcmenamins-crystal-ballroom",
-      "category": "theatre",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Blade Rave",
-      "startsAt": "2027-01-01T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Hawthorne Theatre",
-      "url": "https://www.etix.com/ticket/p/78504675/blade-rave-portland-hawthorne-theatre",
-      "category": "dj-party",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "CREEDENCE CLEARWATER REVIVAL TRIBUTE - FORTUNATE SON",
       "startsAt": "2027-01-01T17:00:00-08:00",
@@ -180,16 +10,6 @@
       "category": "music",
       "status": "sold out",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "New Years Party with the Sober Social Club",
-      "startsAt": "2027-01-01T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-01-wow-hall-new-years-party-with-the-sober-social-club/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "CREEDENCE CLEARWATER REVIVAL TRIBUTE - FORTUNATE SON",
@@ -236,7 +56,7 @@
       "startsAt": "2027-01-02T04:00:00+00:00",
       "city": "Portland",
       "venue": "Crystal Ballroom",
-      "url": "https://www.etix.com/ticket/p/95545836",
+      "url": "https://www.etix.com/ticket/p/66367677/decadent-80s-dance-party-portland-mcmenamins-crystal-ballroom",
       "category": "dj-party",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
@@ -512,16 +332,6 @@
       "source": "Eugene Tonight"
     },
     {
-      "title": "Kawaii Rave",
-      "startsAt": "2027-01-08T21:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-08-wow-hall-kawaii-rave/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "Battle of the McMenamins Bands",
       "startsAt": "2027-01-09T03:00:00+00:00",
       "city": "Portland",
@@ -560,26 +370,6 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Metal 4 Meals III",
-      "startsAt": "2027-01-09T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-09-wow-hall-metal-4-meals-iii/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Brad Williams: The Big And Small Tour",
-      "startsAt": "2027-01-09T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-01-09-mcdonald-theatre-brad-williams-the-big-and-small-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Tamara Brown & Keith Brown",
@@ -938,7 +728,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/big-jay-oakerson",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -970,16 +760,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
-    },
-    {
-      "title": "Asher Fulero & Friends featuring Curtis Salgado",
-      "startsAt": "2027-01-16T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-01-16-mcdonald-theatre-asher-fulero-friends-featuring-curtis-salgado/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "BIG JAY OAKERSON",
@@ -1018,6 +798,56 @@
       "venue": "Aladdin Theater",
       "url": "https://www.etix.com/ticket/p/70445236/alpha-b-presents-doc-meets-world-portland-aladdin-theater",
       "category": "theatre",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "D A N N Y",
+      "startsAt": "2027-01-17T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "The Get Down",
+      "url": "https://www.tixr.com/e/214760",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Decadent 80s Dance Party featuring DJ NoN",
+      "startsAt": "2027-01-17T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.etix.com/ticket/p/66367677/decadent-80s-dance-party-portland-mcmenamins-crystal-ballroom",
+      "category": "dj-party",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Garcia Birthday Band",
+      "startsAt": "2027-01-17T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.bandsintown.com/t/1040535296?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Immersion",
+      "startsAt": "2027-01-17T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/1040361115?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Wl",
+      "startsAt": "2027-01-17T05:00:00+00:00",
+      "city": "Portland",
+      "venue": "Mississippi Studios",
+      "url": "https://www.bandsintown.com/t/1041298695?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
+      "category": "music",
       "status": "scheduled",
       "source": "Portland Has Things JSON"
     },
@@ -1112,6 +942,16 @@
       "source": "Olsen Run official calendar"
     },
     {
+      "title": "Natsukashii Soul",
+      "startsAt": "2027-01-22T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/natsukashii-soul-1347",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "PREACHER LAWSON",
       "startsAt": "2027-01-22T20:30:00-08:00",
       "city": "Eugene",
@@ -1127,6 +967,26 @@
       "city": "Eugene",
       "venue": "Blairally Vintage Arcade",
       "url": "https://eugenetonight.com/nights/church-of-80s-blairally-vintage-arcade-31",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Merkules",
+      "startsAt": "2027-01-23T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Hawthorne Theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAefCe",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "M.D.C. w/ The Disorderlies, Bl\u00f6dsinn, GRRRizzly & Haunting",
+      "startsAt": "2027-01-23T15:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Blairally Vintage Arcade",
+      "url": "https://eugenetonight.com/events/m-d-c-w-the-disorderlies-bl-dsinn-grrrizzly-and-haunting-1325",
       "category": "music",
       "status": "scheduled",
       "source": "Eugene Tonight"
@@ -1152,14 +1012,24 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "PREACHER\u2019S DAUGHTERS - Ethel vs. Lisbeth Dance Party",
-      "startsAt": "2027-01-23T20:00:00-08:00",
+      "title": "Shedd Classical: Debussy, Ravel, Satie & Les Six",
+      "startsAt": "2027-01-23T19:30:00-08:00",
       "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-23-wow-hall-preacher-s-daughters-ethel-vs-lisbeth-dance-party/",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/shedd-classical-debussy-ravel-satie-and-les-six-996",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "Oregon Jazz Festival After-hours Jam",
+      "startsAt": "2027-01-23T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/oregon-jazz-festival-after-hours-jam-1183",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "PREACHER LAWSON",
@@ -1182,6 +1052,16 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Shedd Classical: Debussy, Ravel, Satie & Les Six",
+      "startsAt": "2027-01-24T15:00:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/shedd-classical-debussy-ravel-satie-and-les-six-997",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "LUKE SEVEREID",
       "startsAt": "2027-01-24T18:00:00-08:00",
       "city": "Eugene",
@@ -1192,14 +1072,14 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "Merkules",
-      "startsAt": "2027-01-24T19:00:00-08:00",
+      "title": "Satan Es Real w/ Dominique & The Diamonds",
+      "startsAt": "2027-01-24T21:00:00-08:00",
       "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-24-wow-hall-merkules/",
+      "venue": "John Henry's",
+      "url": "https://eugenetonight.com/events/satan-es-real-w-dominique-and-the-diamonds-1118",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Eugene Tonight"
     },
     {
       "title": "Bend Made Trivia Night at Silver Moon Brewing",
@@ -1212,6 +1092,16 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Jazz Station Jam",
+      "startsAt": "2027-01-27T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/nights/jazz-station-jam-the-jazz-station-7",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "SHENG WANG - WORK IN PROGRESS",
       "startsAt": "2027-01-27T19:00:00-08:00",
       "city": "Eugene",
@@ -1220,6 +1110,16 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "OFAM Winter: Carolina Shout, from Ragtime to Stride",
+      "startsAt": "2027-01-27T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/ofam-winter-carolina-shout-from-ragtime-to-stride-1100",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Fruition - Something More - the Final Tour",
@@ -1242,26 +1142,6 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "Effin",
-      "startsAt": "2027-01-28T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-28-wow-hall-effin/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Atmosphere \u2013 The Winter Carnival Tour 2027",
-      "startsAt": "2027-01-28T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-01-28-mcdonald-theatre-atmosphere-the-winter-carnival-tour-2027/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "SHENG WANG - WORK IN PROGRESS",
       "startsAt": "2027-01-29T18:00:00-08:00",
       "city": "Eugene",
@@ -1270,16 +1150,6 @@
       "category": "comedy",
       "status": "sold out",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "KR3TURE",
-      "startsAt": "2027-01-29T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-29-wow-hall-kr3ture/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "Church of 80's",
@@ -1308,28 +1178,8 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/sheng-wang-work-in-progress",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Twin Fin",
-      "startsAt": "2027-01-31T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-01-31-wow-hall-twin-fin/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Alien Ant Farm",
-      "startsAt": "2027-02-01T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-02-01-wow-hall-alien-ant-farm/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "MATTHEW BROUSSARD",
@@ -1340,16 +1190,6 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Falco & Book Play Jerry",
-      "startsAt": "2027-02-04T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-02-04-wow-hall-travis-book-and-falco-play-jerry/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "ALFRED ROBLES",
@@ -1382,16 +1222,6 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "Come On, Let\u2019s Go! - a Buddy Holly & Ritchie Valens Tribute by Joshua Josu\u00e9",
-      "startsAt": "2027-02-06T21:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-02-06-wow-hall-come-on-let-s-go-a-buddy-holly-ritchie-valens-tribute-by-joshua-josu/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "ALFRED ROBLES",
       "startsAt": "2027-02-06T21:30:00-08:00",
       "city": "Eugene",
@@ -1412,16 +1242,6 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "Moontricks",
-      "startsAt": "2027-02-07T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-02-07-wow-hall-moontricks/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "Little Stranger, Shwayze, Damn Skippy at The Domino Room",
       "startsAt": "2027-02-09T19:00:00-08:00",
       "city": "Bend",
@@ -1440,16 +1260,6 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Andrea Gibson\u2019s Love Letter from the Afterlife with Megan Falley, the Goosebump Orchestra, and extremely special guests",
-      "startsAt": "2027-02-11T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-11-mcdonald-theatre-andrea-gibson-s-love-letter-from-the-afterlife-with-megan-falley-the-goosebump-orchestra-and-extremely-special-guests/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "NATASHA LEGGERO",
@@ -1492,16 +1302,6 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "\u201cTrue Songs and Tall Tales\u201d with Rhett Miller, Tift Merritt, and Robbie Fulks",
-      "startsAt": "2027-02-13T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-13-mcdonald-theatre-true-songs-and-tall-tales-with-rhett-miller-tift-merritt-and-robbie-fulks/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "NATASHA LEGGERO",
       "startsAt": "2027-02-13T20:30:00-08:00",
       "city": "Eugene",
@@ -1520,16 +1320,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Midtown official calendar"
-    },
-    {
-      "title": "Colin Mochrie in Ruby Rocket, Private, Eye",
-      "startsAt": "2027-02-16T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-16-mcdonald-theatre-colin-mochrie-in-ruby-rocket-private-eye/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "IAN FIDANCE",
@@ -1622,16 +1412,6 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "Trampled by Turtles",
-      "startsAt": "2027-02-20T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-20-mcdonald-theatre-trampled-by-turtles/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "PETE HOLMES",
       "startsAt": "2027-02-20T20:30:00-08:00",
       "city": "Eugene",
@@ -1640,16 +1420,6 @@
       "category": "comedy",
       "status": "sold out",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "CHARLIE BERENS: THE LOST AND FOUND TOUR",
-      "startsAt": "2027-02-21T19:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-21-mcdonald-theatre-charlie-berens-the-lost-and-found-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "JUSTIN SILVA",
@@ -1752,16 +1522,6 @@
       "source": "Midtown official calendar"
     },
     {
-      "title": "Dirtwire \u2013 Zodiac Tour",
-      "startsAt": "2027-02-27T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-02-27-mcdonald-theatre-dirtwire-zodiac-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "DAVE ATTELL",
       "startsAt": "2027-02-27T20:30:00-08:00",
       "city": "Eugene",
@@ -1780,6 +1540,16 @@
       "category": "music",
       "status": "scheduled",
       "source": "Rain Or Shows Eugene"
+    },
+    {
+      "title": "Dirtwire at Midtown Ballroom",
+      "startsAt": "2027-02-28T19:00:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.tixr.com/groups/1988entertainment/events/dirtwire-zodiac-tour-215174",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "CAITLIN PELUFFO",
@@ -1852,16 +1622,6 @@
       "source": "Olsen Run official calendar"
     },
     {
-      "title": "Henry Cho: It\u2019s What I Do",
-      "startsAt": "2027-03-06T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-03-06-mcdonald-theatre-henry-cho-it-s-what-i-do/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "RACHEL SCANLON",
       "startsAt": "2027-03-06T20:30:00-08:00",
       "city": "Eugene",
@@ -1880,26 +1640,6 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Grateful Shred",
-      "startsAt": "2027-03-09T18:30:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-03-09-mcdonald-theatre-grateful-shred/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
-      "title": "Oteil & Friends featuring Steve Kimock, Jason Crosby, Lamar Williams Jr., Johnny Kimock, & Tom Guarna.",
-      "startsAt": "2027-03-10T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "McDonald Theatre",
-      "url": "https://rainorshows.com/show/2027-03-10-mcdonald-theatre-oteil-friends-featuring-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "SARPER G\u00dcVEN",
@@ -2575,13 +2315,14 @@
     },
     {
       "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
-      "startsAt": "2027-06-17T19:00:00-07:00",
+      "startsAt": "2027-06-17T00:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://rainorshows.com/show/2027-06-17-cuthbert-amphitheater-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
+      "url": "https://thecuthbert.com/events/june-17-2027-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
     },
     {
       "title": "Adam Ray and Andrew Santino",
@@ -2606,16 +2347,6 @@
       "startTimeKnown": false
     },
     {
-      "title": "Chicago",
-      "startsAt": "2027-06-20T19:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://rainorshows.com/show/2027-06-20-cuthbert-amphitheater-chicago/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
-    },
-    {
       "title": "Russell Dickerson",
       "startsAt": "2027-07-24T00:00:00-07:00",
       "city": "Bend",
@@ -2628,13 +2359,14 @@
     },
     {
       "title": "Ben Folds Five On Tour",
-      "startsAt": "2027-07-25T18:30:00-07:00",
+      "startsAt": "2027-07-25T00:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://rainorshows.com/show/2027-07-25-cuthbert-amphitheater-ben-folds-five-on-tour/",
+      "url": "https://thecuthbert.com/events/july-25-2027-ben-folds-five-on-tour/",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
     },
     {
       "title": "Leon Bridges Presents",
@@ -2671,13 +2403,14 @@
     },
     {
       "title": "Mat Kearney \u2013 Hanging By A Heartstring Tour",
-      "startsAt": "2027-08-28T19:00:00-07:00",
+      "startsAt": "2027-08-28T00:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://rainorshows.com/show/2027-08-28-cuthbert-amphitheater-mat-kearney-hanging-by-a-heartstring-tour/",
+      "url": "https://thecuthbert.com/events/saturday-august-28-2027-mat-kearney-hanging-by-a-heartstring-tour/",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
     },
     {
       "title": "Earth, Wind & Fire",
@@ -2692,13 +2425,14 @@
     },
     {
       "title": "Roger Waters Presents LEGACY \u2013 A Pink Floyd Tribute Show",
-      "startsAt": "2027-09-05T19:00:00-07:00",
+      "startsAt": "2027-09-05T00:00:00-07:00",
       "city": "Eugene",
       "venue": "Cuthbert Amphitheater",
-      "url": "https://rainorshows.com/show/2027-09-05-cuthbert-amphitheater-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
+      "url": "https://thecuthbert.com/events/september-5-2027-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
       "category": "music",
       "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
+      "source": "Cuthbert Amphitheater official calendar",
+      "startTimeKnown": false
     },
     {
       "title": "FERN BRADY - WELL WELL WELL",
@@ -2781,7 +2515,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 45
+      "count": 42
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2791,20 +2525,20 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 56
+      "count": 26
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 40,
+      "count": 44,
       "venues": {
         "Blairally Vintage Arcade": 10,
-        "Hult Center": 3,
-        "The Jazz Station": 13,
-        "Whirled Pies": 2,
-        "The Shedd Institute": 2,
-        "John Henry's": 6,
-        "Mac's Restaurant & Nightclub": 4
+        "Hult Center": 2,
+        "The Jazz Station": 16,
+        "Whirled Pies": 1,
+        "The Shedd Institute": 5,
+        "John Henry's": 7,
+        "Mac's Restaurant & Nightclub": 3
       }
     },
     {
@@ -2820,7 +2554,7 @@
     {
       "name": "Olsen Run official calendar",
       "ok": true,
-      "count": 109
+      "count": 107
     },
     {
       "name": "Ticketmaster playlist artists",
