@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:09:56.104922+00:00",
+  "updatedAt": "2027-01-02T19:14:26.343249+00:00",
   "events": [
-    {
-      "title": "CREEDENCE CLEARWATER REVIVAL TRIBUTE - FORTUNATE SON",
-      "startsAt": "2027-01-01T17:00:00-08:00",
-      "city": "Eugene",
-      "venue": "Olsen Run Comedy Club & Lounge",
-      "url": "https://olsenrun.com/products/creedence-clearwater-revival-tribute-fortunate-sons",
-      "category": "music",
-      "status": "sold out",
-      "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "CREEDENCE CLEARWATER REVIVAL TRIBUTE - FORTUNATE SON",
-      "startsAt": "2027-01-01T19:30:00-08:00",
-      "city": "Eugene",
-      "venue": "Olsen Run Comedy Club & Lounge",
-      "url": "https://olsenrun.com/products/creedence-clearwater-revival-tribute-fortunate-sons",
-      "category": "music",
-      "status": "sold out",
-      "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "2000's Party with DJ N8ture at The Domino Room",
-      "startsAt": "2027-01-01T21:00:00-08:00",
-      "city": "Bend",
-      "venue": "Midtown Ballroom / Domino Room",
-      "url": "https://www.eventbrite.com/e/2000s-party-with-dj-n8ture-at-the-domino-room-tickets-2007621442779",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Midtown official calendar"
-    },
-    {
-      "title": "Church of 80s: DJ Jon \"Supa J\" Smith's Birthday Bash w/ DJ John the Revelator",
-      "startsAt": "2027-01-01T21:15:00-08:00",
-      "city": "Eugene",
-      "venue": "Blairally Vintage Arcade",
-      "url": "https://eugenetonight.com/events/church-of-80s-dj-jon-supa-j-smiths-birthday-bash-w-dj-john-the-revelat-1526",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Eugene Tonight"
-    },
-    {
-      "title": "Disco Biscuits",
-      "startsAt": "2027-01-02T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Revolution Hall",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvN84",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Decadent 80s Dance Party featuring DJ NoN",
-      "startsAt": "2027-01-02T04:00:00+00:00",
-      "city": "Portland",
-      "venue": "Crystal Ballroom",
-      "url": "https://www.etix.com/ticket/p/66367677/decadent-80s-dance-party-portland-mcmenamins-crystal-ballroom",
-      "category": "dj-party",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Emo Nite at Holocene presented by Emo Nite LA - 21+ event",
-      "startsAt": "2027-01-02T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Holocene",
-      "url": "https://www.etix.com/ticket/p/77185808/emo-nite-at-holocene-presented-by-emo-nite-la-21event-portland-holocene",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Tezeta Band",
-      "startsAt": "2027-01-02T05:00:00+00:00",
-      "city": "Portland",
-      "venue": "Mississippi Studios",
-      "url": "https://www.bandsintown.com/t/1040845357?app_id=pkvts0on0m&came_from=287&utm_medium=api&utm_source=partner_api&utm_campaign=ticket",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
-    {
-      "title": "Official Disco Biscuits Afterparty: DJ Brownie (of The Disco Biscuits)",
-      "startsAt": "2027-01-02T06:30:00+00:00",
-      "city": "Portland",
-      "venue": "The Get Down",
-      "url": "https://www.tixr.com/e/215105",
-      "category": "dj-party",
-      "status": "scheduled",
-      "source": "Portland Has Things JSON"
-    },
     {
       "title": "FLEETWOOD MAC TRIBUTE - TAKEN BY THE SKY",
       "startsAt": "2027-01-02T17:00:00-08:00",
@@ -872,6 +782,16 @@
       "source": "Eugene Tonight"
     },
     {
+      "title": "True Widow",
+      "startsAt": "2027-01-18T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "http://truewest.info/Widow27",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Aimee Macdonald Quintet (One Set Wednesday)",
       "startsAt": "2027-01-20T19:00:00-08:00",
       "city": "Eugene",
@@ -1042,6 +962,26 @@
       "source": "Olsen Run official calendar"
     },
     {
+      "title": "Brian Posehn",
+      "startsAt": "2027-01-24T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Aladdin Theater",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7vGK",
+      "category": "comedy",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
+      "title": "Pigs on the Wing",
+      "startsAt": "2027-01-24T04:00:00+00:00",
+      "city": "Portland",
+      "venue": "Revolution Hall",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7OAF",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Portland Has Things JSON"
+    },
+    {
       "title": "Satsang",
       "startsAt": "2027-01-24T04:00:00+00:00",
       "city": "Bend",
@@ -1132,6 +1072,16 @@
       "source": "All Things Bend iCalendar"
     },
     {
+      "title": "Rooster's Blues Jam",
+      "startsAt": "2027-01-28T18:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/nights/roosters-blues-jam-macs-restaurant-and-nightclub-4",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "SHENG WANG - WORK IN PROGRESS",
       "startsAt": "2027-01-28T19:00:00-08:00",
       "city": "Eugene",
@@ -1142,6 +1092,26 @@
       "source": "Olsen Run official calendar"
     },
     {
+      "title": "Eugene Symphony: Itzhak Perlman Plays Hollywood",
+      "startsAt": "2027-01-28T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "Hult Center",
+      "url": "https://eugenetonight.com/events/eugene-symphony-itzhak-perlman-plays-hollywood-1097",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "OFAM Winter: Rockin' In Rhythm, from Hot Jazz to Swing",
+      "startsAt": "2027-01-28T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/ofam-winter-rockin-in-rhythm-from-hot-jazz-to-swing-1101",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
       "title": "SHENG WANG - WORK IN PROGRESS",
       "startsAt": "2027-01-29T18:00:00-08:00",
       "city": "Eugene",
@@ -1150,6 +1120,36 @@
       "category": "comedy",
       "status": "sold out",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "OFAM Winter: Miss Otis Regrets, from the Parlor to the Dinner Club",
+      "startsAt": "2027-01-29T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Shedd Institute",
+      "url": "https://eugenetonight.com/events/ofam-winter-miss-otis-regrets-from-the-parlor-to-the-dinner-club-1102",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "UO Jazz Faculty Ensemble",
+      "startsAt": "2027-01-29T19:30:00-08:00",
+      "city": "Eugene",
+      "venue": "The Jazz Station",
+      "url": "https://eugenetonight.com/events/uo-jazz-faculty-ensemble-1367",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
+    },
+    {
+      "title": "EastSide AllStars",
+      "startsAt": "2027-01-29T20:00:00-08:00",
+      "city": "Eugene",
+      "venue": "Mac's Restaurant & Nightclub",
+      "url": "https://eugenetonight.com/events/eastside-allstars-1616",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Eugene Tonight"
     },
     {
       "title": "Church of 80's",
@@ -1270,16 +1270,6 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
-    },
-    {
-      "title": "Broken Compass",
-      "startsAt": "2027-02-12T20:00:00-08:00",
-      "city": "Eugene",
-      "venue": "WOW Hall",
-      "url": "https://rainorshows.com/show/2027-02-12-wow-hall-broken-compass/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Rain Or Shows Eugene"
     },
     {
       "title": "NATASHA LEGGERO",
@@ -1498,7 +1488,7 @@
       "venue": "Olsen Run Comedy Club & Lounge",
       "url": "https://olsenrun.com/products/dave-attell",
       "category": "comedy",
-      "status": "scheduled",
+      "status": "sold out",
       "source": "Olsen Run official calendar"
     },
     {
@@ -1610,6 +1600,16 @@
       "category": "comedy",
       "status": "scheduled",
       "source": "Olsen Run official calendar"
+    },
+    {
+      "title": "RESCHEDULED: GOLDEN: A K-Pop Kids Party! at The Domino Room",
+      "startsAt": "2027-03-06T10:30:00-08:00",
+      "city": "Bend",
+      "venue": "Midtown Ballroom / Domino Room",
+      "url": "https://www.eventbrite.com/e/rescheduled-golden-a-k-pop-kids-party-at-the-domino-room-tickets-2005046151012",
+      "category": "music",
+      "status": "scheduled",
+      "source": "Midtown official calendar"
     },
     {
       "title": "RACHEL SCANLON",
@@ -2314,17 +2314,6 @@
       "source": "Rain Or Shows Eugene"
     },
     {
-      "title": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
-      "startsAt": "2027-06-17T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/june-17-2027-cody-jinks-the-tonedeaf-hippies-the-working-man-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
       "title": "Adam Ray and Andrew Santino",
       "startsAt": "2027-06-18T00:00:00-07:00",
       "city": "Bend",
@@ -2336,17 +2325,6 @@
       "startTimeKnown": false
     },
     {
-      "title": "An Evening with Chicago",
-      "startsAt": "2027-06-20T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/june-20-2027-an-evening-with-chicago/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
       "title": "Russell Dickerson",
       "startsAt": "2027-07-24T00:00:00-07:00",
       "city": "Bend",
@@ -2355,17 +2333,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
-      "title": "Ben Folds Five On Tour",
-      "startsAt": "2027-07-25T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/july-25-2027-ben-folds-five-on-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     },
     {
@@ -2402,17 +2369,6 @@
       "startTimeKnown": false
     },
     {
-      "title": "Mat Kearney \u2013 Hanging By A Heartstring Tour",
-      "startsAt": "2027-08-28T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/saturday-august-28-2027-mat-kearney-hanging-by-a-heartstring-tour/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
       "title": "Earth, Wind & Fire",
       "startsAt": "2027-09-01T00:00:00-07:00",
       "city": "Bend",
@@ -2421,17 +2377,6 @@
       "category": "music",
       "status": "scheduled",
       "source": "Hayden Homes Amphitheater official calendar",
-      "startTimeKnown": false
-    },
-    {
-      "title": "Roger Waters Presents LEGACY \u2013 A Pink Floyd Tribute Show",
-      "startsAt": "2027-09-05T00:00:00-07:00",
-      "city": "Eugene",
-      "venue": "Cuthbert Amphitheater",
-      "url": "https://thecuthbert.com/events/september-5-2027-roger-waters-presents-legacy-a-pink-floyd-tribute-show/",
-      "category": "music",
-      "status": "scheduled",
-      "source": "Cuthbert Amphitheater official calendar",
       "startTimeKnown": false
     },
     {
@@ -2515,7 +2460,7 @@
     {
       "name": "Portland Has Things JSON",
       "ok": true,
-      "count": 42
+      "count": 40
     },
     {
       "name": "All Things Bend iCalendar",
@@ -2525,26 +2470,26 @@
     {
       "name": "Rain Or Shows Eugene",
       "ok": true,
-      "count": 26
+      "count": 25
     },
     {
       "name": "Eugene Tonight",
       "ok": true,
-      "count": 44,
+      "count": 49,
       "venues": {
-        "Blairally Vintage Arcade": 10,
-        "Hult Center": 2,
-        "The Jazz Station": 16,
+        "Blairally Vintage Arcade": 9,
+        "Hult Center": 3,
+        "The Jazz Station": 17,
         "Whirled Pies": 1,
-        "The Shedd Institute": 5,
+        "The Shedd Institute": 7,
         "John Henry's": 7,
-        "Mac's Restaurant & Nightclub": 3
+        "Mac's Restaurant & Nightclub": 5
       }
     },
     {
       "name": "Cuthbert Amphitheater official calendar",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='thecuthbert.com', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Hayden Homes Amphitheater official calendar",
@@ -2554,7 +2499,7 @@
     {
       "name": "Olsen Run official calendar",
       "ok": true,
-      "count": 107
+      "count": 105
     },
     {
       "name": "Ticketmaster playlist artists",
